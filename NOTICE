@@ -1,0 +1,24 @@
+SAP R/3 (ECC) Tablo Rehberi
+Copyright 2026 Denizcan Kelle
+
+Bu çalışma SAP'nin resmî dokümanı değildir. SAP SE ile bir bağlantısı yoktur ve
+SAP SE tarafından onaylanmamıştır.
+
+Tablo ve alan adları, anahtarlar ve tipler aşağıdaki açık lisanslı kaynaklarla
+karşılaştırıldı. Türkçe açıklamalar bu rehber için yazıldı, bu kaynaklardan metin
+veya kod alınmadı:
+
+- NYokan/SAPTableHub (Apache License 2.0): alan adları, anahtarlar ve tipler
+- GoogleCloudPlatform/cortex-framework (Apache License 2.0)
+- GoogleCloudPlatform/cortex-data-foundation (Apache License 2.0)
+- GoogleCloudPlatform/cortex-dag-generator (Apache License 2.0)
+- fivetran/dbt_sap ve fivetran/dbt_sap_source (Apache License 2.0)
+- open-abap/open-abap-core (MIT License)
+- abapGit/abapGit, SAP/abap-cleaner, SAP/code-pal-for-abap ve benzeri açık
+  lisanslı ABAP projeleri: yalnızca sistem tablolarının alan adları
+
+Bazı metinler ve tablolar denizcankelle/sap.hana.tablo.rehberi (Apache License 2.0)
+çalışmasından uyarlandı ve ECC'ye göre gözden geçirildi.
+
+SAP, SAP R/3, SAP ERP, SAP HANA, SAP S/4HANA ve ABAP, SAP SE'nin Almanya'daki ve
+diğer ülkelerdeki markaları veya tescilli markalarıdır.

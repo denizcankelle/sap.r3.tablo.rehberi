@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>COEP tablosu: Kontrol belgesi kalemleri | SAP R/3 (ECC)</title>
+<meta name="description" content="SAP R/3 (ECC) COEP tablosu: Kontrol belgesi kalemleri. 44 alanın Türkçe açıklaması ve tipi: MANDT, KOKRS, BELNR, BUZEI, GJAHR, OBJNR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/COEP.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP R/3 (ECC) Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "COEP", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/COEP.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP R/3 (ECC) Tablo Rehberi</a> / <a href="../tablolar.html#m2">Kontrol (Maliyet Muhasebesi)</a></nav>
+<h1><code>COEP</code> tablosu</h1>
+<p>Kontrol belgesi kalemleri. SAP R/3 (ECC) veritabanında, Kontrol (Maliyet Muhasebesi) modülünde yer alır.</p>
+<p class="not"><code>OBJNR</code> maliyet nesnesidir (masraf yeri, sipariş, PYP öğesi). Tutarlar işaretlidir.</p>
+<p class="not">S/4HANA&#x27;da fiili kayıtlar (<code>WRTTP</code> 04) <code>ACDOCA</code> tablosundadır; eski yapıyı <code>V_COEP</code> görünümü verir.</p>
+<p>Birincil anahtar: <code>MANDT, KOKRS, BELNR, BUZEI</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Kontrol alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>BELNR</code></td><td>Belge numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>BUZEI</code></td><td>Belge içindeki kalem numarası</td><td>NUMC (3)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Mali yıl</td><td>NUMC (4)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Nesne numarası (durum ve maliyet kayıtlarına bağlar)</td><td>CHAR (22)</td></tr>
+<tr><td><code>KSTAR</code></td><td>Masraf çeşidi</td><td>CHAR (10)</td></tr>
+<tr><td><code>PERIO</code></td><td>Dönem</td><td>NUMC (3)</td></tr>
+<tr><td><code>WRTTP</code></td><td>Değer türü (04: Fiili, 11: İstatistiksel fiili)</td><td>CHAR (2)</td></tr>
+<tr><td><code>VERSN</code></td><td>Sürüm</td><td>CHAR (3)</td></tr>
+<tr><td><code>WTGBTR</code></td><td>İşlem para biriminde tutar</td><td>CURR (15,2)</td></tr>
+<tr><td><code>WOGBTR</code></td><td>Nesne para biriminde tutar</td><td>CURR (15,2)</td></tr>
+<tr><td><code>WKGBTR</code></td><td>Kontrol alanı para biriminde tutar</td><td>CURR (15,2)</td></tr>
+<tr><td><code>MBGBTR</code></td><td>Miktar</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>BEKNZ</code></td><td>Borç/alacak göstergesi</td><td>CHAR (1)</td></tr>
+<tr><td><code>SGTXT</code></td><td>Kalem metni</td><td>CHAR (50)</td></tr>
+<tr><td><code>LEDNR</code></td><td>Defter</td><td>CHAR (2)</td></tr>
+<tr><td><code>TWAER</code></td><td>İşlem para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>MEGBTR</code></td><td>Toplam miktar</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>MEINB</code></td><td>Kaydedilen ölçü birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>MEINH</code></td><td>Ölçü birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>VRGNG</code></td><td>İşlem (iş hareketi)</td><td>CHAR (4)</td></tr>
+<tr><td><code>HRKFT</code></td><td>Menşe grubu</td><td>CHAR (14)</td></tr>
+<tr><td><code>VBUND</code></td><td>Ticari ortak şirket</td><td>CHAR (6)</td></tr>
+<tr><td><code>PARGB</code></td><td>Karşı iş alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>PAROB</code></td><td>Karşı (ortak) nesne</td><td>CHAR (22)</td></tr>
+<tr><td><code>PAROB1</code></td><td>Karşı nesne (kaynak)</td><td>CHAR (22)</td></tr>
+<tr><td><code>USPOB</code></td><td>Masrafın kaynak nesnesi</td><td>CHAR (22)</td></tr>
+<tr><td><code>OWAER</code></td><td>Nesne para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>MATNR</code></td><td>Malzeme numarası</td><td>CHAR (18)</td></tr>
+<tr><td><code>WERKS</code></td><td>Üretim yeri</td><td>CHAR (4)</td></tr>
+<tr><td><code>EBELN</code></td><td>Satınalma belge numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>EBELP</code></td><td>Satınalma belge kalemi</td><td>NUMC (5)</td></tr>
+<tr><td><code>PERNR</code></td><td>Personel numarası</td><td>NUMC (8)</td></tr>
+<tr><td><code>GKONT</code></td><td>Karşı hesap</td><td>CHAR (10)</td></tr>
+<tr><td><code>GKOAR</code></td><td>Karşı hesabın türü</td><td>CHAR (1)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Şirket kodu</td><td>CHAR (4)</td></tr>
+<tr><td><code>GSBER</code></td><td>İş alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>FKBER</code></td><td>Fonksiyonel alan</td><td>CHAR (16)</td></tr>
+<tr><td><code>LSTAR</code></td><td>Faaliyet türü</td><td>CHAR (6)</td></tr>
+<tr><td><code>WKFBTR</code></td><td>Kontrol alanı para biriminde sabit tutar</td><td>CURR (15,2)</td></tr>
+<tr><td><code>REFBZ</code></td><td>Referans belgenin kalemi</td><td>NUMC (3)</td></tr>
+<tr><td><code>SEGMENT</code></td><td>Bölüm (segment)</td><td>CHAR (10)</td></tr>
+<tr><td><code>BWSTRAT</code></td><td>Fiyat belirleme stratejisi</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>KOKRS, BELNR</code></td><td><a href="COBK.html"><code>COBK</code></a></td><td>İki alan da eşit</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/moduller/03-kontrol.md#coep">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve R/3, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KONV tablosu: Belge fiyat koşulları | SAP R/3 (ECC)</title>
+<meta name="description" content="SAP R/3 (ECC) KONV tablosu: Belge fiyat koşulları. 44 alanın Türkçe açıklaması ve tipi: MANDT, KNUMV, KPOSN, STUNR, ZAEHK, KSCHL.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/KONV.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP R/3 (ECC) Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "KONV", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/KONV.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP R/3 (ECC) Tablo Rehberi</a> / <a href="../tablolar.html#m5">Satış, Sevkiyat ve Fatura</a></nav>
+<h1><code>KONV</code> tablosu</h1>
+<p>Belge fiyat koşulları. SAP R/3 (ECC) veritabanında, Satış, Sevkiyat ve Fatura modülünde yer alır.</p>
+<p class="not">Küme tablosudur: satırları veritabanında <code>KOCLU</code> tablosunun içinde sıkıştırılmış durur. Doğrudan SQL ile okunamaz; ABAP Open SQL, SE16 veya RFC kullanın.</p>
+<p class="not">Koşulları tek belge için <code>KNUMV</code> ile, ABAP üzerinden okuyun. Koşul kayıtlarının tanımı <code>KONH</code> ve <code>KONP</code> tablolarındadır.</p>
+<p class="not">S/4HANA&#x27;da yerini saydam <code>PRCD_ELEMENTS</code> tablosu aldı.</p>
+<p>Birincil anahtar: <code>MANDT, KNUMV, KPOSN, STUNR, ZAEHK</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>KNUMV</code></td><td>Fiyat koşullarının numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>KPOSN</code></td><td>Kalem numarası</td><td>NUMC (6)</td></tr>
+<tr><td><code>STUNR</code></td><td>Şemadaki adım numarası</td><td>NUMC (3)</td></tr>
+<tr><td><code>ZAEHK</code></td><td>Koşul sayacı</td><td>NUMC (3)</td></tr>
+<tr><td><code>KSCHL</code></td><td>Koşul türü</td><td>CHAR (4)</td></tr>
+<tr><td><code>KBETR</code></td><td>Koşul tutarı veya oranı</td><td>CURR (11,2)</td></tr>
+<tr><td><code>WAERS</code></td><td>Para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>KAWRT</code></td><td>Koşul matrahı</td><td>CURR (15,2)</td></tr>
+<tr><td><code>KWERT</code></td><td>Koşul değeri (belge para birimi)</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KINAK</code></td><td>Koşul etkin değil; boş olanlar geçerlidir</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAPPL</code></td><td>Uygulama (V: Satış, M: Satınalma)</td><td>CHAR (2)</td></tr>
+<tr><td><code>KDATU</code></td><td>Fiyatlandırma tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>KRECH</code></td><td>Hesaplama türü (A: Yüzde, B: Sabit tutar, C: Miktar başına)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KKURS</code></td><td>Koşulun döviz kuru</td><td>DEC (9,5)</td></tr>
+<tr><td><code>KPEIN</code></td><td>Fiyat birimi</td><td>DEC (5)</td></tr>
+<tr><td><code>KMEIN</code></td><td>Koşulun ölçü birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>KUMZA</code></td><td>Birim çevirme payı</td><td>DEC (5)</td></tr>
+<tr><td><code>KUMNE</code></td><td>Birim çevirme paydası</td><td>DEC (5)</td></tr>
+<tr><td><code>KNTYP</code></td><td>Koşul kategorisi</td><td>CHAR (1)</td></tr>
+<tr><td><code>KSTAT</code></td><td>İstatistiksel koşul (X); tutara girmez</td><td>CHAR (1)</td></tr>
+<tr><td><code>KNPRS</code></td><td>Ölçek türü</td><td>CHAR (1)</td></tr>
+<tr><td><code>KRUEK</code></td><td>Tahakkuk koşulu (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KRELI</code></td><td>Fatura listesi koşulu (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KHERK</code></td><td>Koşulun kaynağı</td><td>CHAR (1)</td></tr>
+<tr><td><code>KGRPE</code></td><td>Grup koşulu (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KOUPD</code></td><td>Koşul güncellemesi (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KNUMH</code></td><td>Koşul kaydı numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>KOPOS</code></td><td>Koşul sıra numarası</td><td>NUMC (2)</td></tr>
+<tr><td><code>KVSL1</code></td><td>Hesap anahtarı</td><td>CHAR (3)</td></tr>
+<tr><td><code>KVSL2</code></td><td>Tahakkuk hesap anahtarı</td><td>CHAR (3)</td></tr>
+<tr><td><code>SAKN1</code></td><td>Ana hesap</td><td>CHAR (10)</td></tr>
+<tr><td><code>SAKN2</code></td><td>Tahakkuk ana hesabı</td><td>CHAR (10)</td></tr>
+<tr><td><code>MWSK1</code></td><td>Vergi göstergesi</td><td>CHAR (2)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Satıcı (navlun gibi masraflarda)</td><td>CHAR (10)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Müşteri (prim alıcısı)</td><td>CHAR (10)</td></tr>
+<tr><td><code>KDIFF</code></td><td>Yuvarlama farkı</td><td>CURR (5,2)</td></tr>
+<tr><td><code>KSTEU</code></td><td>Koşul denetimi (elle değiştirme gibi)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KOAID</code></td><td>Koşul sınıfı (A: İndirim/ek, B: Fiyat, D: Vergi)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KFKIV</code></td><td>Şirketler arası faturalama koşulu (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KVARC</code></td><td>Varyant koşulu (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KMPRS</code></td><td>Koşul elle değiştirildi (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>VARCOND</code></td><td>Varyant koşul anahtarı</td><td>CHAR (26)</td></tr>
+<tr><td><code>STUFE</code></td><td>Çok düzeyli koşulun düzeyi</td><td>-</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>KNUMV</code></td><td><a href="VBAK.html"><code>VBAK</code></a></td><td>KNUMV eşit (satış belgesi)</td></tr>
+<tr><td><code>KNUMV</code></td><td><a href="VBRK.html"><code>VBRK</code></a></td><td>KNUMV eşit (fatura)</td></tr>
+<tr><td><code>KNUMV</code></td><td><a href="EKKO.html"><code>EKKO</code></a></td><td>KNUMV eşit (satınalma belgesi)</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="VBAK.html"><code>VBAK</code></a>, <a href="VBRK.html"><code>VBRK</code></a>, <a href="EKKO.html"><code>EKKO</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/moduller/06-satis.md#konv">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve R/3, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>
