@@ -56,7 +56,7 @@ Each table has its keys and the meaningful fields that could be verified in the 
 - [List of all tables](https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablolar.html): a separate page for each table
 - [Quick start: most used tables and code lists](guide/tables.md)
 - [Moving to S/4HANA: what replaced what?](guide/s4hana-migration.md)
-- [Ready-made reports](reports/README.md): aging, trial balance, stock, material movements, open orders, monthly sales, cost center expenses, fixed assets, budget consumption, credit limit, unsent outputs, time sheet, payroll posting, IDoc errors
+- [Ready-made reports](reports/README.md): aging, trial balance, stock, material movements, open orders, monthly sales, cost center expenses, fixed assets, budget consumption, credit limit, unsent outputs, time sheet, payroll posting, IDoc errors, profitability, inventory turnover, purchasing performance, VAT check
 - [Information specific to Türkiye](guide/turkey.md): e-Fatura (e-invoice), VAT, the uniform chart of accounts, checks and cash
 - [Table relationships](guide/relations.md)
 - [Common mistakes](guide/common-mistakes.md): cluster tables, client, language, leading zeros, empty fields

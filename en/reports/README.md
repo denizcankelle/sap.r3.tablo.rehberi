@@ -26,6 +26,10 @@
 | [Unsent outputs](20-gonderilmeyen-ciktilar.sql) | Unprocessed or failed invoice, order and delivery outputs (NAST) |
 | [Time sheet](21-zaman-cizelgesi.sql) | Hours and approval status by employee, cost center and order (CATSDB) |
 | [Payroll posting to accounting](22-bordro-muhasebe-kaydi.sql) | Which account and cost center each wage type was posted to (PPOIX, PPDIT) |
+| [Item profitability](23-urun-karliligi.sql) | Net sales, cost, profit and margin by item |
+| [Inventory turnover](24-stok-devir-hizi.sql) | Issues divided by average stock, and days on hand |
+| [Purchasing performance](25-satinalma-performansi.sql) | On-time delivery, delay and fill rate by vendor |
+| [VAT check](26-kdv-kontrolu.sql) | Differences between recorded VAT and VAT calculated from the rate |
 
 ## Before you run them
 

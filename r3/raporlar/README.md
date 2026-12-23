@@ -26,6 +26,10 @@
 | [Gönderilmeyen çıktılar](20-gonderilmeyen-ciktilar.sql) | İşlenmemiş veya hatalı fatura, sipariş ve teslimat çıktıları (NAST) |
 | [Zaman çizelgesi](21-zaman-cizelgesi.sql) | Çalışan, masraf yeri ve sipariş bazında saatler ve onay durumu (CATSDB) |
 | [Bordronun muhasebe kaydı](22-bordro-muhasebe-kaydi.sql) | Ücret türünün hangi hesaba ve masraf yerine aktarıldığı (PPOIX, PPDIT) |
+| [Ürün kârlılığı](23-urun-karliligi.sql) | Ürün bazında net satış, maliyet, kâr ve kâr yüzdesi |
+| [Stok devir hızı](24-stok-devir-hizi.sql) | Dönem çıkışının ortalama stoka oranı ve stokta kalma günü |
+| [Satınalma performansı](25-satinalma-performansi.sql) | Satıcı bazında zamanında teslim, gecikme ve karşılama oranı |
+| [KDV kontrolü](26-kdv-kontrolu.sql) | Kayıtlı KDV ile orandan hesaplanan KDV arasındaki farklar |
 
 ## Çalıştırmadan önce
 
