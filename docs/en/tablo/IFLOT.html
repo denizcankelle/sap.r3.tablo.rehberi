@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IFLOT table: Functional locations | SAP R/3 (ECC)</title>
+<meta name="description" content="SAP R/3 (ECC) table IFLOT: Functional locations. Descriptions and types of its 48 fields: MANDT, TPLNR, FLTYP, TPLMA, ILOAN, IWERK.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablo/IFLOT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/IFLOT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablo/IFLOT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP R/3 (ECC) Table Guide", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "IFLOT", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablo/IFLOT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP R/3 (ECC) Table Guide</a> / <a href="../tablolar.html#m10">Maintenance and Customer Service</a></nav>
+<h1><code>IFLOT</code> table</h1>
+<p>Functional locations. Part of the Maintenance and Customer Service module in the SAP R/3 (ECC) database.</p>
+<p>Primary key: <code>MANDT, TPLNR</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>TPLNR</code></td><td>Functional location</td><td>CHAR (30)</td></tr>
+<tr><td><code>FLTYP</code></td><td>Functional location category</td><td>CHAR (1)</td></tr>
+<tr><td><code>TPLMA</code></td><td>Superior functional location</td><td>CHAR (30)</td></tr>
+<tr><td><code>ILOAN</code></td><td>Location and account assignment record</td><td>CHAR (12)</td></tr>
+<tr><td><code>IWERK</code></td><td>Maintenance planning plant</td><td>CHAR (4)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Object number (links to status and cost records)</td><td>CHAR (22)</td></tr>
+<tr><td><code>IEQUI</code></td><td>Equipment can be installed</td><td>CHAR (1)</td></tr>
+<tr><td><code>LVORM</code></td><td>Deletion flag (X: To be deleted)</td><td>CHAR (1)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Date of the last change</td><td>DATS (8)</td></tr>
+<tr><td><code>AENAM</code></td><td>User who made the last change</td><td>CHAR (12)</td></tr>
+<tr><td><code>ANSDT</code></td><td>Acquisition date</td><td>DATS (8)</td></tr>
+<tr><td><code>ANSWT</code></td><td>Acquisition value</td><td>CURR (13,2)</td></tr>
+<tr><td><code>BAUJJ</code></td><td>Year of construction</td><td>CHAR (4)</td></tr>
+<tr><td><code>BAUMM</code></td><td>Month of manufacture</td><td>CHAR (2)</td></tr>
+<tr><td><code>BEGRU</code></td><td>Authorization group</td><td>CHAR (4)</td></tr>
+<tr><td><code>BRGEW</code></td><td>Gross weight</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>DATAB</code></td><td>Validity start</td><td>DATS (8)</td></tr>
+<tr><td><code>EINZL</code></td><td>Only one piece of equipment can be installed at a time (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>EINZLI</code></td><td>Origin of the single installation indicator (inheritance indicator)</td><td>CHAR (1)</td></tr>
+<tr><td><code>EMATN</code></td><td>Manufacturer part material (MPN)</td><td>CHAR (18)</td></tr>
+<tr><td><code>EQART</code></td><td>Object type</td><td>CHAR (10)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record</td><td>CHAR (12)</td></tr>
+<tr><td><code>GEWEI</code></td><td>Weight unit</td><td>UNIT (3)</td></tr>
+<tr><td><code>GROES</code></td><td>Size or dimensions (free text)</td><td>CHAR (32)</td></tr>
+<tr><td><code>HANDLE</code></td><td>Internal ID of the handling unit</td><td>CHAR (22)</td></tr>
+<tr><td><code>HERST</code></td><td>Manufacturer</td><td>CHAR (30)</td></tr>
+<tr><td><code>IEQUII</code></td><td>Origin of the equipment installation permission (inheritance indicator)</td><td>CHAR (1)</td></tr>
+<tr><td><code>INGRP</code></td><td>Planner group</td><td>CHAR (3)</td></tr>
+<tr><td><code>INGRPI</code></td><td>Origin of the planner group (inheritance indicator)</td><td>CHAR (1)</td></tr>
+<tr><td><code>INVNR</code></td><td>Inventory number</td><td>CHAR (25)</td></tr>
+<tr><td><code>ISTYP</code></td><td>Functional location installation type</td><td>CHAR (1)</td></tr>
+<tr><td><code>IWERKI</code></td><td>Origin of the planning plant (inheritance indicator)</td><td>CHAR (1)</td></tr>
+<tr><td><code>MAPAR</code></td><td>Manufacturer part number</td><td>CHAR (30)</td></tr>
+<tr><td><code>MAPARI</code></td><td>Origin of the part number (inheritance indicator)</td><td>CHAR (1)</td></tr>
+<tr><td><code>MLANG</code></td><td>Original language</td><td>LANG (1)</td></tr>
+<tr><td><code>PM_OBJTY</code></td><td>Object type of the work center</td><td>CHAR (2)</td></tr>
+<tr><td><code>POSNR</code></td><td>Item number</td><td>NUMC (6)</td></tr>
+<tr><td><code>RBNR</code></td><td>Catalog profile</td><td>CHAR (9)</td></tr>
+<tr><td><code>RBNR_I</code></td><td>Origin of the catalog profile (inheritance indicator)</td><td>CHAR (1)</td></tr>
+<tr><td><code>SERGE</code></td><td>Manufacturer serial number</td><td>CHAR (30)</td></tr>
+<tr><td><code>SUBMT</code></td><td>Construction type</td><td>CHAR (18)</td></tr>
+<tr><td><code>SUBMTI</code></td><td>Origin of the construction type (inheritance indicator)</td><td>CHAR (1)</td></tr>
+<tr><td><code>TPLKZ</code></td><td>Structure indicator</td><td>CHAR (5)</td></tr>
+<tr><td><code>TRPNR</code></td><td>Reference functional location</td><td>CHAR (30)</td></tr>
+<tr><td><code>TYPBZ</code></td><td>Manufacturer&#x27;s model</td><td>CHAR (20)</td></tr>
+<tr><td><code>WAERS</code></td><td>Currency</td><td>CUKY (5)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ILOAN</code></td><td><a href="ILOA.html"><code>ILOA</code></a></td><td>ILOAN is equal</td></tr>
+<tr><td><code>OBJNR</code></td><td><a href="JEST.html"><code>JEST</code></a></td><td>OBJNR is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="QAPP.html"><code>QAPP</code></a>, <a href="ILOA.html"><code>ILOA</code></a>, <a href="IFLOTX.html"><code>IFLOTX</code></a>, <a href="T352R.html"><code>T352R</code></a>, <a href="IFLOS.html"><code>IFLOS</code></a>, <a href="TAPL.html"><code>TAPL</code></a>, <a href="TPST.html"><code>TPST</code></a>, <a href="IHSG.html"><code>IHSG</code></a>, <a href="IMAK.html"><code>IMAK</code></a>, <a href="S061.html"><code>S061</code></a>, <a href="S070.html"><code>S070</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/en/modules/11-bakim.md#iflot">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and R/3 are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/IFLOT.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

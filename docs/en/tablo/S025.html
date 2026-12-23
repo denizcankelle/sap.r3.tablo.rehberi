@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>S025 table: Production statistics: repetitive manufacturing | SAP R/3 (ECC)</title>
+<meta name="description" content="SAP R/3 (ECC) table S025: Production statistics: repetitive manufacturing. Descriptions and types of its 21 fields: MANDT, SSOUR, VRSIO, SPMON, SPTAG, SPWOC.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablo/S025.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/S025.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablo/S025.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP R/3 (ECC) Table Guide", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "S025", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablo/S025.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP R/3 (ECC) Table Guide</a> / <a href="../tablolar.html#m18">Logistics Information System (LIS)</a></nav>
+<h1><code>S025</code> table</h1>
+<p>Production statistics: repetitive manufacturing. Part of the Logistics Information System (LIS) module in the SAP R/3 (ECC) database.</p>
+<p>Primary key: <code>MANDT, SSOUR, VRSIO, SPMON, SPTAG, SPWOC, SPBUP, WERKS, DISPO, MATNR, VERID, MDV01, MDV02, AUFNR</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>SSOUR</code></td><td>Origin of the statistics data</td><td>CHAR (4)</td></tr>
+<tr><td><code>VRSIO</code></td><td>Version in the information structure (000: Actual)</td><td>CHAR (3)</td></tr>
+<tr><td><code>SPMON</code></td><td>Month (YYYYMM)</td><td>NUMC (6)</td></tr>
+<tr><td><code>SPTAG</code></td><td>Day</td><td>DATS (8)</td></tr>
+<tr><td><code>SPWOC</code></td><td>Week (YYYYWW)</td><td>NUMC (6)</td></tr>
+<tr><td><code>SPBUP</code></td><td>Posting period</td><td>NUMC (6)</td></tr>
+<tr><td><code>WERKS</code></td><td>Plant</td><td>CHAR (4)</td></tr>
+<tr><td><code>DISPO</code></td><td>MRP controller</td><td>CHAR (3)</td></tr>
+<tr><td><code>MATNR</code></td><td>Material number</td><td>CHAR (18)</td></tr>
+<tr><td><code>VERID</code></td><td>Production version</td><td>CHAR (4)</td></tr>
+<tr><td><code>MDV01</code></td><td>Production line</td><td>CHAR (8)</td></tr>
+<tr><td><code>MDV02</code></td><td>Planning ID 2</td><td>CHAR (8)</td></tr>
+<tr><td><code>AUFNR</code></td><td>Repetitive manufacturing order</td><td>CHAR (12)</td></tr>
+<tr><td><code>LMEIN</code></td><td>Base unit of measure</td><td>UNIT (3)</td></tr>
+<tr><td><code>PGMNG</code></td><td>Planned order quantity</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>WEMNG</code></td><td>Quantity received</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>IAMNG</code></td><td>Actual scrap quantity</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>PERIV</code></td><td>Fiscal year variant</td><td>CHAR (2)</td></tr>
+<tr><td><code>VWDAT</code></td><td>Internal number of the administrative data</td><td>NUMC (10)</td></tr>
+<tr><td><code>PAMNG</code></td><td>Fixed scrap quantity</td><td>QUAN (15,3)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS is equal</td></tr>
+<tr><td><code>MATNR</code></td><td><a href="MARA.html"><code>MARA</code></a></td><td>MATNR is equal</td></tr>
+<tr><td><code>AUFNR</code></td><td><a href="AUFK.html"><code>AUFK</code></a></td><td>AUFNR is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/en/modules/19-lis.md#s025">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and R/3 are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/S025.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

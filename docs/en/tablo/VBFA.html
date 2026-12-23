@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VBFA table: Sales document flow | SAP R/3 (ECC)</title>
+<meta name="description" content="SAP R/3 (ECC) table VBFA: Sales document flow. Descriptions and types of its 38 fields: MANDT, VBELV, POSNV, VBELN, POSNN, VBTYP_N.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablo/VBFA.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/VBFA.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablo/VBFA.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP R/3 (ECC) Table Guide", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VBFA", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablo/VBFA.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP R/3 (ECC) Table Guide</a> / <a href="../tablolar.html#m5">Sales, Shipping and Billing</a></nav>
+<h1><code>VBFA</code> table</h1>
+<p>Sales document flow. Part of the Sales, Shipping and Billing module in the SAP R/3 (ECC) database.</p>
+<p class="not">The preceding document is in <code>VBELV</code>, the subsequent document in <code>VBELN</code>. The same pair of documents can have several rows.</p>
+<p class="not">In S/4HANA the key is the <code>RUUID</code> field.</p>
+<p>Primary key: <code>MANDT, VBELV, POSNV, VBELN, POSNN, VBTYP_N</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>VBELV</code></td><td>Preceding document</td><td>CHAR (10)</td></tr>
+<tr><td><code>POSNV</code></td><td>Item of the preceding document</td><td>NUMC (6)</td></tr>
+<tr><td><code>VBELN</code></td><td>Subsequent document</td><td>CHAR (10)</td></tr>
+<tr><td><code>POSNN</code></td><td>Item of the subsequent document</td><td>NUMC (6)</td></tr>
+<tr><td><code>VBTYP_N</code></td><td>Category of the subsequent document (J: Delivery, M: Invoice, R: Goods movement)</td><td>CHAR (1)</td></tr>
+<tr><td><code>VBTYP_V</code></td><td>Category of the preceding document</td><td>CHAR (1)</td></tr>
+<tr><td><code>RFMNG</code></td><td>Transferred quantity (base unit)</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>MEINS</code></td><td>Base unit of measure</td><td>UNIT (3)</td></tr>
+<tr><td><code>RFWRT</code></td><td>Transferred amount</td><td>CURR (15,2)</td></tr>
+<tr><td><code>PLMIN</code></td><td>Sign of the quantity (+, -, blank)</td><td>CHAR (1)</td></tr>
+<tr><td><code>MATNR</code></td><td>Material number</td><td>CHAR (18)</td></tr>
+<tr><td><code>BWART</code></td><td>Movement or transaction type</td><td>CHAR (3)</td></tr>
+<tr><td><code>MJAHR</code></td><td>Material document year</td><td>NUMC (4)</td></tr>
+<tr><td><code>STUFE</code></td><td>Flow level</td><td>NUMC (2)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>ERZET</code></td><td>Creation time</td><td>TIMS (6)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Date of the last change</td><td>DATS (8)</td></tr>
+<tr><td><code>VRKME</code></td><td>Sales unit</td><td>UNIT (3)</td></tr>
+<tr><td><code>WAERS</code></td><td>Currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>SOBKZ</code></td><td>Special stock indicator</td><td>CHAR (1)</td></tr>
+<tr><td><code>BDART</code></td><td>Requirements type</td><td>CHAR (1)</td></tr>
+<tr><td><code>PLART</code></td><td>Planning type</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAQUI</code></td><td>Transfer order was confirmed (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>LGNUM</code></td><td>Warehouse number</td><td>CHAR (3)</td></tr>
+<tr><td><code>WBSTA</code></td><td>Goods movement status</td><td>CHAR (1)</td></tr>
+<tr><td><code>FKTYP</code></td><td>Billing category</td><td>CHAR (1)</td></tr>
+<tr><td><code>FPLNR</code></td><td>Billing plan number</td><td>CHAR (10)</td></tr>
+<tr><td><code>FPLTR</code></td><td>Billing plan item</td><td>NUMC (6)</td></tr>
+<tr><td><code>BRGEW</code></td><td>Gross weight</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>NTGEW</code></td><td>Net weight</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>GEWEI</code></td><td>Weight unit</td><td>UNIT (3)</td></tr>
+<tr><td><code>VOLUM</code></td><td>Volume</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>VOLEH</code></td><td>Volume unit</td><td>UNIT (3)</td></tr>
+<tr><td><code>CMETH</code></td><td>Quantity calculation method</td><td>CHAR (1)</td></tr>
+<tr><td><code>LOGSYS</code></td><td>Logical system</td><td>CHAR (10)</td></tr>
+<tr><td><code>ABGES</code></td><td>Guaranteed percentage</td><td>DEC (5,2)</td></tr>
+<tr><td><code>KZBEF</code></td><td>Inventory management is active indicator</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>VBELV, POSNV</code></td><td><a href="VBAP.html"><code>VBAP</code></a></td><td>VBELN = VBELV and POSNR = POSNV</td></tr>
+<tr><td><code>MATNR</code></td><td><a href="MARA.html"><code>MARA</code></a></td><td>MATNR is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/en/modules/06-satis.md#vbfa">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and R/3 are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/VBFA.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

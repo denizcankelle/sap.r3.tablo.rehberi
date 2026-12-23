@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>COEP table: Controlling document line items | SAP R/3 (ECC)</title>
+<meta name="description" content="SAP R/3 (ECC) table COEP: Controlling document line items. Descriptions and types of its 79 fields: MANDT, KOKRS, BELNR, BUZEI, GJAHR, OBJNR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablo/COEP.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/COEP.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablo/COEP.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP R/3 (ECC) Table Guide", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "COEP", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablo/COEP.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP R/3 (ECC) Table Guide</a> / <a href="../tablolar.html#m2">Controlling (Cost Accounting)</a></nav>
+<h1><code>COEP</code> table</h1>
+<p>Controlling document line items. Part of the Controlling (Cost Accounting) module in the SAP R/3 (ECC) database.</p>
+<p class="not"><code>OBJNR</code> is the cost object (cost center, order, WBS element). Amounts are signed.</p>
+<p class="not">In S/4HANA actual postings (<code>WRTTP</code> 04) are in <code>ACDOCA</code>; the view <code>V_COEP</code> provides the old structure.</p>
+<p>Primary key: <code>MANDT, KOKRS, BELNR, BUZEI</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Controlling area</td><td>CHAR (4)</td></tr>
+<tr><td><code>BELNR</code></td><td>Document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>BUZEI</code></td><td>Line item number within the document</td><td>NUMC (3)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Fiscal year</td><td>NUMC (4)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Object number (links to status and cost records)</td><td>CHAR (22)</td></tr>
+<tr><td><code>KSTAR</code></td><td>Cost element</td><td>CHAR (10)</td></tr>
+<tr><td><code>PERIO</code></td><td>Period</td><td>NUMC (3)</td></tr>
+<tr><td><code>WRTTP</code></td><td>Value type (04: Actual, 11: Statistical actual)</td><td>CHAR (2)</td></tr>
+<tr><td><code>VERSN</code></td><td>Version</td><td>CHAR (3)</td></tr>
+<tr><td><code>WTGBTR</code></td><td>Amount in transaction currency</td><td>CURR (15,2)</td></tr>
+<tr><td><code>WOGBTR</code></td><td>Amount in object currency</td><td>CURR (15,2)</td></tr>
+<tr><td><code>WKGBTR</code></td><td>Amount in controlling area currency</td><td>CURR (15,2)</td></tr>
+<tr><td><code>MBGBTR</code></td><td>Quantity</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>BEKNZ</code></td><td>Debit/credit indicator</td><td>CHAR (1)</td></tr>
+<tr><td><code>SGTXT</code></td><td>Item text</td><td>CHAR (50)</td></tr>
+<tr><td><code>LEDNR</code></td><td>Ledger</td><td>CHAR (2)</td></tr>
+<tr><td><code>TWAER</code></td><td>Transaction currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>MEGBTR</code></td><td>Total quantity</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>MEINB</code></td><td>Unit of measure recorded</td><td>UNIT (3)</td></tr>
+<tr><td><code>MEINH</code></td><td>Unit of measure</td><td>UNIT (3)</td></tr>
+<tr><td><code>VRGNG</code></td><td>Business transaction</td><td>CHAR (4)</td></tr>
+<tr><td><code>HRKFT</code></td><td>Origin group</td><td>CHAR (14)</td></tr>
+<tr><td><code>VBUND</code></td><td>Trading partner company</td><td>CHAR (6)</td></tr>
+<tr><td><code>PARGB</code></td><td>Partner business area</td><td>CHAR (4)</td></tr>
+<tr><td><code>PAROB</code></td><td>Partner object</td><td>CHAR (22)</td></tr>
+<tr><td><code>PAROB1</code></td><td>Partner object (source)</td><td>CHAR (22)</td></tr>
+<tr><td><code>USPOB</code></td><td>Source object of the cost</td><td>CHAR (22)</td></tr>
+<tr><td><code>OWAER</code></td><td>Object currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>MATNR</code></td><td>Material number</td><td>CHAR (18)</td></tr>
+<tr><td><code>WERKS</code></td><td>Plant</td><td>CHAR (4)</td></tr>
+<tr><td><code>EBELN</code></td><td>Purchasing document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>EBELP</code></td><td>Purchasing document item</td><td>NUMC (5)</td></tr>
+<tr><td><code>PERNR</code></td><td>Personnel number</td><td>NUMC (8)</td></tr>
+<tr><td><code>GKONT</code></td><td>Offsetting account</td><td>CHAR (10)</td></tr>
+<tr><td><code>GKOAR</code></td><td>Type of the offsetting account</td><td>CHAR (1)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>GSBER</code></td><td>Business area</td><td>CHAR (4)</td></tr>
+<tr><td><code>FKBER</code></td><td>Functional area</td><td>CHAR (16)</td></tr>
+<tr><td><code>LSTAR</code></td><td>Activity type</td><td>CHAR (6)</td></tr>
+<tr><td><code>WKFBTR</code></td><td>Fixed amount in controlling area currency</td><td>CURR (15,2)</td></tr>
+<tr><td><code>REFBZ</code></td><td>Item of the reference document</td><td>NUMC (3)</td></tr>
+<tr><td><code>SEGMENT</code></td><td>Segment</td><td>CHAR (10)</td></tr>
+<tr><td><code>BWSTRAT</code></td><td>Price determination strategy</td><td>CHAR (1)</td></tr>
+<tr><td><code>BELTP</code></td><td>Debt type</td><td>NUMC (1)</td></tr>
+<tr><td><code>BTRKL</code></td><td>Amount class</td><td>NUMC (2)</td></tr>
+<tr><td><code>BUDGET_PD</code></td><td>Budget period</td><td>CHAR (10)</td></tr>
+<tr><td><code>BW_REFBZ</code></td><td>Document line in the transaction version</td><td>NUMC (3)</td></tr>
+<tr><td><code>DABRZ</code></td><td>Reconciliation reference date (receiver)</td><td>DATS (8)</td></tr>
+<tr><td><code>ERLKZ</code></td><td>Item completed (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>GEBER</code></td><td>Fund</td><td>CHAR (10)</td></tr>
+<tr><td><code>GRANT_NBR</code></td><td>Grant</td><td>CHAR (20)</td></tr>
+<tr><td><code>LOGSYSO</code></td><td>Logical system of the object</td><td>CHAR (10)</td></tr>
+<tr><td><code>LOGSYSP</code></td><td>Logical system of the partner object</td><td>CHAR (10)</td></tr>
+<tr><td><code>MBFBTR</code></td><td>Fixed quantity entered</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>MEFBTR</code></td><td>Fixed quantity</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>MVFLG</code></td><td>Quantity is incomplete indicator</td><td>CHAR (1)</td></tr>
+<tr><td><code>OBJNR_HK</code></td><td>Source object</td><td>CHAR (22)</td></tr>
+<tr><td><code>OBJNR_N1</code></td><td>Secondary account assignment 1</td><td>CHAR (22)</td></tr>
+<tr><td><code>OBJNR_N2</code></td><td>Secondary account assignment 2</td><td>CHAR (22)</td></tr>
+<tr><td><code>OBJNR_N3</code></td><td>Secondary account assignment 3</td><td>CHAR (22)</td></tr>
+<tr><td><code>PAFBTR</code></td><td>Fixed price variance</td><td>CURR (15,2)</td></tr>
+<tr><td><code>PAGBTR</code></td><td>Total price variance</td><td>CURR (15,2)</td></tr>
+<tr><td><code>PAOBJNR</code></td><td>Profitability segment number</td><td>NUMC (10)</td></tr>
+<tr><td><code>PBUKRS</code></td><td>Partner company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>PFKBER</code></td><td>Partner functional area</td><td>CHAR (16)</td></tr>
+<tr><td><code>PGEBER</code></td><td>Partner fund</td><td>CHAR (10)</td></tr>
+<tr><td><code>PGRANT_NBR</code></td><td>Partner grant</td><td>CHAR (20)</td></tr>
+<tr><td><code>PKSTAR</code></td><td>Partner cost element</td><td>CHAR (10)</td></tr>
+<tr><td><code>PRODPER</code></td><td>Month of manufacture</td><td>-</td></tr>
+<tr><td><code>PSCOPE</code></td><td>Partner object class</td><td>CHAR (2)</td></tr>
+<tr><td><code>PSEGMENT</code></td><td>Partner segment</td><td>CHAR (10)</td></tr>
+<tr><td><code>QMNUM</code></td><td>Notification number</td><td>CHAR (12)</td></tr>
+<tr><td><code>RBEST</code></td><td>Commitment reference document category</td><td>NUMC (3)</td></tr>
+<tr><td><code>REFBZ_FI</code></td><td>Item of the accounting document</td><td>NUMC (3)</td></tr>
+<tr><td><code>SCOPE</code></td><td>Object class (OCOST: Overhead, PRODT: Production, INVST: Investment)</td><td>CHAR (2)</td></tr>
+<tr><td><code>TIMESTMP</code></td><td>Time stamp of the record</td><td>DEC (16)</td></tr>
+<tr><td><code>ZEKKN</code></td><td>Account assignment sequence number</td><td>NUMC (2)</td></tr>
+<tr><td><code>ZLENR</code></td><td>Item of the source document</td><td>NUMC (3)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>KOKRS, BELNR</code></td><td><a href="COBK.html"><code>COBK</code></a></td><td>Both fields are equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="COEPT.html"><code>COEPT</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/en/modules/03-kontrol.md#coep">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and R/3 are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/COEP.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

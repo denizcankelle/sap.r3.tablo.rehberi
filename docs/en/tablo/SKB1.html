@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SKB1 table: G/L account master (company code level) | SAP R/3 (ECC)</title>
+<meta name="description" content="SAP R/3 (ECC) table SKB1: G/L account master (company code level). Descriptions and types of its 41 fields: MANDT, BUKRS, SAKNR, WAERS, MITKZ, XOPVW.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablo/SKB1.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/SKB1.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablo/SKB1.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP R/3 (ECC) Table Guide", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SKB1", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablo/SKB1.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP R/3 (ECC) Table Guide</a> / <a href="../tablolar.html#m0">Finance and General Ledger</a></nav>
+<h1><code>SKB1</code> table</h1>
+<p>G/L account master (company code level). Part of the Finance and General Ledger module in the SAP R/3 (ECC) database.</p>
+<p>Primary key: <code>MANDT, BUKRS, SAKNR</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>SAKNR</code></td><td>G/L account number</td><td>CHAR (10)</td></tr>
+<tr><td><code>WAERS</code></td><td>Account currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>MITKZ</code></td><td>Reconciliation account type (D: Customer, K: Vendor, A: Asset); blank means it is not a reconciliation account</td><td>CHAR (1)</td></tr>
+<tr><td><code>XOPVW</code></td><td>Open item management (X: Yes)</td><td>CHAR (1)</td></tr>
+<tr><td><code>XKRES</code></td><td>Line item display (X: Yes)</td><td>CHAR (1)</td></tr>
+<tr><td><code>XINTB</code></td><td>Open for automatic postings only</td><td>CHAR (1)</td></tr>
+<tr><td><code>FSTAG</code></td><td>Field status group</td><td>CHAR (4)</td></tr>
+<tr><td><code>MWSKZ</code></td><td>Tax category</td><td>CHAR (2)</td></tr>
+<tr><td><code>ALTKT</code></td><td>Account number in the country chart of accounts</td><td>CHAR (10)</td></tr>
+<tr><td><code>FDLEV</code></td><td>Cash planning level</td><td>CHAR (2)</td></tr>
+<tr><td><code>XSPEB</code></td><td>Blocked for posting</td><td>CHAR (1)</td></tr>
+<tr><td><code>XLOEB</code></td><td>Deletion flag</td><td>CHAR (1)</td></tr>
+<tr><td><code>BEGRU</code></td><td>Authorization group</td><td>CHAR (4)</td></tr>
+<tr><td><code>BEWGP</code></td><td>Valuation group</td><td>CHAR (10)</td></tr>
+<tr><td><code>BUSAB</code></td><td>Accounting clerk</td><td>CHAR (2)</td></tr>
+<tr><td><code>DATLZ</code></td><td>Date of the last interest calculation run</td><td>DATS (8)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record</td><td>CHAR (12)</td></tr>
+<tr><td><code>FDGRV</code></td><td>Cash planning group</td><td>CHAR (10)</td></tr>
+<tr><td><code>FIPLS</code></td><td>Financial budget item</td><td>NUMC (3)</td></tr>
+<tr><td><code>FIPOS</code></td><td>Commitment item</td><td>CHAR (14)</td></tr>
+<tr><td><code>HBKID</code></td><td>Short key of our own bank</td><td>CHAR (5)</td></tr>
+<tr><td><code>HKTID</code></td><td>Short key of our own bank account</td><td>CHAR (5)</td></tr>
+<tr><td><code>INFKY</code></td><td>Inflation key</td><td>CHAR (8)</td></tr>
+<tr><td><code>KDFSL</code></td><td>Exchange rate difference key</td><td>CHAR (4)</td></tr>
+<tr><td><code>MCAKEY</code></td><td>Multiple currency accounting key</td><td>-</td></tr>
+<tr><td><code>STEXT</code></td><td>Name of the physical inventory</td><td>CHAR (50)</td></tr>
+<tr><td><code>TOGRU</code></td><td>Tolerance group</td><td>CHAR (4)</td></tr>
+<tr><td><code>VZSKZ</code></td><td>Interest calculation indicator</td><td>CHAR (1)</td></tr>
+<tr><td><code>WMETH</code></td><td>Account is managed in an external system indicator</td><td>CHAR (2)</td></tr>
+<tr><td><code>XGKON</code></td><td>Cash receipt and disbursement account (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>XLGCLR</code></td><td>Clearing specific to the ledger group (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>XMITK</code></td><td>Entry in the reconciliation account is allowed (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>XMWNO</code></td><td>Posting without a tax code is allowed (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>XNKON</code></td><td>Item of the automatic posting is completed manually (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>XSALH</code></td><td>Balance only in local currency (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZINDT</code></td><td>Reference date of the last interest calculation</td><td>DATS (8)</td></tr>
+<tr><td><code>ZINRT</code></td><td>Interest calculation frequency (months)</td><td>NUMC (2)</td></tr>
+<tr><td><code>ZUAWA</code></td><td>Sort key that fills the assignment field</td><td>CHAR (3)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>SAKNR</code></td><td><a href="SKA1.html"><code>SKA1</code></a></td><td>SAKNR is equal, KTOPL is the chart of accounts of the company code (T001)</td></tr>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="BSEG.html"><code>BSEG</code></a>, <a href="VBSEGS.html"><code>VBSEGS</code></a>, <a href="BSIX.html"><code>BSIX</code></a>, <a href="HIMA.html"><code>HIMA</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/en/modules/01-finans.md#skb1">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and R/3 are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/SKB1.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

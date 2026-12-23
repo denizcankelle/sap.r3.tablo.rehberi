@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>S006 table: Sales statistics: sales representative | SAP R/3 (ECC)</title>
+<meta name="description" content="SAP R/3 (ECC) table S006: Sales statistics: sales representative. Descriptions and types of its 28 fields: MANDT, SSOUR, VRSIO, SPMON, SPTAG, SPWOC.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablo/S006.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/S006.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablo/S006.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP R/3 (ECC) Table Guide", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "S006", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablo/S006.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP R/3 (ECC) Table Guide</a> / <a href="../tablolar.html#m18">Logistics Information System (LIS)</a></nav>
+<h1><code>S006</code> table</h1>
+<p>Sales statistics: sales representative. Part of the Logistics Information System (LIS) module in the SAP R/3 (ECC) database.</p>
+<p>Primary key: <code>MANDT, SSOUR, VRSIO, SPMON, SPTAG, SPWOC, SPBUP, VRTNR, VKORG, VTWEG, SPART, KUNNR, MATNR</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>SSOUR</code></td><td>Origin of the statistics data</td><td>CHAR (4)</td></tr>
+<tr><td><code>VRSIO</code></td><td>Version in the information structure (000: Actual)</td><td>CHAR (3)</td></tr>
+<tr><td><code>SPMON</code></td><td>Month (YYYYMM)</td><td>NUMC (6)</td></tr>
+<tr><td><code>SPTAG</code></td><td>Day</td><td>DATS (8)</td></tr>
+<tr><td><code>SPWOC</code></td><td>Week (YYYYWW)</td><td>NUMC (6)</td></tr>
+<tr><td><code>SPBUP</code></td><td>Posting period</td><td>NUMC (6)</td></tr>
+<tr><td><code>VRTNR</code></td><td>Sales representative number</td><td>NUMC (8)</td></tr>
+<tr><td><code>VKORG</code></td><td>Sales organization</td><td>CHAR (4)</td></tr>
+<tr><td><code>VTWEG</code></td><td>Distribution channel</td><td>CHAR (2)</td></tr>
+<tr><td><code>SPART</code></td><td>Division</td><td>CHAR (2)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Customer number</td><td>CHAR (10)</td></tr>
+<tr><td><code>MATNR</code></td><td>Material number</td><td>CHAR (18)</td></tr>
+<tr><td><code>STWAE</code></td><td>Statistics currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>BASME</code></td><td>Base unit of measure</td><td>UNIT (3)</td></tr>
+<tr><td><code>AENETWR</code></td><td>Net amount of incoming orders</td><td>CURR (19,2)</td></tr>
+<tr><td><code>AEMENGE</code></td><td>Quantity of incoming orders</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>RENETWR</code></td><td>Net amount of returns received</td><td>CURR (19,2)</td></tr>
+<tr><td><code>REMENGE</code></td><td>Quantity of returns received</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>UMNETWR</code></td><td>Net amount billed</td><td>CURR (19,2)</td></tr>
+<tr><td><code>UMMENGE</code></td><td>Quantity billed</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>UMWAVWR</code></td><td>Cost of the quantity billed</td><td>CURR (19,2)</td></tr>
+<tr><td><code>GUNETWR</code></td><td>Net amount of credit memos</td><td>CURR (19,2)</td></tr>
+<tr><td><code>GUMENGE</code></td><td>Credit memo quantity</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>ANZAUPOS</code></td><td>Number of order items</td><td>DEC (9)</td></tr>
+<tr><td><code>ANZREPOS</code></td><td>Number of returns items</td><td>DEC (9)</td></tr>
+<tr><td><code>PERIV</code></td><td>Fiscal year variant</td><td>CHAR (2)</td></tr>
+<tr><td><code>VWDAT</code></td><td>Internal number of the administrative data</td><td>NUMC (10)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>VKORG</code></td><td><a href="TVKO.html"><code>TVKO</code></a></td><td>VKORG is equal</td></tr>
+<tr><td><code>KUNNR</code></td><td><a href="KNA1.html"><code>KNA1</code></a></td><td>KUNNR is equal</td></tr>
+<tr><td><code>MATNR</code></td><td><a href="MARA.html"><code>MARA</code></a></td><td>MATNR is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/en/modules/19-lis.md#s006">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and R/3 are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/S006.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

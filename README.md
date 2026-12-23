@@ -1,3 +1,5 @@
+[English](en/README.md)
+
 # SAP R/3 (ECC) Tablo Rehberi
 
 SAP R/3 ve SAP ECC'nin en çok kullanılan tabloları için modüllere ayrılmış Türkçe başvuru kaynağı. 1.927 tablo ve 28.010 alan; anahtarları, tipleri, açıklamaları ve ilişkileriyle burada.

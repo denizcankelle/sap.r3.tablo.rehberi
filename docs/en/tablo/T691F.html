@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>T691F table: Automatic credit control rules | SAP R/3 (ECC)</title>
+<meta name="description" content="SAP R/3 (ECC) table T691F: Automatic credit control rules. Descriptions and types of its 31 fields: MANDT, KKBER, CTLPC, CRMGR, CRDBI, CRPRC.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablo/T691F.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/T691F.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablo/T691F.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP R/3 (ECC) Table Guide", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "T691F", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablo/T691F.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP R/3 (ECC) Table Guide</a> / <a href="../tablolar.html#m1">Customers, Vendors and Business Partners</a></nav>
+<h1><code>T691F</code> table</h1>
+<p>Automatic credit control rules. Part of the Customers, Vendors and Business Partners module in the SAP R/3 (ECC) database.</p>
+<p class="not">Determines, by credit control area, risk category and credit group, which check issues a warning or a block (OVA8).</p>
+<p>Primary key: <code>MANDT, KKBER, CTLPC, CRMGR</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>KKBER</code></td><td>Credit control area</td><td>CHAR (4)</td></tr>
+<tr><td><code>CTLPC</code></td><td>Risk category</td><td>CHAR (3)</td></tr>
+<tr><td><code>CRMGR</code></td><td>Document credit group</td><td>CHAR (2)</td></tr>
+<tr><td><code>CRDBI</code></td><td>Vendor balance is also taken into account (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>CRPRC</code></td><td>Allowed deviation in the document value (percent)</td><td>NUMC (3)</td></tr>
+<tr><td><code>CRCRE</code></td><td>Order change accepted in the check</td><td>CHAR (1)</td></tr>
+<tr><td><code>DKLIM</code></td><td>Default credit limit (if the customer has no record)</td><td>CURR (15,2)</td></tr>
+<tr><td><code>SEAAF</code></td><td>Seasonal limit increase (percent)</td><td>NUMC (3)</td></tr>
+<tr><td><code>TAGEF</code></td><td>Number of days without a new inspection</td><td>NUMC (3)</td></tr>
+<tr><td><code>CMPAA</code></td><td>Static credit limit check (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>STVAW</code></td><td>Open orders are included in the static check (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>STVLW</code></td><td>Open deliveries are included in the static check (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>STREA</code></td><td>System response to the static check</td><td>CHAR (1)</td></tr>
+<tr><td><code>STSET</code></td><td>Document is blocked by the static check (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>CMPAB</code></td><td>Dynamic credit limit check (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>WSWIN</code></td><td>Horizon of the dynamic check</td><td>NUMC (3)</td></tr>
+<tr><td><code>WSREA</code></td><td>System response to the dynamic check (A: Warning, B: Error; C and D add the excess amount to the same response)</td><td>CHAR (1)</td></tr>
+<tr><td><code>WLSET</code></td><td>Document is blocked by the dynamic check (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>CMPAC</code></td><td>Maximum document value check (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>MAVAL</code></td><td>Maximum document value</td><td>CURR (15,2)</td></tr>
+<tr><td><code>MAREA</code></td><td>System response to the maximum amount check</td><td>CHAR (1)</td></tr>
+<tr><td><code>MASET</code></td><td>Document is blocked by the maximum amount check (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>CMPAD</code></td><td>Critical field change check (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>FSREA</code></td><td>System response to the critical field check</td><td>CHAR (1)</td></tr>
+<tr><td><code>FSSET</code></td><td>Document is blocked by the critical field check (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>CMPAE</code></td><td>Credit review date check (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>RVTOL</code></td><td>Tolerance days for the review date</td><td>NUMC (3)</td></tr>
+<tr><td><code>RSREA</code></td><td>System response to the review date check</td><td>CHAR (1)</td></tr>
+<tr><td><code>RESET</code></td><td>Document is blocked by the review date check (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>REGUL</code></td><td>Central customer indicator</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>KKBER</code></td><td><a href="T014.html"><code>T014</code></a></td><td>KKBER is equal</td></tr>
+<tr><td><code>CTLPC, KKBER</code></td><td><a href="T691A.html"><code>T691A</code></a></td><td>All fields are equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="T691G.html"><code>T691G</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/en/modules/02-musteri-satici.md#t691f">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and R/3 are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/T691F.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

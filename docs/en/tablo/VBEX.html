@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VBEX table: Export control data of the sales document | SAP R/3 (ECC)</title>
+<meta name="description" content="SAP R/3 (ECC) table VBEX: Export control data of the sales document. Descriptions and types of its 13 fields: MANDT, VBELN, POSNR, GEGRU, ALNUM, EMBGR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablo/VBEX.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/VBEX.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablo/VBEX.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP R/3 (ECC) Table Guide", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VBEX", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablo/VBEX.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP R/3 (ECC) Table Guide</a> / <a href="../tablolar.html#m24">Foreign Trade and Customs</a></nav>
+<h1><code>VBEX</code> table</h1>
+<p>Export control data of the sales document. Part of the Foreign Trade and Customs module in the SAP R/3 (ECC) database.</p>
+<p>Primary key: <code>MANDT, VBELN, POSNR, GEGRU</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>VBELN</code></td><td>Sales and distribution document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>POSNR</code></td><td>Item number</td><td>NUMC (6)</td></tr>
+<tr><td><code>GEGRU</code></td><td>Legal regulation</td><td>CHAR (2)</td></tr>
+<tr><td><code>ALNUM</code></td><td>Export control class</td><td>CHAR (14)</td></tr>
+<tr><td><code>EMBGR</code></td><td>Embargo group</td><td>CHAR (14)</td></tr>
+<tr><td><code>GEART</code></td><td>License type</td><td>CHAR (4)</td></tr>
+<tr><td><code>GENNR</code></td><td>Pre-packed generic material</td><td>CHAR (10)</td></tr>
+<tr><td><code>EXKUA</code></td><td>Export license rate</td><td>DEC (9,5)</td></tr>
+<tr><td><code>EXWAE</code></td><td>Currency of the export license</td><td>CUKY (5)</td></tr>
+<tr><td><code>MODCO</code></td><td>Indicator of whether the record was changed manually or by the system</td><td>CHAR (1)</td></tr>
+<tr><td><code>AHBAS</code></td><td>Document category on which it is based</td><td>CHAR (3)</td></tr>
+<tr><td><code>SECGK</code></td><td>Special attribute for legal control</td><td>CHAR (5)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>VBELN</code></td><td><a href="VBAK.html"><code>VBAK</code></a></td><td>VBELN is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/en/modules/25-dis-ticaret.md#vbex">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and R/3 are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/VBEX.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

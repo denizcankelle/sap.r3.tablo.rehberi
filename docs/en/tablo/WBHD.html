@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WBHD table: Trading contract business data | SAP R/3 (ECC)</title>
+<meta name="description" content="SAP R/3 (ECC) table WBHD: Trading contract business data. Descriptions and types of its 32 fields: MANDT, TKONN, TPOSN, TPOSN_SUB, ELIFN, EKORG.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablo/WBHD.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/WBHD.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablo/WBHD.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP R/3 (ECC) Table Guide", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "WBHD", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablo/WBHD.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP R/3 (ECC) Table Guide</a> / <a href="../tablolar.html#m24">Foreign Trade and Customs</a></nav>
+<h1><code>WBHD</code> table</h1>
+<p>Trading contract business data. Part of the Foreign Trade and Customs module in the SAP R/3 (ECC) database.</p>
+<p>Primary key: <code>MANDT, TKONN, TPOSN, TPOSN_SUB</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>TKONN</code></td><td>Trading contract number</td><td>CHAR (10)</td></tr>
+<tr><td><code>TPOSN</code></td><td>Contract item</td><td>NUMC (6)</td></tr>
+<tr><td><code>TPOSN_SUB</code></td><td>Contract subitem</td><td>NUMC (6)</td></tr>
+<tr><td><code>ELIFN</code></td><td>Account number of the vendor</td><td>CHAR (10)</td></tr>
+<tr><td><code>EKORG</code></td><td>Purchasing organization</td><td>CHAR (4)</td></tr>
+<tr><td><code>EKGRP</code></td><td>Purchasing group</td><td>CHAR (3)</td></tr>
+<tr><td><code>IHREZ</code></td><td>Reference of the counterparty</td><td>CHAR (12)</td></tr>
+<tr><td><code>EBDAT</code></td><td>Purchasing document date</td><td>DATS (8)</td></tr>
+<tr><td><code>EINDT</code></td><td>Delivery date</td><td>DATS (8)</td></tr>
+<tr><td><code>ZTERM</code></td><td>Payment terms</td><td>CHAR (4)</td></tr>
+<tr><td><code>VALDT</code></td><td>Fixed value date</td><td>DATS (8)</td></tr>
+<tr><td><code>PRSDT_SD</code></td><td>Sales pricing date</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record</td><td>CHAR (12)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>ERZET</code></td><td>Creation time</td><td>TIMS (6)</td></tr>
+<tr><td><code>IHRAN</code></td><td>Date of the vendor&#x27;s quotation</td><td>DATS (8)</td></tr>
+<tr><td><code>ZLSCH</code></td><td>Payment method</td><td>CHAR (1)</td></tr>
+<tr><td><code>LABNR</code></td><td>Vendor&#x27;s order confirmation number</td><td>CHAR (20)</td></tr>
+<tr><td><code>KZAZU</code></td><td>Orders can be combined in one delivery (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>LCNUM</code></td><td>Financial document (letter of credit) number</td><td>CHAR (10)</td></tr>
+<tr><td><code>ABSSC</code></td><td>Payment guarantee procedure</td><td>CHAR (6)</td></tr>
+<tr><td><code>AKPRZ</code></td><td>Amortization percentage (financial document)</td><td>DEC (5,2)</td></tr>
+<tr><td><code>KUFIX</code></td><td>Exchange rate is fixed (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>BSTYP</code></td><td>Document category</td><td>CHAR (1)</td></tr>
+<tr><td><code>BSART</code></td><td>Document type</td><td>CHAR (4)</td></tr>
+<tr><td><code>VSART</code></td><td>Insurance type</td><td>CHAR (2)</td></tr>
+<tr><td><code>BSTKD_E</code></td><td>Ship-to party&#x27;s purchase order number</td><td>CHAR (35)</td></tr>
+<tr><td><code>POSEX_E</code></td><td>Item number in the ship-to party&#x27;s purchase order</td><td>CHAR (6)</td></tr>
+<tr><td><code>BSTKD</code></td><td>Customer&#x27;s purchase order number</td><td>CHAR (35)</td></tr>
+<tr><td><code>BSTDK</code></td><td>Customer purchase order date</td><td>DATS (8)</td></tr>
+<tr><td><code>BSTDK_E</code></td><td>Ship-to party&#x27;s purchase order date</td><td>DATS (8)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>EKORG</code></td><td><a href="T024E.html"><code>T024E</code></a></td><td>EKORG is equal</td></tr>
+<tr><td><code>TKONN</code></td><td><a href="WBHK.html"><code>WBHK</code></a></td><td>TKONN is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/en/modules/25-dis-ticaret.md#wbhd">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and R/3 are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/WBHD.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>
