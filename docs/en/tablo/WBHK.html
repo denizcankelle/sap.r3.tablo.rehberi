@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WBHK table: Trading contract header (Global Trade) | SAP R/3 (ECC)</title>
+<meta name="description" content="SAP R/3 (ECC) table WBHK: Trading contract header (Global Trade). Descriptions and types of its 64 fields: MANDT, TKONN, TCTYP, KUNNR, BTBSTA, TKWAERS.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablo/WBHK.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/WBHK.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablo/WBHK.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP R/3 (ECC) Table Guide", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "WBHK", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablo/WBHK.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP R/3 (ECC) Table Guide</a> / <a href="../tablolar.html#m24">Foreign Trade and Customs</a></nav>
+<h1><code>WBHK</code> table</h1>
+<p>Trading contract header (Global Trade). Part of the Foreign Trade and Customs module in the SAP R/3 (ECC) database.</p>
+<p>Primary key: <code>MANDT, TKONN</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>TKONN</code></td><td>Trading contract number</td><td>CHAR (10)</td></tr>
+<tr><td><code>TCTYP</code></td><td>Trading contract type</td><td>CHAR (4)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Customer number</td><td>CHAR (10)</td></tr>
+<tr><td><code>BTBSTA</code></td><td>Processing status of the contract</td><td>CHAR (1)</td></tr>
+<tr><td><code>TKWAERS</code></td><td>Currency of the contract</td><td>CUKY (5)</td></tr>
+<tr><td><code>TKRATE</code></td><td>Exchange rate of the contract</td><td>DEC (9,5)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record</td><td>CHAR (12)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>ERZEIT</code></td><td>Creation time</td><td>TIMS (6)</td></tr>
+<tr><td><code>AENAM</code></td><td>User who made the last change</td><td>CHAR (12)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Date of the last change</td><td>DATS (8)</td></tr>
+<tr><td><code>AEZEIT</code></td><td>Time of the last change</td><td>TIMS (6)</td></tr>
+<tr><td><code>VKORG</code></td><td>Sales organization</td><td>CHAR (4)</td></tr>
+<tr><td><code>VTWEG</code></td><td>Distribution channel</td><td>CHAR (2)</td></tr>
+<tr><td><code>SPART</code></td><td>Division</td><td>CHAR (2)</td></tr>
+<tr><td><code>TKSACHB</code></td><td>Person responsible</td><td>CHAR (12)</td></tr>
+<tr><td><code>BSTNK</code></td><td>Customer&#x27;s purchase order number</td><td>CHAR (20)</td></tr>
+<tr><td><code>BSTDK</code></td><td>Customer purchase order date</td><td>DATS (8)</td></tr>
+<tr><td><code>SDWRS</code></td><td>Currency on the sales side</td><td>CUKY (5)</td></tr>
+<tr><td><code>TKRATE_SD</code></td><td>Exchange rate on the sales side</td><td>DEC (9,5)</td></tr>
+<tr><td><code>KURST_SD</code></td><td>Exchange rate type on the sales side</td><td>CHAR (4)</td></tr>
+<tr><td><code>BUDAT</code></td><td>Posting date</td><td>DATS (8)</td></tr>
+<tr><td><code>PRSDT_SD</code></td><td>Sales pricing date</td><td>DATS (8)</td></tr>
+<tr><td><code>KURST</code></td><td>Exchange rate type (M: Average)</td><td>CHAR (4)</td></tr>
+<tr><td><code>AUGRU</code></td><td>Order reason</td><td>CHAR (3)</td></tr>
+<tr><td><code>ABSSC</code></td><td>Payment guarantee procedure</td><td>CHAR (6)</td></tr>
+<tr><td><code>LCNUM</code></td><td>Financial document (letter of credit) number</td><td>CHAR (10)</td></tr>
+<tr><td><code>AKPRZ</code></td><td>Amortization percentage (financial document)</td><td>DEC (5,2)</td></tr>
+<tr><td><code>LOGSYS</code></td><td>Logical system</td><td>CHAR (10)</td></tr>
+<tr><td><code>AUDAT</code></td><td>Document date</td><td>DATS (8)</td></tr>
+<tr><td><code>EXNUM</code></td><td>Foreign trade data number</td><td>CHAR (10)</td></tr>
+<tr><td><code>FT_HEADER_COM</code></td><td>Foreign trade data is complete (header)</td><td>CHAR (1)</td></tr>
+<tr><td><code>COMPLETE</code></td><td>Document is complete (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ANGDT_SD</code></td><td>Sales validity start</td><td>DATS (8)</td></tr>
+<tr><td><code>BNDDT_SD</code></td><td>Sales validity end</td><td>DATS (8)</td></tr>
+<tr><td><code>SUBMI_SD</code></td><td>Sales collective number</td><td>CHAR (10)</td></tr>
+<tr><td><code>LIFSK_SD</code></td><td>Delivery block</td><td>CHAR (2)</td></tr>
+<tr><td><code>FAKSK_SD</code></td><td>Billing block</td><td>CHAR (2)</td></tr>
+<tr><td><code>NETWR_SD</code></td><td>Sales net amount</td><td>CURR (15,2)</td></tr>
+<tr><td><code>VKGRP</code></td><td>Sales group</td><td>CHAR (3)</td></tr>
+<tr><td><code>VKBUR</code></td><td>Sales office</td><td>CHAR (4)</td></tr>
+<tr><td><code>AUTLF_SD</code></td><td>Complete delivery in one shipment (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>VSBED_SD</code></td><td>Shipping condition</td><td>CHAR (2)</td></tr>
+<tr><td><code>BSARK_SD</code></td><td>Customer purchase order type</td><td>CHAR (4)</td></tr>
+<tr><td><code>IHREZ_SD</code></td><td>Customer&#x27;s reference</td><td>CHAR (12)</td></tr>
+<tr><td><code>BNAME_SD</code></td><td>Name of the person placing the order</td><td>CHAR (35)</td></tr>
+<tr><td><code>AUART</code></td><td>Order or document type</td><td>CHAR (4)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Controlling area</td><td>CHAR (4)</td></tr>
+<tr><td><code>KKBER</code></td><td>Credit control area</td><td>CHAR (4)</td></tr>
+<tr><td><code>KNKLI</code></td><td>Customer account against which the limit is monitored</td><td>CHAR (10)</td></tr>
+<tr><td><code>GRUPP</code></td><td>Cash planning group</td><td>CHAR (4)</td></tr>
+<tr><td><code>SBGRP</code></td><td>Credit representative group</td><td>CHAR (3)</td></tr>
+<tr><td><code>CTLPC</code></td><td>Risk category</td><td>CHAR (3)</td></tr>
+<tr><td><code>CMWAE</code></td><td>Credit control area currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>CMFRE</code></td><td>Date of release from the credit check</td><td>DATS (8)</td></tr>
+<tr><td><code>CMNUP</code></td><td>Latest date for repeating the credit check</td><td>DATS (8)</td></tr>
+<tr><td><code>CMNGV</code></td><td>Next date in the credit check</td><td>DATS (8)</td></tr>
+<tr><td><code>AMTBL</code></td><td>Credit amount released</td><td>CURR (15,2)</td></tr>
+<tr><td><code>KURRF</code></td><td>Accounting exchange rate</td><td>DEC (9,5)</td></tr>
+<tr><td><code>STCEG_L</code></td><td>Tax destination country</td><td>CHAR (3)</td></tr>
+<tr><td><code>LANDTX</code></td><td>Tax reporting country</td><td>CHAR (3)</td></tr>
+<tr><td><code>XEGDR</code></td><td>EU triangular deal (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>PS_PSP_PNR</code></td><td>WBS element (internal number)</td><td>NUMC (8)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>KUNNR</code></td><td><a href="KNA1.html"><code>KNA1</code></a></td><td>KUNNR is equal</td></tr>
+<tr><td><code>VKORG</code></td><td><a href="TVKO.html"><code>TVKO</code></a></td><td>VKORG is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="WBHI.html"><code>WBHI</code></a>, <a href="WBHD.html"><code>WBHD</code></a>, <a href="WBHE.html"><code>WBHE</code></a>, <a href="WBHP.html"><code>WBHP</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/en/modules/25-dis-ticaret.md#wbhk">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and R/3 are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/WBHK.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KONV table: Document pricing conditions | SAP R/3 (ECC)</title>
+<meta name="description" content="SAP R/3 (ECC) table KONV: Document pricing conditions. Descriptions and types of its 65 fields: MANDT, KNUMV, KPOSN, STUNR, ZAEHK, KSCHL.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablo/KONV.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/KONV.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablo/KONV.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP R/3 (ECC) Table Guide", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "KONV", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablo/KONV.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP R/3 (ECC) Table Guide</a> / <a href="../tablolar.html#m5">Sales, Shipping and Billing</a></nav>
+<h1><code>KONV</code> table</h1>
+<p>Document pricing conditions. Part of the Sales, Shipping and Billing module in the SAP R/3 (ECC) database.</p>
+<p class="not">A cluster table: its rows are compressed inside <code>KOCLU</code> in the database. It cannot be read with direct SQL; use ABAP Open SQL, SE16 or RFC.</p>
+<p class="not">Read the conditions for a single document by <code>KNUMV</code> through ABAP. The condition records are defined in <code>KONH</code> and <code>KONP</code>.</p>
+<p class="not">In S/4HANA it was replaced by the transparent table <code>PRCD_ELEMENTS</code>.</p>
+<p>Primary key: <code>MANDT, KNUMV, KPOSN, STUNR, ZAEHK</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>KNUMV</code></td><td>Number of the pricing conditions</td><td>CHAR (10)</td></tr>
+<tr><td><code>KPOSN</code></td><td>Item number</td><td>NUMC (6)</td></tr>
+<tr><td><code>STUNR</code></td><td>Step number in the procedure</td><td>NUMC (3)</td></tr>
+<tr><td><code>ZAEHK</code></td><td>Condition counter</td><td>NUMC (3)</td></tr>
+<tr><td><code>KSCHL</code></td><td>Condition type</td><td>CHAR (4)</td></tr>
+<tr><td><code>KBETR</code></td><td>Condition amount or rate</td><td>CURR (11,2)</td></tr>
+<tr><td><code>WAERS</code></td><td>Currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>KAWRT</code></td><td>Condition base value</td><td>CURR (15,2)</td></tr>
+<tr><td><code>KWERT</code></td><td>Condition value (document currency)</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KINAK</code></td><td>Condition is not active; blank ones are valid</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAPPL</code></td><td>Application (V: Sales, M: Purchasing)</td><td>CHAR (2)</td></tr>
+<tr><td><code>KDATU</code></td><td>Pricing date</td><td>DATS (8)</td></tr>
+<tr><td><code>KRECH</code></td><td>Calculation type (A: Percentage, B: Fixed amount, C: Per quantity)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KKURS</code></td><td>Exchange rate of the condition</td><td>DEC (9,5)</td></tr>
+<tr><td><code>KPEIN</code></td><td>Price unit</td><td>DEC (5)</td></tr>
+<tr><td><code>KMEIN</code></td><td>Unit of measure of the condition</td><td>UNIT (3)</td></tr>
+<tr><td><code>KUMZA</code></td><td>Numerator of the unit conversion</td><td>DEC (5)</td></tr>
+<tr><td><code>KUMNE</code></td><td>Denominator of the unit conversion</td><td>DEC (5)</td></tr>
+<tr><td><code>KNTYP</code></td><td>Condition category</td><td>CHAR (1)</td></tr>
+<tr><td><code>KSTAT</code></td><td>Statistical condition; not included in the amount</td><td>CHAR (1)</td></tr>
+<tr><td><code>KNPRS</code></td><td>Scale type</td><td>CHAR (1)</td></tr>
+<tr><td><code>KRUEK</code></td><td>Accrual condition (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KRELI</code></td><td>Invoice list condition (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KHERK</code></td><td>Origin of the condition</td><td>CHAR (1)</td></tr>
+<tr><td><code>KGRPE</code></td><td>Group condition (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KOUPD</code></td><td>Condition update (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KNUMH</code></td><td>Condition record number</td><td>CHAR (10)</td></tr>
+<tr><td><code>KOPOS</code></td><td>Condition sequence number</td><td>NUMC (2)</td></tr>
+<tr><td><code>KVSL1</code></td><td>Account key</td><td>CHAR (3)</td></tr>
+<tr><td><code>KVSL2</code></td><td>Accrual account key</td><td>CHAR (3)</td></tr>
+<tr><td><code>SAKN1</code></td><td>G/L account</td><td>CHAR (10)</td></tr>
+<tr><td><code>SAKN2</code></td><td>Accrual G/L account</td><td>CHAR (10)</td></tr>
+<tr><td><code>MWSK1</code></td><td>Tax code</td><td>CHAR (2)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Vendor (for costs such as freight)</td><td>CHAR (10)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Customer (rebate recipient)</td><td>CHAR (10)</td></tr>
+<tr><td><code>KDIFF</code></td><td>Rounding difference</td><td>CURR (5,2)</td></tr>
+<tr><td><code>KSTEU</code></td><td>Condition control (such as manual change)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KOAID</code></td><td>Condition class (A: Discount/surcharge, B: Price, D: Tax)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KFKIV</code></td><td>Intercompany billing condition (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KVARC</code></td><td>Variant condition (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KMPRS</code></td><td>Condition was changed manually (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>VARCOND</code></td><td>Variant condition key</td><td>CHAR (26)</td></tr>
+<tr><td><code>STUFE</code></td><td>Level of the multilevel condition</td><td>DEC (2)</td></tr>
+<tr><td><code>KAQTY</code></td><td>Corrected quantity</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>KAWRT_K</code></td><td>Condition base value including the rounding difference</td><td>CURR (15,2)</td></tr>
+<tr><td><code>KDUPL</code></td><td>Structure condition (A: duplicated, B: accumulated)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KFAKTOR</code></td><td>Condition base value factor</td><td>FLTP (16,16)</td></tr>
+<tr><td><code>KFAKTOR1</code></td><td>Condition base value factor (period)</td><td>FLTP (16,16)</td></tr>
+<tr><td><code>KMXAW</code></td><td>Maximum condition base value indicator</td><td>CHAR (1)</td></tr>
+<tr><td><code>KMXWR</code></td><td>Maximum condition amount indicator</td><td>CHAR (1)</td></tr>
+<tr><td><code>KOLNR</code></td><td>Access sequence step in which the condition was found</td><td>NUMC (2)</td></tr>
+<tr><td><code>KOLNR3</code></td><td>Scale access sequence</td><td>NUMC (3)</td></tr>
+<tr><td><code>KONMS</code></td><td>Unit of measure of the scale</td><td>UNIT (3)</td></tr>
+<tr><td><code>KONWS</code></td><td>Currency of the scale</td><td>CUKY (5)</td></tr>
+<tr><td><code>KSTBS</code></td><td>Scale base value</td><td>CURR (15,2)</td></tr>
+<tr><td><code>KTREL</code></td><td>Condition relevant to account assignment</td><td>CHAR (1)</td></tr>
+<tr><td><code>KWAEH</code></td><td>Currency of the condition in the hierarchy</td><td>CUKY (5)</td></tr>
+<tr><td><code>KWERT_K</code></td><td>Condition value before rounding</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KZBZG</code></td><td>Scale basis (B: Value, C: Quantity, D: Gross weight)</td><td>CHAR (1)</td></tr>
+<tr><td><code>MWSK2</code></td><td>Withholding tax code</td><td>CHAR (2)</td></tr>
+<tr><td><code>PRSQU</code></td><td>Source of the price</td><td>CHAR (1)</td></tr>
+<tr><td><code>TXJLV</code></td><td>Tax jurisdiction level</td><td>CHAR (1)</td></tr>
+<tr><td><code>WEGXX</code></td><td>Path of the multilevel condition</td><td>DEC (4)</td></tr>
+<tr><td><code>ZAEKO</code></td><td>Counter of the header condition</td><td>NUMC (2)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>KNUMV</code></td><td><a href="VBAK.html"><code>VBAK</code></a></td><td>KNUMV is equal (sales document)</td></tr>
+<tr><td><code>KNUMV</code></td><td><a href="VBRK.html"><code>VBRK</code></a></td><td>KNUMV is equal (billing document)</td></tr>
+<tr><td><code>KNUMV</code></td><td><a href="EKKO.html"><code>EKKO</code></a></td><td>KNUMV is equal (purchasing document)</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="VBAK.html"><code>VBAK</code></a>, <a href="VBRK.html"><code>VBRK</code></a>, <a href="EKKO.html"><code>EKKO</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/en/modules/06-satis.md#konv">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and R/3 are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/KONV.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

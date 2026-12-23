@@ -1,0 +1,29 @@
+-- Fixed asset list: acquisition value, accumulated depreciation and net book value
+-- Source: ANLA and ANLC. AFABE 01 is the book depreciation area. Deactivated assets are left out.
+-- Depreciation fields are negative. Only posted depreciation (NAFAG, SAFAG, AAFAG) is taken as the depreciation of the year.
+-- The result can differ from AW01N for assets with a partial retirement or transfer during the year and in systems that use revaluation.
+WITH P AS (
+    SELECT MANDT, '1000' AS BUKRS, '2026' AS FISCAL_YEAR, '01' AS DEPRECIATION_AREA, '20261231' AS KEY_DATE
+    FROM SAPSR3.T000 WHERE MANDT = '100'
+), AMOUNTS AS (
+    SELECT c.MANDT, c.BUKRS, c.ANLN1, c.ANLN2,
+           SUM(c.KANSW + c.ANSWL) AS ACQUISITION,
+           SUM(c.KNAFA + c.KSAFA + c.KAAFA) AS PRIOR_YEARS,
+           SUM(c.NAFAG + c.SAFAG + c.AAFAG) AS CURRENT_YEAR
+    FROM SAPSR3.ANLC c
+    JOIN P ON P.MANDT = c.MANDT AND P.BUKRS = c.BUKRS AND P.FISCAL_YEAR = c.GJAHR AND P.DEPRECIATION_AREA = c.AFABE
+    GROUP BY c.MANDT, c.BUKRS, c.ANLN1, c.ANLN2
+)
+SELECT a.ANLN1 AS ASSET, a.ANLN2 AS SUBNUMBER, a.TXT50 AS DESCRIPTION, a.ANLKL AS ASSET_CLASS, t.TXK20 AS ASSET_CLASS_NAME,
+       a.AKTIV AS CAPITALIZED_ON, z.KOSTL AS COST_CENTER,
+       d.ACQUISITION AS ACQUISITION_VALUE, d.PRIOR_YEARS AS PRIOR_YEARS_DEPRECIATION, d.CURRENT_YEAR AS YEAR_DEPRECIATION,
+       d.ACQUISITION + d.PRIOR_YEARS + d.CURRENT_YEAR AS NET_BOOK_VALUE, s.WAERS AS CURRENCY
+FROM SAPSR3.ANLA a
+JOIN P ON P.MANDT = a.MANDT AND P.BUKRS = a.BUKRS
+JOIN AMOUNTS d ON d.MANDT = a.MANDT AND d.BUKRS = a.BUKRS AND d.ANLN1 = a.ANLN1 AND d.ANLN2 = a.ANLN2
+JOIN SAPSR3.T001 s ON s.MANDT = a.MANDT AND s.BUKRS = a.BUKRS
+LEFT JOIN SAPSR3.ANKT t ON t.MANDT = a.MANDT AND t.SPRAS = 'E' AND t.ANLKL = a.ANLKL
+LEFT JOIN SAPSR3.ANLZ z ON z.MANDT = a.MANDT AND z.BUKRS = a.BUKRS AND z.ANLN1 = a.ANLN1 AND z.ANLN2 = a.ANLN2
+                       AND P.KEY_DATE BETWEEN z.ADATU AND z.BDATU
+WHERE a.DEAKT = '00000000'
+ORDER BY a.ANLKL, a.ANLN1, a.ANLN2;

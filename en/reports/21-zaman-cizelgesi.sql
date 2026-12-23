@@ -1,0 +1,22 @@
+-- Time sheet (CATS) hours: approval status by employee, cost center and order
+-- Source: CATSDB, PA0001. Records changed after approval (50) and canceled records (60) are not counted.
+-- The employee name comes from the organizational assignment on DATE_TO.
+-- This is personal data: do not share it with people who are not authorized to see it.
+WITH P AS (
+    SELECT MANDT, '20260101' AS DATE_FROM, '20260131' AS DATE_TO
+    FROM SAPSR3.T000 WHERE MANDT = '100'
+)
+SELECT c.PERNR AS PERSONNEL_NUMBER, o.ENAME AS EMPLOYEE_NAME, c.RKOSTL AS RECEIVER_COST_CENTER, c.RAUFNR AS RECEIVER_ORDER,
+       SUM(CASE WHEN c.STATUS = '10' THEN c.CATSHOURS ELSE 0 END) AS IN_PROCESS,
+       SUM(CASE WHEN c.STATUS = '20' THEN c.CATSHOURS ELSE 0 END) AS AWAITING_APPROVAL,
+       SUM(CASE WHEN c.STATUS = '30' THEN c.CATSHOURS ELSE 0 END) AS APPROVED,
+       SUM(CASE WHEN c.STATUS = '40' THEN c.CATSHOURS ELSE 0 END) AS REJECTED,
+       SUM(c.CATSHOURS) AS TOTAL_HOURS
+FROM SAPSR3.CATSDB c
+JOIN P ON P.MANDT = c.MANDT
+LEFT JOIN SAPSR3.PA0001 o ON o.MANDT = c.MANDT AND o.PERNR = c.PERNR AND o.SPRPS = ' '
+                         AND P.DATE_TO BETWEEN o.BEGDA AND o.ENDDA
+WHERE c.WORKDATE BETWEEN P.DATE_FROM AND P.DATE_TO
+  AND c.STATUS IN ('10', '20', '30', '40')
+GROUP BY c.PERNR, o.ENAME, c.RKOSTL, c.RAUFNR
+ORDER BY PERSONNEL_NUMBER, RECEIVER_COST_CENTER, RECEIVER_ORDER;

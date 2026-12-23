@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WBHI table: Trading contract item | SAP R/3 (ECC)</title>
+<meta name="description" content="SAP R/3 (ECC) table WBHI: Trading contract item. Descriptions and types of its 70 fields: MANDT, TKONN, TPOSN, TPOSN_SUB, MATNR, WERKS.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablo/WBHI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/WBHI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablo/WBHI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP R/3 (ECC) Table Guide", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "WBHI", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/tablo/WBHI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP R/3 (ECC) Table Guide</a> / <a href="../tablolar.html#m24">Foreign Trade and Customs</a></nav>
+<h1><code>WBHI</code> table</h1>
+<p>Trading contract item. Part of the Foreign Trade and Customs module in the SAP R/3 (ECC) database.</p>
+<p>Primary key: <code>MANDT, TKONN, TPOSN, TPOSN_SUB</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>TKONN</code></td><td>Trading contract number</td><td>CHAR (10)</td></tr>
+<tr><td><code>TPOSN</code></td><td>Contract item</td><td>NUMC (6)</td></tr>
+<tr><td><code>TPOSN_SUB</code></td><td>Contract subitem</td><td>NUMC (6)</td></tr>
+<tr><td><code>MATNR</code></td><td>Material number</td><td>CHAR (18)</td></tr>
+<tr><td><code>WERKS</code></td><td>Plant</td><td>CHAR (4)</td></tr>
+<tr><td><code>LGORT</code></td><td>Storage location</td><td>CHAR (4)</td></tr>
+<tr><td><code>KWMENG</code></td><td>Order quantity (sales unit)</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>VRKME</code></td><td>Sales unit of measure</td><td>UNIT (3)</td></tr>
+<tr><td><code>UMVKZ</code></td><td>Numerator for conversion from sales unit to base unit</td><td>DEC (5)</td></tr>
+<tr><td><code>UMVKN</code></td><td>Denominator for conversion from sales unit to base unit</td><td>DEC (5)</td></tr>
+<tr><td><code>BASIS_MEINS</code></td><td>Base unit of measure</td><td>UNIT (3)</td></tr>
+<tr><td><code>ARKTX</code></td><td>Item description</td><td>CHAR (40)</td></tr>
+<tr><td><code>BWTAR</code></td><td>Valuation type</td><td>CHAR (10)</td></tr>
+<tr><td><code>CHARG</code></td><td>Batch number</td><td>CHAR (10)</td></tr>
+<tr><td><code>GROES</code></td><td>Size or dimensions (free text)</td><td>CHAR (32)</td></tr>
+<tr><td><code>MENGE</code></td><td>Quantity</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>MEINS</code></td><td>Base unit of measure</td><td>UNIT (3)</td></tr>
+<tr><td><code>BPRME_MM</code></td><td>Purchasing price unit</td><td>UNIT (3)</td></tr>
+<tr><td><code>PEINH_MM</code></td><td>Quantity to which the purchase price refers</td><td>DEC (5)</td></tr>
+<tr><td><code>NETPR_MM</code></td><td>Purchasing net price</td><td>CURR (11,2)</td></tr>
+<tr><td><code>WAERS_MM</code></td><td>Purchasing currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>NETPR_SD</code></td><td>Sales net price</td><td>CURR (11,2)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record</td><td>CHAR (12)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>ERZET</code></td><td>Creation time</td><td>TIMS (6)</td></tr>
+<tr><td><code>MATKL</code></td><td>Material group</td><td>CHAR (9)</td></tr>
+<tr><td><code>UEBTK_SD</code></td><td>Unlimited overdelivery in sales (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>UEBTO_SD</code></td><td>Overdelivery tolerance in sales (percent)</td><td>DEC (3,1)</td></tr>
+<tr><td><code>UNTTO_SD</code></td><td>Underdelivery tolerance in sales (percent)</td><td>DEC (3,1)</td></tr>
+<tr><td><code>HKPSTP</code></td><td>Item category</td><td>CHAR (4)</td></tr>
+<tr><td><code>ABGRU</code></td><td>Rejection reason; if filled, the item is rejected</td><td>CHAR (2)</td></tr>
+<tr><td><code>PRODH</code></td><td>Product hierarchy</td><td>CHAR (18)</td></tr>
+<tr><td><code>KDMAT</code></td><td>Customer&#x27;s material number</td><td>CHAR (35)</td></tr>
+<tr><td><code>SPART</code></td><td>Division</td><td>CHAR (2)</td></tr>
+<tr><td><code>GSBER</code></td><td>Business area</td><td>CHAR (4)</td></tr>
+<tr><td><code>BRGEW</code></td><td>Gross weight</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>NTGEW</code></td><td>Net weight</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>GEWEI</code></td><td>Weight unit</td><td>UNIT (3)</td></tr>
+<tr><td><code>VOLUM</code></td><td>Volume</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>VOLEH</code></td><td>Volume unit</td><td>UNIT (3)</td></tr>
+<tr><td><code>TAXM1</code></td><td>Tax classification 1</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXM2</code></td><td>Tax classification 2</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXM3</code></td><td>Tax classification 3 of the material</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXM4</code></td><td>Tax classification 4 of the material</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXM5</code></td><td>Tax classification 5 of the material</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXM6</code></td><td>Tax classification 6 of the material</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXM7</code></td><td>Tax classification 7 of the material</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXM8</code></td><td>Tax classification 8 of the material</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXM9</code></td><td>Tax classification 9 of the material</td><td>CHAR (1)</td></tr>
+<tr><td><code>EAN11</code></td><td>Bar code (EAN/UPC)</td><td>CHAR (18)</td></tr>
+<tr><td><code>PRCTR</code></td><td>Profit center</td><td>CHAR (10)</td></tr>
+<tr><td><code>KOSTL</code></td><td>Cost center</td><td>CHAR (10)</td></tr>
+<tr><td><code>MVGR1</code></td><td>Material group 1</td><td>CHAR (3)</td></tr>
+<tr><td><code>MVGR2</code></td><td>Material group 2</td><td>CHAR (3)</td></tr>
+<tr><td><code>MVGR3</code></td><td>Material group 3</td><td>CHAR (3)</td></tr>
+<tr><td><code>MVGR4</code></td><td>Material group 4</td><td>CHAR (3)</td></tr>
+<tr><td><code>MVGR5</code></td><td>Material group 5</td><td>CHAR (3)</td></tr>
+<tr><td><code>FAKSP_SD</code></td><td>Item billing block</td><td>CHAR (2)</td></tr>
+<tr><td><code>VSTEL_SD</code></td><td>Shipping point</td><td>CHAR (4)</td></tr>
+<tr><td><code>ROUTE_SD</code></td><td>Route</td><td>CHAR (6)</td></tr>
+<tr><td><code>SDWRS</code></td><td>Currency on the sales side</td><td>CUKY (5)</td></tr>
+<tr><td><code>NETWRT_MM</code></td><td>Purchasing net amount</td><td>CURR (13,2)</td></tr>
+<tr><td><code>MWSKZ_MM</code></td><td>Purchasing tax code</td><td>CHAR (2)</td></tr>
+<tr><td><code>LOEKZ</code></td><td>Deletion indicator</td><td>CHAR (1)</td></tr>
+<tr><td><code>PSTYP</code></td><td>Item category</td><td>CHAR (1)</td></tr>
+<tr><td><code>TKONN_FROM</code></td><td>Preceding document</td><td>CHAR (10)</td></tr>
+<tr><td><code>TPOSN_FROM</code></td><td>Item of the preceding document</td><td>NUMC (6)</td></tr>
+<tr><td><code>TPOSN_SUB_FROM</code></td><td>Subitem of the preceding document</td><td>NUMC (6)</td></tr>
+<tr><td><code>COMPLETE</code></td><td>Document is complete (X)</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>MATNR</code></td><td><a href="MARA.html"><code>MARA</code></a></td><td>MATNR is equal</td></tr>
+<tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS is equal</td></tr>
+<tr><td><code>PRCTR</code></td><td><a href="CEPC.html"><code>CEPC</code></a></td><td>PRCTR is equal</td></tr>
+<tr><td><code>KOSTL</code></td><td><a href="CSKS.html"><code>CSKS</code></a></td><td>KOSTL is equal</td></tr>
+<tr><td><code>TKONN</code></td><td><a href="WBHK.html"><code>WBHK</code></a></td><td>TKONN is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="WBHE.html"><code>WBHE</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/en/modules/25-dis-ticaret.md#wbhi">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and R/3 are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/WBHI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -770,7 +770,7 @@ Satış belgesi ticari verileri
 | `VKONT` | CHAR | 12 | Aralığın ilk hesabı |
 | `VSART` | CHAR | 2 | Sigorta türü |
 | `VTREF` | CHAR | 20 | Karşı sözleşme numarası |
-| `WAKTION` | CHAR | 10 | Kampanya numarası |
+| `WAKTION` | CHAR | 10 | Promosyon numarası |
 | `WKKUR` | DEC | 9,5 | Değer sözleşmesinin kuru |
 | `WKWAE` | CUKY | 5 | Değer sözleşmesinin para birimi |
 | `WMINR` | CHAR | 10 | Ürün kataloğu numarası |
@@ -6542,7 +6542,7 @@ Tahsis tablosu kalemi
 | `RSPOS` | NUMC | 4 | Rezervasyon kalemi |
 | `EBELN` | CHAR | 10 | Satınalma belge numarası |
 | `EBELP` | NUMC | 5 | Satınalma belge kalemi |
-| `AKTNR` | CHAR | 10 | Kampanya numarası |
+| `AKTNR` | CHAR | 10 | Promosyon numarası |
 | `MATNR` | CHAR | 18 | Malzeme numarası |
 | `MAKTX` | CHAR | 40 | Malzeme tanımı |
 | `LIFNR` | CHAR | 10 | Satıcı numarası |
