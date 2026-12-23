@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FDS1 tablosu: Nakit tahmini: açık satış siparişleri | SAP R/3 (ECC)</title>
+<meta name="description" content="SAP R/3 (ECC) FDS1 tablosu: Nakit tahmini: açık satış siparişleri. 31 alanın Türkçe açıklaması ve tipi: MANDT, VBELN, POSNR, ETENR, PERIV, VBTYP.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/FDS1.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP R/3 (ECC) Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FDS1", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/FDS1.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP R/3 (ECC) Tablo Rehberi</a> / <a href="../tablolar.html#m20">Hazine ve Finansal İşlemler</a></nav>
+<h1><code>FDS1</code> tablosu</h1>
+<p>Nakit tahmini: açık satış siparişleri. SAP R/3 (ECC) veritabanında, Hazine ve Finansal İşlemler modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, VBELN, POSNR, ETENR</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>VBELN</code></td><td>Satış ve dağıtım belge numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>POSNR</code></td><td>Kalem numarası</td><td>NUMC (6)</td></tr>
+<tr><td><code>ETENR</code></td><td>Termin satırı numarası</td><td>NUMC (4)</td></tr>
+<tr><td><code>PERIV</code></td><td>Mali yıl varyantı</td><td>CHAR (2)</td></tr>
+<tr><td><code>VBTYP</code></td><td>Belge kategorisi</td><td>CHAR (1)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Şirket kodu</td><td>CHAR (4)</td></tr>
+<tr><td><code>WAERK</code></td><td>Belge para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>HWAER</code></td><td>Şirket kodu para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>KUNAG</code></td><td>Siparişi veren müşteri</td><td>CHAR (10)</td></tr>
+<tr><td><code>KUNRG</code></td><td>Ödeyen müşteri</td><td>CHAR (10)</td></tr>
+<tr><td><code>ZTERM</code></td><td>Ödeme koşulu</td><td>CHAR (4)</td></tr>
+<tr><td><code>ZLSCH</code></td><td>Ödeme yöntemi</td><td>CHAR (1)</td></tr>
+<tr><td><code>FKDAT</code></td><td>Fatura tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>FBUDA</code></td><td>Hizmetin verildiği tarih</td><td>DATS (8)</td></tr>
+<tr><td><code>KURSK</code></td><td>Fiyatlandırma kuru</td><td>DEC (9,5)</td></tr>
+<tr><td><code>GSBER</code></td><td>İş alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>VGBEL</code></td><td>Referans belge numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>VGPOS</code></td><td>Referans belge kalemi</td><td>NUMC (6)</td></tr>
+<tr><td><code>POSMENGE</code></td><td>Satış biriminde kümülatif sipariş miktarı</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>ERLMENGE_L</code></td><td>Teslim edilen miktar</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ERLMENGE_F</code></td><td>Faturalanan miktar (temel birim)</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>EDATU</code></td><td>Termin (teslim) tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>WADAT</code></td><td>Planlanan mal çıkış tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>MEINS</code></td><td>Temel ölçü birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>PREIS</code></td><td>Değerleme fiyatı</td><td>CURR (15,2)</td></tr>
+<tr><td><code>EBENE</code></td><td>Nakit planlama düzeyi</td><td>CHAR (2)</td></tr>
+<tr><td><code>FDGRV</code></td><td>Nakit planlama grubu</td><td>CHAR (10)</td></tr>
+<tr><td><code>DATUM</code></td><td>Tarih</td><td>DATS (8)</td></tr>
+<tr><td><code>DMSHB</code></td><td>Şirket kodu para biriminde işaretli tutar</td><td>CURR (15,2)</td></tr>
+<tr><td><code>WRSHB</code></td><td>Planlama para biriminde tutar</td><td>CURR (15,2)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>VBELN</code></td><td><a href="VBAK.html"><code>VBAK</code></a></td><td>VBELN eşit</td></tr>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS eşit</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/moduller/21-hazine.md#fds1">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve R/3, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

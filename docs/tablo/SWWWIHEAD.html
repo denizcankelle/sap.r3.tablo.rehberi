@@ -21,18 +21,18 @@
 <tr><td><code>CLIENT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
 <tr><td><code>WI_ID</code></td><td>İş öğesi numarası</td><td>NUMC (12)</td></tr>
 <tr><td><code>WI_TYPE</code></td><td>İş öğesi türü (W: Diyalog, F: Akış, B: Arka plan)</td><td>CHAR (1)</td></tr>
-<tr><td><code>WI_CREATOR</code></td><td>Oluşturan nesne *</td><td>-</td></tr>
-<tr><td><code>WI_LANG</code></td><td>Metnin dili *</td><td>LANG (1)</td></tr>
-<tr><td><code>WI_TEXT</code></td><td>Kısa metin *</td><td>-</td></tr>
-<tr><td><code>WI_RHTEXT</code></td><td>Görevin metni *</td><td>-</td></tr>
+<tr><td><code>WI_CREATOR</code></td><td>Oluşturan nesne</td><td>CHAR (90)</td></tr>
+<tr><td><code>WI_LANG</code></td><td>Metnin dili</td><td>LANG (1)</td></tr>
+<tr><td><code>WI_TEXT</code></td><td>Kısa metin *</td><td>CHAR (120)</td></tr>
+<tr><td><code>WI_RHTEXT</code></td><td>Görevin metni</td><td>CHAR (40)</td></tr>
 <tr><td><code>WI_CD</code></td><td>Oluşturulma tarihi</td><td>DATS (8)</td></tr>
 <tr><td><code>WI_CT</code></td><td>Oluşturulma saati *</td><td>TIMS (6)</td></tr>
 <tr><td><code>WI_AAGENT</code></td><td>Öğeyi işleyen kullanıcı *</td><td>CHAR (12)</td></tr>
 <tr><td><code>WI_CRUSER</code></td><td>Oluşturan kullanıcı *</td><td>CHAR (12)</td></tr>
-<tr><td><code>WI_CHCKWI</code></td><td>Üst iş öğesi</td><td>-</td></tr>
+<tr><td><code>WI_CHCKWI</code></td><td>Üst iş öğesi</td><td>NUMC (12)</td></tr>
 <tr><td><code>WI_RH_TASK</code></td><td>Görev kimliği (örneğin TS ve numara)</td><td>CHAR (10)</td></tr>
 <tr><td><code>WI_STAT</code></td><td>Durum (READY, SELECTED, STARTED, COMPLETED, ERROR)</td><td>CHAR (12)</td></tr>
-<tr><td><code>WI_PRIO</code></td><td>Öncelik *</td><td>-</td></tr>
+<tr><td><code>WI_PRIO</code></td><td>Öncelik *</td><td>NUMC (1)</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="SWWUSERWI.html"><code>SWWUSERWI</code></a>, <a href="SWW_WI2OBJ.html"><code>SWW_WI2OBJ</code></a>, <a href="SWWLOGHIST.html"><code>SWWLOGHIST</code></a></p>

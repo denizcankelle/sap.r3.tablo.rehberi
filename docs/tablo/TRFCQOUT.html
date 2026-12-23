@@ -19,15 +19,15 @@
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
-<tr><td><code>QNAME</code></td><td>Kuyruk adı</td><td>-</td></tr>
-<tr><td><code>DEST</code></td><td>RFC hedefi</td><td>-</td></tr>
+<tr><td><code>QNAME</code></td><td>Kuyruk adı</td><td>CHAR (24)</td></tr>
+<tr><td><code>DEST</code></td><td>RFC hedefi</td><td>CHAR (32)</td></tr>
 <tr><td><code>QCOUNT</code></td><td>Kuyruktaki sıra *</td><td>-</td></tr>
-<tr><td><code>QSTATE</code></td><td>Kuyruğun durumu</td><td>-</td></tr>
-<tr><td><code>ERRMESS</code></td><td>Hata metni *</td><td>-</td></tr>
+<tr><td><code>QSTATE</code></td><td>Kuyruğun durumu</td><td>CHAR (8)</td></tr>
+<tr><td><code>ERRMESS</code></td><td>Hata metni *</td><td>CHAR (50)</td></tr>
 <tr><td><code>QRFCDATUM</code></td><td>Kayıt tarihi *</td><td>DATS (8)</td></tr>
 <tr><td><code>QRFCUZEIT</code></td><td>Kayıt saati *</td><td>TIMS (6)</td></tr>
-<tr><td><code>QRFCUSER</code></td><td>Kullanıcı *</td><td>-</td></tr>
-<tr><td><code>QRFCFNAM</code></td><td>Çağrılan işlev modülü *</td><td>-</td></tr>
+<tr><td><code>QRFCUSER</code></td><td>Kullanıcı *</td><td>CHAR (12)</td></tr>
+<tr><td><code>QRFCFNAM</code></td><td>Çağrılan işlev modülü *</td><td>CHAR (30)</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/moduller/20-sistem.md#trfcqout">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

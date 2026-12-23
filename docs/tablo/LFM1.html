@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LFM1 tablosu: Satıcı ana verileri (satınalma organizasyonu) | SAP R/3 (ECC)</title>
-<meta name="description" content="SAP R/3 (ECC) LFM1 tablosu: Satıcı ana verileri (satınalma organizasyonu). 12 alanın Türkçe açıklaması ve tipi: MANDT, LIFNR, EKORG, WAERS, ZTERM, EKGRP.">
+<meta name="description" content="SAP R/3 (ECC) LFM1 tablosu: Satıcı ana verileri (satınalma organizasyonu). 39 alanın Türkçe açıklaması ve tipi: MANDT, LIFNR, EKORG, WAERS, ZTERM, EKGRP.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/LFM1.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -26,10 +26,37 @@
 <tr><td><code>EKGRP</code></td><td>Satınalma grubu</td><td>CHAR (3)</td></tr>
 <tr><td><code>WEBRE</code></td><td>Mal girişine dayalı fatura kontrolü</td><td>CHAR (1)</td></tr>
 <tr><td><code>INCO1</code></td><td>Teslim koşulu (Incoterms)</td><td>CHAR (3)</td></tr>
-<tr><td><code>VERKF</code></td><td>Satıcıdaki satış sorumlusu *</td><td>CHAR (30)</td></tr>
-<tr><td><code>PLIFZ</code></td><td>Planlanan teslim süresi (gün) *</td><td>DEC (3)</td></tr>
+<tr><td><code>VERKF</code></td><td>Satıcıdaki satış sorumlusu</td><td>CHAR (30)</td></tr>
+<tr><td><code>PLIFZ</code></td><td>Planlanan teslim süresi (gün)</td><td>DEC (3)</td></tr>
 <tr><td><code>SPERM</code></td><td>Satınalma blokajı</td><td>CHAR (1)</td></tr>
-<tr><td><code>LOEVM</code></td><td>Silme işareti (X: Silinecek) *</td><td>CHAR (1)</td></tr>
+<tr><td><code>LOEVM</code></td><td>Silme işareti (X: Silinecek)</td><td>CHAR (1)</td></tr>
+<tr><td><code>AGREL</code></td><td>Komisyonculuk (acente) iş akışıyla ilgili (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>BOLRE</code></td><td>Prim hesaplaşmasına girer (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>BSTAE</code></td><td>Teslimat onay kontrol anahtarı</td><td>CHAR (4)</td></tr>
+<tr><td><code>EIKTO</code></td><td>Şirketin müşteri veya satıcıdaki hesap numarası</td><td>CHAR (12)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Oluşturulma tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>EXPVZ</code></td><td>Sınırdaki taşıma şekli</td><td>CHAR (1)</td></tr>
+<tr><td><code>INCO2</code></td><td>Teslim koşulu yeri</td><td>CHAR (28)</td></tr>
+<tr><td><code>KALSK</code></td><td>Satıcının hesaplama şeması grubu</td><td>CHAR (2)</td></tr>
+<tr><td><code>KZABS</code></td><td>Sipariş teyidi istenir (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZAUT</code></td><td>Otomatik sipariş oluşturulabilir (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZRET</code></td><td>İade satıcısı (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>LEBRE</code></td><td>Hizmet girişine dayalı fatura kontrolü (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>LFABC</code></td><td>Satıcının ABC sınıfı</td><td>CHAR (1)</td></tr>
+<tr><td><code>LFRHY</code></td><td>MRP planlama döngüsü</td><td>CHAR (3)</td></tr>
+<tr><td><code>MEGRU</code></td><td>Ölçü birimi grubu</td><td>CHAR (4)</td></tr>
+<tr><td><code>MEPRF</code></td><td>Fiyatlandırma tarihi kategorisi</td><td>CHAR (1)</td></tr>
+<tr><td><code>MINBW</code></td><td>Asgari sipariş tutarı</td><td>CURR (13,2)</td></tr>
+<tr><td><code>NRGEW</code></td><td>Satıcı mal indirimi verir (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>PAPRF</code></td><td>Stok ve satış verisi aktarım profili</td><td>CHAR (4)</td></tr>
+<tr><td><code>PRFRE</code></td><td>Fiyatlandırmaya girer (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>RDPRF</code></td><td>Yuvarlama profili</td><td>CHAR (4)</td></tr>
+<tr><td><code>TELF1</code></td><td>Telefon</td><td>CHAR (16)</td></tr>
+<tr><td><code>UMSAE</code></td><td>Satıcıyla ciro karşılaştırması gerekir (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>VSBED</code></td><td>Sevkiyat koşulu</td><td>CHAR (2)</td></tr>
+<tr><td><code>XERSR</code></td><td>İadelerde otomatik mal giriş mutabakatı (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>XERSY</code></td><td>Mal girişine dayalı otomatik fatura (ERS) etkin (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>XNBWY</code></td><td>Yeniden değerlemeye izin var (X)</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

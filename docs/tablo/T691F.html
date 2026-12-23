@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>T691F tablosu: Otomatik kredi kontrolü kuralları | SAP R/3 (ECC)</title>
+<meta name="description" content="SAP R/3 (ECC) T691F tablosu: Otomatik kredi kontrolü kuralları. 31 alanın Türkçe açıklaması ve tipi: MANDT, KKBER, CTLPC, CRMGR, CRDBI, CRPRC.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/T691F.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP R/3 (ECC) Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "T691F", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/T691F.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP R/3 (ECC) Tablo Rehberi</a> / <a href="../tablolar.html#m1">Müşteri, Satıcı ve İş Ortağı</a></nav>
+<h1><code>T691F</code> tablosu</h1>
+<p>Otomatik kredi kontrolü kuralları. SAP R/3 (ECC) veritabanında, Müşteri, Satıcı ve İş Ortağı modülünde yer alır.</p>
+<p class="not">Kredi kontrol alanı, risk kategorisi ve kredi grubuna göre hangi kontrolün uyarı ya da blokaj verdiğini belirler (OVA8).</p>
+<p>Birincil anahtar: <code>MANDT, KKBER, CTLPC, CRMGR</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>KKBER</code></td><td>Kredi kontrol alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>CTLPC</code></td><td>Risk kategorisi</td><td>CHAR (3)</td></tr>
+<tr><td><code>CRMGR</code></td><td>Belge kredi grubu</td><td>CHAR (2)</td></tr>
+<tr><td><code>CRDBI</code></td><td>Satıcı bakiyesi de dikkate alınır (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>CRPRC</code></td><td>Belge değerinde izin verilen sapma (yüzde)</td><td>NUMC (3)</td></tr>
+<tr><td><code>CRCRE</code></td><td>Kontrolde kabul edilen sipariş değişimi</td><td>CHAR (1)</td></tr>
+<tr><td><code>DKLIM</code></td><td>Varsayılan kredi limiti (müşteride kayıt yoksa)</td><td>CURR (15,2)</td></tr>
+<tr><td><code>SEAAF</code></td><td>Mevsimlik limit artışı (yüzde)</td><td>NUMC (3)</td></tr>
+<tr><td><code>TAGEF</code></td><td>Yeniden kontrol yapılmayacak gün sayısı</td><td>NUMC (3)</td></tr>
+<tr><td><code>CMPAA</code></td><td>Statik kredi limiti kontrolü (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>STVAW</code></td><td>Statik kontrolde açık siparişler dahil (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>STVLW</code></td><td>Statik kontrolde açık teslimatlar dahil (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>STREA</code></td><td>Statik kontrolde sistem tepkisi</td><td>CHAR (1)</td></tr>
+<tr><td><code>STSET</code></td><td>Statik kontrolde belge bloke edilir (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>CMPAB</code></td><td>Dinamik kredi limiti kontrolü (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>WSWIN</code></td><td>Dinamik kontrolün ufku</td><td>NUMC (3)</td></tr>
+<tr><td><code>WSREA</code></td><td>Dinamik kontrolde sistem tepkisi (A: Uyarı, B: Hata; C ve D aynı tepkiye aşım tutarını ekler)</td><td>CHAR (1)</td></tr>
+<tr><td><code>WLSET</code></td><td>Dinamik kontrolde belge bloke edilir (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>CMPAC</code></td><td>Azami belge tutarı kontrolü (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>MAVAL</code></td><td>Azami belge tutarı</td><td>CURR (15,2)</td></tr>
+<tr><td><code>MAREA</code></td><td>Azami tutar kontrolünde sistem tepkisi</td><td>CHAR (1)</td></tr>
+<tr><td><code>MASET</code></td><td>Azami tutar kontrolünde belge bloke edilir (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>CMPAD</code></td><td>Kritik alan değişikliği kontrolü (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>FSREA</code></td><td>Kritik alan kontrolünde sistem tepkisi</td><td>CHAR (1)</td></tr>
+<tr><td><code>FSSET</code></td><td>Kritik alan kontrolünde belge bloke edilir (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>CMPAE</code></td><td>Kredi inceleme tarihi kontrolü (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>RVTOL</code></td><td>İnceleme tarihi için tolerans günü</td><td>NUMC (3)</td></tr>
+<tr><td><code>RSREA</code></td><td>İnceleme tarihi kontrolünde sistem tepkisi</td><td>CHAR (1)</td></tr>
+<tr><td><code>RESET</code></td><td>İnceleme tarihi kontrolünde belge bloke edilir (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>REGUL</code></td><td>Merkez müşteri göstergesi</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>KKBER</code></td><td><a href="T014.html"><code>T014</code></a></td><td>KKBER eşit</td></tr>
+<tr><td><code>CTLPC, KKBER</code></td><td><a href="T691A.html"><code>T691A</code></a></td><td>Alanların hepsi eşit</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="T691G.html"><code>T691G</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/moduller/02-musteri-satici.md#t691f">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve R/3, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

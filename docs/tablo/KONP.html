@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KONP tablosu: Koşul (fiyat) ana kaydı kalemi | SAP R/3 (ECC)</title>
-<meta name="description" content="SAP R/3 (ECC) KONP tablosu: Koşul (fiyat) ana kaydı kalemi. 9 alanın Türkçe açıklaması ve tipi: MANDT, KNUMH, KOPOS, KSCHL, KBETR, KONWA.">
+<meta name="description" content="SAP R/3 (ECC) KONP tablosu: Koşul (fiyat) ana kaydı kalemi. 34 alanın Türkçe açıklaması ve tipi: MANDT, KNUMH, KOPOS, KSCHL, KBETR, KONWA.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/KONP.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -27,6 +27,31 @@
 <tr><td><code>KPEIN</code></td><td>Fiyat birimi</td><td>DEC (5)</td></tr>
 <tr><td><code>KMEIN</code></td><td>Ölçü birimi</td><td>UNIT (3)</td></tr>
 <tr><td><code>LOEVM_KO</code></td><td>Silme işareti</td><td>CHAR (1)</td></tr>
+<tr><td><code>ANZAUF</code></td><td>Koşulun geçerli olduğu azami sipariş sayısı</td><td>-</td></tr>
+<tr><td><code>KAPPL</code></td><td>Uygulama (V: Satış, M: Satınalma)</td><td>CHAR (2)</td></tr>
+<tr><td><code>KFRST</code></td><td>Onay durumu (boş: Onaylı)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KLF_KAL</code></td><td>Aralıklı kademe hesaplama satırı</td><td>CHAR (1)</td></tr>
+<tr><td><code>KLF_STG</code></td><td>Aralıklı kademe satırı</td><td>CHAR (1)</td></tr>
+<tr><td><code>KNUMT</code></td><td>Koşul metninin numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>KOMXWRT</code></td><td>Azami koşul değeri</td><td>CURR (15,2)</td></tr>
+<tr><td><code>KONMS</code></td><td>Kademenin ölçü birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>KONWS</code></td><td>Kademenin para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>KRECH</code></td><td>Hesaplama türü (A: Yüzde, B: Sabit tutar, C: Miktar başına)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KSTBM</code></td><td>Kademe miktarı</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>KSTBW</code></td><td>Ölçek değeri</td><td>CURR (15,2)</td></tr>
+<tr><td><code>KUMNE</code></td><td>Birim çevirme paydası</td><td>DEC (5)</td></tr>
+<tr><td><code>KUMZA</code></td><td>Birim çevirme payı</td><td>DEC (5)</td></tr>
+<tr><td><code>KWAEH</code></td><td>Hiyerarşide koşulun para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>KZBZG</code></td><td>Kademe esası (B: Değer, C: Miktar, D: Brüt ağırlık)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZNEP</code></td><td>Koşul dışlama göstergesi</td><td>CHAR (1)</td></tr>
+<tr><td><code>MEINS</code></td><td>Temel ölçü birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>MIKBAS</code></td><td>Asgari koşul matrahı</td><td>CURR (15,2)</td></tr>
+<tr><td><code>MWSK1</code></td><td>Vergi göstergesi</td><td>CHAR (2)</td></tr>
+<tr><td><code>MWSK2</code></td><td>Stopaj kodu</td><td>CHAR (2)</td></tr>
+<tr><td><code>MXKBAS</code></td><td>Azami koşul matrahı</td><td>CURR (15,2)</td></tr>
+<tr><td><code>STFKZ</code></td><td>Kademe türü (A: Başlangıç, B: Bitiş, D: Aralıklı)</td><td>CHAR (1)</td></tr>
+<tr><td><code>VALTG</code></td><td>Ek valör günü</td><td>NUMC (2)</td></tr>
+<tr><td><code>ZTERM</code></td><td>Ödeme koşulu</td><td>CHAR (4)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

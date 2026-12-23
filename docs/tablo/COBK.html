@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>COBK tablosu: Kontrol belgesi başlığı | SAP R/3 (ECC)</title>
-<meta name="description" content="SAP R/3 (ECC) COBK tablosu: Kontrol belgesi başlığı. 15 alanın Türkçe açıklaması ve tipi: MANDT, KOKRS, BELNR, GJAHR, BUDAT, BLDAT.">
+<meta name="description" content="SAP R/3 (ECC) COBK tablosu: Kontrol belgesi başlığı. 39 alanın Türkçe açıklaması ve tipi: MANDT, KOKRS, BELNR, GJAHR, BUDAT, BLDAT.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/COBK.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -33,6 +33,30 @@
 <tr><td><code>STOKZ</code></td><td>Ters kaydı yapılmış</td><td>CHAR (1)</td></tr>
 <tr><td><code>AWTYP</code></td><td>Referans işlem</td><td>CHAR (5)</td></tr>
 <tr><td><code>PERAB</code></td><td>Dönem</td><td>NUMC (3)</td></tr>
+<tr><td><code>ALEBN</code></td><td>ALE ile gelen kaynak belge</td><td>CHAR (10)</td></tr>
+<tr><td><code>AWORG</code></td><td>Referans organizasyon birimleri</td><td>CHAR (10)</td></tr>
+<tr><td><code>AWSYS</code></td><td>Kaynak mantıksal sistem</td><td>CHAR (10)</td></tr>
+<tr><td><code>BLART</code></td><td>Belge türü</td><td>CHAR (2)</td></tr>
+<tr><td><code>CPUTM</code></td><td>Sisteme giriş saati</td><td>TIMS (6)</td></tr>
+<tr><td><code>CTYP1</code></td><td>Para birimi türü 1</td><td>CHAR (2)</td></tr>
+<tr><td><code>CTYP2</code></td><td>Para birimi türü 2</td><td>CHAR (2)</td></tr>
+<tr><td><code>CTYP3</code></td><td>Para birimi türü 3</td><td>CHAR (2)</td></tr>
+<tr><td><code>CTYP4</code></td><td>Para birimi türü 4</td><td>CHAR (2)</td></tr>
+<tr><td><code>DELBZ</code></td><td>Silinen belge satırı sayısı</td><td>NUMC (3)</td></tr>
+<tr><td><code>KURST</code></td><td>Kur türü (M: Ortalama)</td><td>CHAR (4)</td></tr>
+<tr><td><code>KWAER</code></td><td>Hesap para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>LOGSYSTEM</code></td><td>Mantıksal sistem</td><td>CHAR (10)</td></tr>
+<tr><td><code>ORGVG</code></td><td>Orijinal kontrol işlemi</td><td>CHAR (4)</td></tr>
+<tr><td><code>PERBI</code></td><td>Belgenin bitiş dönemi</td><td>NUMC (3)</td></tr>
+<tr><td><code>REFBK</code></td><td>Referans belgenin şirket kodu</td><td>CHAR (4)</td></tr>
+<tr><td><code>REFBT</code></td><td>Referans belgenin türü (talep, sipariş, fon ayırma gibi)</td><td>CHAR (1)</td></tr>
+<tr><td><code>REFGJ</code></td><td>Referans belgenin mali yılı</td><td>NUMC (4)</td></tr>
+<tr><td><code>STFLG</code></td><td>Belge ters kaydedildi (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>SUMBZ</code></td><td>Özetlenen belge satırı sayısı</td><td>NUMC (3)</td></tr>
+<tr><td><code>TIMESTMP</code></td><td>Kaydın zaman damgası</td><td>DEC (16)</td></tr>
+<tr><td><code>VALDT</code></td><td>Sabit valör tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>VARNR</code></td><td>Giriş ekranı varyantı</td><td>CHAR (10)</td></tr>
+<tr><td><code>WSDAT</code></td><td>Değerleme (kur) tarihi</td><td>DATS (8)</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="COEP.html"><code>COEP</code></a>, <a href="COEJ.html"><code>COEJ</code></a>, <a href="COEJL.html"><code>COEJL</code></a>, <a href="COEJR.html"><code>COEJR</code></a>, <a href="COEPL.html"><code>COEPL</code></a>, <a href="COEPR.html"><code>COEPR</code></a></p>

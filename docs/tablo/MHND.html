@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MHND tablosu: İhtar edilen kalemler | SAP R/3 (ECC)</title>
-<meta name="description" content="SAP R/3 (ECC) MHND tablosu: İhtar edilen kalemler. 15 alanın Türkçe açıklaması ve tipi: MANDT, LAUFD, LAUFI, KOART, BUKRS, KUNNR.">
+<meta name="description" content="SAP R/3 (ECC) MHND tablosu: İhtar edilen kalemler. 52 alanın Türkçe açıklaması ve tipi: MANDT, LAUFD, LAUFI, KOART, BUKRS, KUNNR.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/MHND.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -34,6 +34,43 @@
 <tr><td><code>BELNR</code></td><td>Belge numarası</td><td>CHAR (10)</td></tr>
 <tr><td><code>GJAHR</code></td><td>Mali yıl</td><td>NUMC (4)</td></tr>
 <tr><td><code>BUZEI</code></td><td>Belge içindeki kalem numarası</td><td>NUMC (3)</td></tr>
+<tr><td><code>GSBER</code></td><td>İş alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>XBLNR</code></td><td>Referans belge numarası</td><td>CHAR (16)</td></tr>
+<tr><td><code>ZUONR</code></td><td>Tayin (eşleştirme) alanı</td><td>CHAR (18)</td></tr>
+<tr><td><code>BUDAT</code></td><td>Kayıt tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>BLDAT</code></td><td>Belge tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>CPUDT</code></td><td>Sisteme giriş tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>ZFBDT</code></td><td>Vade hesabının başlangıç tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>FAEDT</code></td><td>En eski açık kalemin vadesi</td><td>DATS (8)</td></tr>
+<tr><td><code>BLART</code></td><td>Belge türü</td><td>CHAR (2)</td></tr>
+<tr><td><code>BSCHL</code></td><td>Kayıt anahtarı</td><td>CHAR (2)</td></tr>
+<tr><td><code>MSCHL</code></td><td>İhtar anahtarı</td><td>CHAR (1)</td></tr>
+<tr><td><code>MANSP</code></td><td>İhtar blokajı</td><td>CHAR (1)</td></tr>
+<tr><td><code>MABER</code></td><td>İhtar alanı</td><td>CHAR (2)</td></tr>
+<tr><td><code>MADAT</code></td><td>Son ihtar tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>MAHNS</code></td><td>İhtar seviyesi</td><td>NUMC (1)</td></tr>
+<tr><td><code>ZLSPR</code></td><td>Ödeme blokajı</td><td>CHAR (1)</td></tr>
+<tr><td><code>VERZN</code></td><td>Gecikme günü</td><td>DEC (5)</td></tr>
+<tr><td><code>UMSKS</code></td><td>Özel defter-i kebir işlem sınıfı</td><td>CHAR (1)</td></tr>
+<tr><td><code>UMSKZ</code></td><td>Özel defter-i kebir göstergesi; boşsa normal kayıt</td><td>CHAR (1)</td></tr>
+<tr><td><code>SHKZG</code></td><td>Borç/alacak göstergesi (S: Borç, H: Alacak)</td><td>CHAR (1)</td></tr>
+<tr><td><code>WAERS</code></td><td>Para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>DMSHB</code></td><td>Şirket kodu para biriminde işaretli tutar</td><td>CURR (13,2)</td></tr>
+<tr><td><code>WRSHB</code></td><td>Planlama para biriminde tutar</td><td>CURR (13,2)</td></tr>
+<tr><td><code>FILKD</code></td><td>Şube hesabı</td><td>CHAR (10)</td></tr>
+<tr><td><code>VKORG</code></td><td>Satış organizasyonu</td><td>CHAR (4)</td></tr>
+<tr><td><code>VTWEG</code></td><td>Dağıtım kanalı</td><td>CHAR (2)</td></tr>
+<tr><td><code>SPART</code></td><td>Bölüm (sektör)</td><td>CHAR (2)</td></tr>
+<tr><td><code>XZINS</code></td><td>Faiz göstergesi</td><td>CHAR (1)</td></tr>
+<tr><td><code>REBZG</code></td><td>Bağlı olduğu faturanın belge numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>REBZJ</code></td><td>Bağlı faturanın yılı</td><td>NUMC (4)</td></tr>
+<tr><td><code>REBZZ</code></td><td>İlgili faturanın kalem numarası</td><td>NUMC (3)</td></tr>
+<tr><td><code>VERTN</code></td><td>Sözleşme numarası</td><td>CHAR (13)</td></tr>
+<tr><td><code>VERTT</code></td><td>Sözleşme türü</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZLSCH</code></td><td>Ödeme yöntemi</td><td>CHAR (1)</td></tr>
+<tr><td><code>XREF1</code></td><td>Referans anahtarı 1</td><td>CHAR (12)</td></tr>
+<tr><td><code>XREF2</code></td><td>Referans anahtarı 2</td><td>CHAR (12)</td></tr>
+<tr><td><code>ZINKZ</code></td><td>Faiz hesaplamasından hariç (X)</td><td>CHAR (2)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

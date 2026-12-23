@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KONV tablosu: Belge fiyat koşulları | SAP R/3 (ECC)</title>
-<meta name="description" content="SAP R/3 (ECC) KONV tablosu: Belge fiyat koşulları. 44 alanın Türkçe açıklaması ve tipi: MANDT, KNUMV, KPOSN, STUNR, ZAEHK, KSCHL.">
+<meta name="description" content="SAP R/3 (ECC) KONV tablosu: Belge fiyat koşulları. 65 alanın Türkçe açıklaması ve tipi: MANDT, KNUMV, KPOSN, STUNR, ZAEHK, KSCHL.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/KONV.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -64,7 +64,28 @@
 <tr><td><code>KVARC</code></td><td>Varyant koşulu (X)</td><td>CHAR (1)</td></tr>
 <tr><td><code>KMPRS</code></td><td>Koşul elle değiştirildi (X)</td><td>CHAR (1)</td></tr>
 <tr><td><code>VARCOND</code></td><td>Varyant koşul anahtarı</td><td>CHAR (26)</td></tr>
-<tr><td><code>STUFE</code></td><td>Çok düzeyli koşulun düzeyi</td><td>-</td></tr>
+<tr><td><code>STUFE</code></td><td>Çok düzeyli koşulun düzeyi</td><td>DEC (2)</td></tr>
+<tr><td><code>KAQTY</code></td><td>Düzeltilmiş miktar</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>KAWRT_K</code></td><td>Yuvarlama farkı dahil koşul matrahı</td><td>CURR (15,2)</td></tr>
+<tr><td><code>KDUPL</code></td><td>Yapı koşulu (A: çoğaltılan, B: biriktirilen)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KFAKTOR</code></td><td>Koşul matrahı katsayısı</td><td>FLTP (16,16)</td></tr>
+<tr><td><code>KFAKTOR1</code></td><td>Koşul matrahı katsayısı (dönem)</td><td>FLTP (16,16)</td></tr>
+<tr><td><code>KMXAW</code></td><td>Azami koşul matrahı göstergesi</td><td>CHAR (1)</td></tr>
+<tr><td><code>KMXWR</code></td><td>Azami koşul tutarı göstergesi</td><td>CHAR (1)</td></tr>
+<tr><td><code>KOLNR</code></td><td>Koşulun bulunduğu erişim sırası</td><td>NUMC (2)</td></tr>
+<tr><td><code>KOLNR3</code></td><td>Kademe erişim sırası</td><td>NUMC (3)</td></tr>
+<tr><td><code>KONMS</code></td><td>Kademenin ölçü birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>KONWS</code></td><td>Kademenin para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>KSTBS</code></td><td>Kademe matrahı</td><td>CURR (15,2)</td></tr>
+<tr><td><code>KTREL</code></td><td>Hesap tayini için geçerli koşul</td><td>CHAR (1)</td></tr>
+<tr><td><code>KWAEH</code></td><td>Hiyerarşide koşulun para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>KWERT_K</code></td><td>Yuvarlama öncesi koşul değeri</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KZBZG</code></td><td>Kademe esası (B: Değer, C: Miktar, D: Brüt ağırlık)</td><td>CHAR (1)</td></tr>
+<tr><td><code>MWSK2</code></td><td>Stopaj kodu</td><td>CHAR (2)</td></tr>
+<tr><td><code>PRSQU</code></td><td>Fiyatın kaynağı</td><td>CHAR (1)</td></tr>
+<tr><td><code>TXJLV</code></td><td>Vergi bölgesi düzeyi</td><td>CHAR (1)</td></tr>
+<tr><td><code>WEGXX</code></td><td>Çok düzeyli koşulun yolu</td><td>DEC (4)</td></tr>
+<tr><td><code>ZAEKO</code></td><td>Başlık koşulunun sayacı</td><td>NUMC (2)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

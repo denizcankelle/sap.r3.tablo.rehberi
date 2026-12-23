@@ -1,12 +1,12 @@
 # Depo Yönetimi (WM) Modülü
 
-[← Ana sayfa](../README.md) · 38 tablo
+[← Ana sayfa](../README.md) · 40 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`LTAK`](#ltak) | Nakil siparişi başlığı (WM) | 12 |
+| [`LTAK`](#ltak) | Nakil siparişi başlığı (WM) | 17 |
 | [`LTAP`](#ltap) | Nakil siparişi kalemi (WM) | 17 |
-| [`LQUA`](#lqua) | Depo adresindeki stok (quant, WM) | 16 |
+| [`LQUA`](#lqua) | Depo adresindeki stok (quant, WM) | 17 |
 | [`LAGP`](#lagp) | Depo adresleri (WM) | 10 |
 | [`LTBK`](#ltbk) | Depo nakil talebi başlığı (WM) | 9 |
 | [`PACKKP`](#packkp) | Ambalajlama talimatı başlığı | 13 |
@@ -37,11 +37,13 @@
 | [`T30A`](#t30a) | Toplama bölgeleri | 5 |
 | [`T30AT`](#t30at) | Toplama bölgesi adları | 6 |
 | [`T333T`](#t333t) | WM hareket türü adları | 5 |
-| [`LTHU`](#lthu) | Nakil siparişine bağlı taşıma birimleri | 10 |
+| [`LTHU`](#lthu) | Nakil siparişine bağlı taşıma birimleri | 11 |
 | [`T334T`](#t334t) | Depo tipi arama sırası | 16 |
 | [`T334B`](#t334b) | Depo bölümü arama sırası | 12 |
 | [`T334P`](#t334p) | Depo adresi tipi arama sırası | 9 |
-| [`T340D`](#t340d) | WM: depo numarasının varsayılan değerleri | 2 |
+| [`T340D`](#t340d) | WM: depo numarasının varsayılan değerleri | 12 |
+| [`HUMSEG`](#humseg) | Malzeme belgesi kaleminin taşıma birimi kalemi | 11 |
+| [`HURES`](#hures) | Taşıma birimi kaleminin ön rezervasyonu | 8 |
 
 ## LTAK
 
@@ -62,13 +64,18 @@ Nakil siparişi başlığı (WM)
 | `TANUM` | NUMC | 10 | Nakil siparişi numarası |
 | `BDATU` | DATS | 8 | Oluşturulma tarihi |
 | `BZEIT` | TIMS | 6 | Oluşturulma saati |
-| `BNAME` | CHAR | 12 | Kullanıcı adı * |
+| `BNAME` | CHAR | 12 | Kullanıcı adı |
 | `BWART` | CHAR | 3 | Hareket türü |
 | `BWLVS` | NUMC | 3 | WM hareket türü |
 | `TRART` | CHAR | 1 | Nakil türü |
 | `KQUIT` | CHAR | 1 | Tamamı teyit edildi (X) |
 | `QDATU` | DATS | 8 | Teyit tarihi |
 | `VBELN` | CHAR | 10 | Satış ve dağıtım belge numarası |
+| `BENUM` | CHAR | 10 | Talebe kaynak olan belge numarası |
+| `BETYP` | CHAR | 1 | Kaynak belge türü |
+| `MBLNR` | CHAR | 10 | Malzeme belgesi numarası |
+| `MJAHR` | NUMC | 4 | Malzeme belgesi yılı |
+| `TBNUM` | NUMC | 10 | Nakil talebi numarası |
 
 ## LTAP
 
@@ -86,7 +93,7 @@ Nakil siparişi kalemi (WM)
 | `TAPOS` | NUMC | 4 | Nakil siparişi kalemi |
 | `MATNR` | CHAR | 18 | Malzeme numarası |
 | `WERKS` | CHAR | 4 | Üretim yeri |
-| `LGORT` | CHAR | 4 | Depo yeri * |
+| `LGORT` | CHAR | 4 | Depo yeri |
 | `CHARG` | CHAR | 10 | Parti numarası |
 | `VLTYP` | CHAR | 3 | Kaynak depo tipi |
 | `VLPLA` | CHAR | 10 | Kaynak depo adresi |
@@ -121,7 +128,7 @@ Depo adresindeki stok (quant, WM)
 | `LQNUM` | NUMC | 10 | Quant numarası |
 | `MATNR` | CHAR | 18 | Malzeme numarası |
 | `WERKS` | CHAR | 4 | Üretim yeri |
-| `LGORT` | CHAR | 4 | Depo yeri * |
+| `LGORT` | CHAR | 4 | Depo yeri |
 | `CHARG` | CHAR | 10 | Parti numarası |
 | `BESTQ` | CHAR | 1 | Stok kategorisi (Q: Kalite, S: Bloke, R: İade) |
 | `LGTYP` | CHAR | 3 | Depo tipi |
@@ -132,6 +139,7 @@ Depo adresindeki stok (quant, WM)
 | `AUSME` | QUAN | 13,3 | Çekilecek miktar |
 | `MEINS` | UNIT | 3 | Temel ölçü birimi |
 | `EDATU` | DATS | 8 | Son yerleştirme tarihi |
+| `SOBKZ` | CHAR | 1 | Özel stok göstergesi (E: Müşteri siparişi, K: Satıcı konsinyesi, O: Fasoncuda, Q: Proje, W: Müşteri konsinyesi) |
 
 **İlişkiler**
 
@@ -887,6 +895,7 @@ Nakil siparişine bağlı taşıma birimleri
 | `LGTYP` | CHAR | 3 | Depo tipi |
 | `LGPLA` | CHAR | 10 | Depo adresi (raf) |
 | `VBELN` | CHAR | 10 | Teslimat numarası |
+| `KZFIX` | CHAR | 1 | Toplama birimi değiştirilemez (X) |
 
 **İlişkiler**
 
@@ -994,9 +1003,60 @@ WM: depo numarasının varsayılan değerleri
 |---|---|---|---|
 | `MANDT` | CLNT | 3 | Üst birim (client) |
 | `LGNUM` | CHAR | 3 | Depo (ambar) numarası |
+| `GEWEI` | UNIT | 3 | Ağırlık birimi |
+| `LISPL` | CHAR | 1 | Depoya göre teslimat bölme göstergesi |
+| `VOLEH` | UNIT | 3 | Hacim birimi |
+| `KUNWE` | CHAR | 10 | Malı teslim alan |
+| `LIFNR` | CHAR | 10 | Satıcı numarası |
+| `VKORG` | CHAR | 4 | Satış organizasyonu |
+| `VSTEL` | CHAR | 4 | Sevkiyat yeri |
+| `VTWEG` | CHAR | 2 | Dağıtım kanalı |
+| `SPART` | CHAR | 2 | Bölüm (sektör) |
+| `LOCAT` | CHAR | 4 | Yer |
 
 **İlişkiler**
 
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `LGNUM` | [`T300`](#t300) | LGNUM eşit |
+
+## HUMSEG
+
+Malzeme belgesi kaleminin taşıma birimi kalemi
+
+**Birincil anahtar:** `MANDT`, `VENUM`, `VEPOS`, `MBLPO`, `MBLNR`, `MJAHR`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `VENUM` | CHAR | 10 | Taşıma biriminin iç numarası |
+| `VEPOS` | NUMC | 6 | Taşıma birimi kalemi |
+| `MBLPO` | NUMC | 4 | Malzeme belgesi kalemi |
+| `MBLNR` | CHAR | 10 | Malzeme belgesi numarası |
+| `MJAHR` | NUMC | 4 | Malzeme belgesi yılı |
+| `TSTMP` | DEC | 15 | Zaman damgası (UTC) |
+| `MOVEMENT_TYPE` | CHAR | 1 | Paketleme hareketi (paketle, boşalt) |
+| `QUANTITY` | QUAN | 15,3 | Paketlenen miktar (temel birim) |
+| `MEINS` | UNIT | 3 | Temel ölçü birimi |
+| `OBJECT` | CHAR | 2 | Nesne türü |
+
+## HURES
+
+Taşıma birimi kaleminin ön rezervasyonu
+
+**Birincil anahtar:** `MANDT`, `VENUM`, `VEPOS`, `COUNTER`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `VENUM` | CHAR | 10 | Taşıma biriminin iç numarası |
+| `VEPOS` | NUMC | 6 | Taşıma birimi kalemi |
+| `COUNTER` | CHAR | 2 | Sürüm sayacı |
+| `OBJECT` | CHAR | 2 | Nesne türü |
+| `OBJKEY` | CHAR | 22 | Nesnenin anahtarı |
+| `OBJITM` | NUMC | 6 | Nesnenin kalemi |
+| `TSTMP` | DEC | 15 | Zaman damgası (UTC) |

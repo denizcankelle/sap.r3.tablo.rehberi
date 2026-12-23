@@ -126,6 +126,94 @@ erDiagram
     MARA ||--o{ LQUA : "MATNR"
 ```
 
+## Çıktı, koşul ve faturalama planı
+
+```mermaid
+erDiagram
+    KNA1 ||--o{ KNVP : "KUNNR"
+    KONH ||--o{ KONP : "KNUMH"
+    A305 ||--o{ KONP : "KNUMH"
+    A304 ||--o{ KONP : "KNUMH"
+    VBAK ||--o{ VEDA : "VBELN"
+    VBAK ||--o{ FPLA : "VBELN"
+    FPLA ||--o{ FPLT : "FPLNR"
+```
+
+`NAST.OBJKY` belge numarasını tutar. `KAPPL` hangi belge olduğunu söyler: `V1` ise `VBAK.VBELN`, `V2` ise `LIKP.VBELN`, `V3` ise `VBRK.VBELN`, `EF` ise `EKKO.EBELN`.
+
+## Hazine
+
+```mermaid
+erDiagram
+    T001 ||--o{ VTBFHA : "BUKRS"
+    VTBFHA ||--o{ VTBFHAZU : "BUKRS, RFHA"
+    VTBFHA ||--o{ VTBFHAPO : "BUKRS, RFHA"
+    VTBFHA ||--o{ VTBZV : "BUKRS, RFHA"
+    VTBFHA ||--o{ VTBPA : "RFHA"
+    VWPANLA ||--o{ VWBEPP : "RANL"
+    VDARL ||--o{ VDBEPP : "BUKRS, RANL"
+```
+
+Karşı taraf `VTBFHA.KONTRH` alanındadır ve `BUT000.PARTNER` ile eşleşir. Ürün türü `VTBFHA.SGSART`, `TZPA.GSART` ile bağlanır.
+
+## Bütçe ve fon yönetimi
+
+```mermaid
+erDiagram
+    FM01 ||--o{ FMFCTR : "FIKRS"
+    FM01 ||--o{ FMCI : "FIKRS"
+    FM01 ||--o{ FMIOI : "FIKRS"
+    FM01 ||--o{ FMIFIIT : "FIKRS"
+    FMCI ||--o{ FMIOI : "FIKRS, FIPEX"
+    FMCI ||--o{ FMIFIIT : "FIKRS, FIPEX"
+    FMCI ||--o{ FMCIT : "FIKRS, FIPEX"
+```
+
+`FMFCTR.FICTR`, kalemlerdeki `FISTL` alanıyla aynı mali merkezdir. `FMIFIIT` satırının muhasebe belgesi `KNBELNR`, `KNGJAHR` ve `BUKRS` ile bulunur.
+
+## Gayrimenkul ve konsolidasyon
+
+```mermaid
+erDiagram
+    T001 ||--o{ VIBDBE : "BUKRS"
+    VIBDBE ||--o{ VIBDBU : "BUKRS, SWENR"
+    VIBDBE ||--o{ VIBDPR : "BUKRS, SWENR"
+    VIBDBE ||--o{ VIBDRO : "BUKRS, SWENR"
+    VICNCN ||--o{ VITMOA : "INTRENO"
+    TF100 ||--o{ TF101 : "ITCLG, ITEM"
+```
+
+Konsolidasyon kalemlerinde `ECMCA.RITEM`, `TF100.ITEM`; `ECMCA.RBUNIT`, `TF160.BUNIT` ile eşleşir.
+
+## Bordrodan muhasebeye
+
+```mermaid
+erDiagram
+    PEVST ||--o{ PPOIX : "RUNID"
+    PPDHD ||--o{ PPDIT : "DOCNUM"
+    PPDIT ||--o{ PPDIX : "DOCNUM, DOCLIN"
+    PA0001 ||--o{ CATSDB : "PERNR"
+    PA0001 ||--o{ PPOIX : "PERNR"
+```
+
+`PPOIX.TSLIN` alanı `PPDIX.LINUM` ile, `PPDIX.EVTYP` alanı `PEVST.TYPE` ile eşleşir. `PEVST` ve `PPOIX` tablolarında üst birim `MANDT`, `PPDHD`, `PPDIT` ve `PPDIX` tablolarında `CLIENT` adını taşır.
+
+## Taşıma birimi, seri numarası ve sınıflandırma
+
+```mermaid
+erDiagram
+    VEKP ||--o{ VEPO : "VENUM"
+    LIPS ||--o{ VEPO : "VBELN, POSNR"
+    SER01 ||--o{ OBJK : "OBKNR"
+    EQUI ||--o{ OBJK : "EQUNR"
+    KLAH ||--o{ KSSK : "CLINT"
+    CABN ||--o{ AUSP : "ATINN"
+    AENR ||--o{ AEOI : "AENNR"
+    AENR ||--o{ STPO : "AENNR"
+```
+
+`AUSP.OBJEK` ve `KSSK.OBJEK` sınıflandırılan nesnenin anahtarıdır: malzemede `MATNR`. Sınıf türü nesne numarası kullanıyorsa önce `INOB.CUOBJ` üzerinden gerçek anahtar bulunur.
+
 ## IDoc ve değişiklik belgeleri
 
 ```mermaid

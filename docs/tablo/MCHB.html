@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MCHB tablosu: Parti stoku | SAP R/3 (ECC)</title>
-<meta name="description" content="SAP R/3 (ECC) MCHB tablosu: Parti stoku. 21 alanın Türkçe açıklaması ve tipi: MANDT, MATNR, WERKS, LGORT, CHARG, CLABS.">
+<meta name="description" content="SAP R/3 (ECC) MCHB tablosu: Parti stoku. 36 alanın Türkçe açıklaması ve tipi: MANDT, MATNR, WERKS, LGORT, CHARG, CLABS.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/MCHB.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -33,13 +33,28 @@
 <tr><td><code>ERSDA</code></td><td>Oluşturulma tarihi</td><td>DATS (8)</td></tr>
 <tr><td><code>LAEDA</code></td><td>Son değişiklik tarihi</td><td>DATS (8)</td></tr>
 <tr><td><code>LVORM</code></td><td>Silme işareti (X)</td><td>CHAR (1)</td></tr>
-<tr><td><code>SPERC</code></td><td>Sayım blokajı</td><td>-</td></tr>
+<tr><td><code>SPERC</code></td><td>Sayım blokajı</td><td>CHAR (1)</td></tr>
 <tr><td><code>CUMLM</code></td><td>Depo yerleri arası nakildeki parti stoku</td><td>QUAN (13,3)</td></tr>
 <tr><td><code>CRETM</code></td><td>Partinin iade stoku</td><td>QUAN (13,3)</td></tr>
 <tr><td><code>CVMLA</code></td><td>Önceki dönem: serbest stok</td><td>QUAN (13,3)</td></tr>
 <tr><td><code>CVMIN</code></td><td>Önceki dönem: kalite stoku</td><td>QUAN (13,3)</td></tr>
 <tr><td><code>CVMSP</code></td><td>Önceki dönem: bloke stok</td><td>QUAN (13,3)</td></tr>
 <tr><td><code>HERKL</code></td><td>Menşe ülke</td><td>CHAR (3)</td></tr>
+<tr><td><code>AENAM</code></td><td>Son değiştiren kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>CHDLL</code></td><td>Partinin son sayım tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>CHJIN</code></td><td>Cari sayım göstergesinin mali yılı</td><td>NUMC (4)</td></tr>
+<tr><td><code>CVMEI</code></td><td>Önceki dönemde kısıtlı kullanım stoku</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>CVMRE</code></td><td>Önceki dönemde iade stoku</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>CVMUM</code></td><td>Önceki dönemde transferdeki stok</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ERNAM</code></td><td>Kaydı oluşturan kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>KZICE</code></td><td>Kısıtlı kullanım stoku için sayım göstergesi (cari yıl)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZICL</code></td><td>Serbest kullanım stoku için sayım göstergesi (cari yıl)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZICQ</code></td><td>Kalite kontroldeki stok için sayım göstergesi (cari yıl)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZICS</code></td><td>Bloke stok için sayım göstergesi (cari yıl)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZVCE</code></td><td>Kısıtlı kullanım stoku için sayım göstergesi (önceki dönem)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZVCL</code></td><td>Serbest kullanım stoku için sayım göstergesi (önceki dönem)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZVCQ</code></td><td>Kalite kontroldeki stok için sayım göstergesi (önceki dönem)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZVCS</code></td><td>Bloke stok için sayım göstergesi (önceki dönem)</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

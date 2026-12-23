@@ -1,17 +1,17 @@
 # Genel Tanımlar Modülü
 
-[← Ana sayfa](../README.md) · 41 tablo
+[← Ana sayfa](../README.md) · 50 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`USR02`](#usr02) | Kullanıcı oturum bilgileri | 10 |
+| [`USR02`](#usr02) | Kullanıcı oturum bilgileri | 43 |
 | [`T000`](#t000) | Üst birimler (client) | 6 |
-| [`T001W`](#t001w) | Üretim yerleri | 13 |
+| [`T001W`](#t001w) | Üretim yerleri | 54 |
 | [`T002`](#t002) | Diller | 2 |
-| [`T005`](#t005) | Ülkeler | 8 |
+| [`T005`](#t005) | Ülkeler | 65 |
 | [`T005T`](#t005t) | Ülke adları | 6 |
 | [`T005U`](#t005u) | Bölge (il) adları | 5 |
-| [`T006`](#t006) | Ölçü birimleri | 6 |
+| [`T006`](#t006) | Ölçü birimleri | 23 |
 | [`T006A`](#t006a) | Ölçü birimi adları | 6 |
 | [`TCURR`](#tcurr) | Döviz kurları | 8 |
 | [`TCURF`](#tcurf) | Kur çarpanları | 7 |
@@ -43,8 +43,17 @@
 | [`THOLT`](#tholt) | Resmî tatil adları | 4 |
 | [`T005K`](#t005k) | Ülke telefon kodları | 7 |
 | [`T005P`](#t005p) | Bölgelerin vergi numarası denetim kodu | 5 |
-| [`DD01L`](#dd01l) | Etki alanları (domain) | 14 |
-| [`DD04L`](#dd04l) | Veri öğeleri (data element) | 14 |
+| [`DD01L`](#dd01l) | Etki alanları (domain) | 23 |
+| [`DD04L`](#dd04l) | Veri öğeleri (data element) | 32 |
+| [`T005E`](#t005e) | İlçeler | 4 |
+| [`T005F`](#t005f) | İlçe adları | 6 |
+| [`T005G`](#t005g) | Şehir kodları | 4 |
+| [`T005H`](#t005h) | Şehir adları | 6 |
+| [`T005X`](#t005x) | Ülkenin ondalık ve tarih biçimi | 5 |
+| [`T006M`](#t006m) | Ölçü birimi grupları | 5 |
+| [`TOA02`](#toa02) | Arşivlenen belge bağlantıları 2 (ArchiveLink) | 8 |
+| [`TOA03`](#toa03) | Arşivlenen belge bağlantıları 3 (ArchiveLink) | 8 |
+| [`TOAOM`](#toaom) | Belge türünün arşiv deposuna atanması | 7 |
 
 ## USR02
 
@@ -68,6 +77,39 @@ Kullanıcı oturum bilgileri
 | `TRDAT` | DATS | 8 | Son oturum tarihi |
 | `LTIME` | TIMS | 6 | Son oturum saati |
 | `ERDAT` | DATS | 8 | Oluşturulma tarihi |
+| `BCODE` | RAW | 8 | Yasak parola kalıbı |
+| `LOCNT` | INT1 | 3 | Hatalı oturum açma denemesi sayısı |
+| `ACCNT` | CHAR | 12 | Hesap numarası (sistem kullanım ölçümü) |
+| `ANAME` | CHAR | 12 | Oluşturan kullanıcı |
+| `OCOD1` | RAW | 8 | 1. eski parolanın özet değeri |
+| `BCDA1` | DATS | 8 | 1. eski parolanın değiştirilme tarihi |
+| `CODV1` | CHAR | 1 | 1. eski parolanın özet yöntemi sürümü |
+| `OCOD2` | RAW | 8 | 2. eski parolanın özet değeri |
+| `BCDA2` | DATS | 8 | 2. eski parolanın değiştirilme tarihi |
+| `CODV2` | CHAR | 1 | 2. eski parolanın özet yöntemi sürümü |
+| `OCOD3` | RAW | 8 | 3. eski parolanın özet değeri |
+| `BCDA3` | DATS | 8 | 3. eski parolanın değiştirilme tarihi |
+| `CODV3` | CHAR | 1 | 3. eski parolanın özet yöntemi sürümü |
+| `OCOD4` | RAW | 8 | 4. eski parolanın özet değeri |
+| `BCDA4` | DATS | 8 | 4. eski parolanın değiştirilme tarihi |
+| `CODV4` | CHAR | 1 | 4. eski parolanın özet yöntemi sürümü |
+| `OCOD5` | RAW | 8 | 5. eski parolanın özet değeri |
+| `BCDA5` | DATS | 8 | 5. eski parolanın değiştirilme tarihi |
+| `CODV5` | CHAR | 1 | 5. eski parolanın özet yöntemi sürümü |
+| `VERSN` | CHAR | 3 | Sürüm |
+| `CODVN` | CHAR | 1 | Parola özet yöntemi sürümü |
+| `TZONE` | CHAR | 6 | Kullanıcının saat dilimi |
+| `ZBVMASTER` | CHAR | 1 | Merkezi kullanıcı yönetimi şablonu göstergesi |
+| `PASSCODE` | RAW | 20 | Parolanın özet değeri (SHA1) |
+| `PWDCHGDATE` | DATS | 8 | Parolanın son değiştirilme tarihi |
+| `PWDSTATE` | INT1 | 3 | Parola değiştirme durumu |
+| `PWDHISTORY` | INT1 | 3 | Eski parolaların özetleri |
+| `PWDLGNDATE` | DATS | 8 | Parolayla son oturum açma tarihi |
+| `PWDSETDATE` | DATS | 8 | Parolanın yönetici tarafından sıfırlandığı tarih |
+| `PWDINITIAL` | INT1 | 3 | Parola ilk (geçici) parola (1: Evet, 2: Hayır) |
+| `PWDLOCKDATE` | DATS | 8 | Parolanın kilitlendiği tarih |
+| `PWDSALTEDHASH` | CHAR | 255 | Parolanın tuzlanmış özet değeri |
+| `SECURITY_POLICY` | CHAR | 40 | Güvenlik ilkesi |
 
 ## T000
 
@@ -109,6 +151,47 @@ Kullanıcı oturum bilgileri
 | `ORT01` | CHAR | 25 | Şehir |
 | `ADRNR` | CHAR | 10 | Adres numarası |
 | `FABKL` | CHAR | 2 | Fabrika takvimi |
+| `AWSLS` | CHAR | 6 | Fark anahtarı |
+| `BEDPL` | CHAR | 1 | Üretim yerinde ihtiyaç planlaması etkin (X) |
+| `BETOL` | DEC | 3 | Sipariş bağlayıcılık toleransı (gün) |
+| `BZIRK` | CHAR | 6 | Satış bölgesi |
+| `BZQHL` | CHAR | 1 | Başka üretim yerinin asıl satıcısı dikkate alınır (X) |
+| `CHAZV` | CHAR | 1 | Üretim yerinde parti durum yönetimi etkin (X) |
+| `DEP_STORE` | CHAR | 4 | Üst mağaza |
+| `DVSART` | CHAR | 3 | Parti kaydı belge türü |
+| `FPRFW` | CHAR | 3 | Üretim yeri düzeyinde dağıtım profili |
+| `IWERK` | CHAR | 4 | Bakım planlama yeri |
+| `KKOWK` | CHAR | 1 | Koşullar üretim yeri düzeyinde tutulur (X) |
+| `KORDB` | CHAR | 1 | Kaynak listesi zorunlu (X) |
+| `LET01` | DEC | 3 | Birinci hatırlatma için gün sayısı |
+| `LET02` | DEC | 3 | İkinci hatırlatma için gün sayısı |
+| `LET03` | DEC | 3 | Üçüncü hatırlatma için gün sayısı |
+| `MGVLAREVAL` | CHAR | 1 | Masraf yeri alacaklarının fiili fiyatla yeniden değerlemesi |
+| `MGVLAUPD` | CHAR | 1 | Malzeme defterinde fiili faaliyetlerin güncellenmesi |
+| `MGVUPD` | CHAR | 1 | Fiili maliyetlendirme (malzeme defteri) etkin |
+| `MISCH` | CHAR | 1 | Karışık depolama göstergesi |
+| `NAME2` | CHAR | 35 | Ad / unvan 2 |
+| `NODETYPE` | CHAR | 1 | Tedarik zincirindeki düğüm türü |
+| `NSCHEMA` | - |  | Adlandırma yapısı |
+| `PFACH` | CHAR | 10 | Posta kutusu |
+| `PKOSA` | CHAR | 12 | Maliyet nesnesi kontrolü etkin (X) |
+| `PSTLZ` | CHAR | 10 | Posta kodu |
+| `SOURCING` | CHAR | 1 | Kullanılabilirlik kontrolüyle kaynak belirleme |
+| `SPART` | CHAR | 2 | Bölüm (sektör) |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `STORETYPE` | - |  | Mağaza kategorisi |
+| `STRAS` | CHAR | 35 | Sokak ve kapı numarası |
+| `TAXIW` | CHAR | 1 | Üretim yerinin vergi göstergesi (satınalma) |
+| `TXJCD` | CHAR | 15 | Vergi yetki alanı kodu |
+| `TXNAM_MA1` | CHAR | 70 | Birinci hatırlatma metninin adı |
+| `TXNAM_MA2` | CHAR | 70 | İkinci hatırlatma metninin adı |
+| `TXNAM_MA3` | CHAR | 70 | Üçüncü hatırlatma metninin adı |
+| `VLFKZ` | CHAR | 1 | Üretim yeri kategorisi (A: Mağaza, B: Dağıtım merkezi) |
+| `VSTEL` | CHAR | 4 | Sevkiyat yeri |
+| `VTBFI` | CHAR | 4 | Şirketler arası satış alanı belirleme kuralı |
+| `VTWEG` | CHAR | 2 | Dağıtım kanalı |
+| `WKSOP` | CHAR | 1 | Satış ve operasyon planlama üretim yeri (X) |
+| `ZONE1` | CHAR | 10 | Tedarik bölgesi |
 
 **İlişkiler**
 
@@ -149,6 +232,63 @@ Diller
 | `INTCA` | CHAR | 2 | ISO ülke kodu |
 | `INTCA3` | CHAR | 3 | Üç harfli ISO ülke kodu |
 | `XEGLD` | CHAR | 1 | AB üyesi |
+| `ADDRS` | CHAR | 30 | Adres yazım biçimi anahtarı |
+| `AFAPL` | CHAR | 4 | Değerleme planı |
+| `BNKEY` | CHAR | 1 | Banka anahtarının ne olduğu (banka kodu, hesap no) |
+| `CURHA` | - |  | Sert para birimi |
+| `CURIN` | CHAR | 1 | Endeksli para birimi |
+| `DATFM` | CHAR | 1 | Tarih biçimi |
+| `GWGWRT` | CURR | 13,2 | Düşük değerli varlık için azami tutar |
+| `INTCN` | CHAR | 4 | Intrastat ülke kodu |
+| `INTCN3` | NUMC | 3 | Üç haneli sayısal ISO ülke kodu |
+| `KURST` | CHAR | 4 | Kur türü (M: Ortalama) |
+| `KZRBWB` | CHAR | 1 | Varlık çıkışında net defter değeri kaydedilir (X) |
+| `KZSRV` | CHAR | 1 | Vergi hizmet düzeyinde (X) |
+| `LANDA` | CHAR | 3 | Alternatif ülke anahtarı |
+| `LANDD` | CHAR | 15 | Uyruk adı |
+| `LANDGRP_VP` | CHAR | 2 | Sevkiyat çizelgesi ülke grubu |
+| `LKVRZ` | CHAR | 2 | Dış ticaret istatistiğinde kısa ad |
+| `LNBKN` | NUMC | 2 | Banka hesap numarası uzunluğu |
+| `LNBKS` | NUMC | 2 | Banka anahtarı uzunluğu |
+| `LNBLZ` | NUMC | 2 | Banka kodu uzunluğu |
+| `LNPLZ` | NUMC | 2 | Posta kodu uzunluğu |
+| `LNPSK` | NUMC | 2 | Posta çeki hesabı uzunluğu |
+| `LNST1` | NUMC | 2 | Vergi numarası 1 uzunluğu |
+| `LNST2` | NUMC | 2 | Vergi numarası 2 uzunluğu |
+| `LNST3` | NUMC | 2 | Vergi numarası 3 uzunluğu |
+| `LNST4` | NUMC | 2 | Vergi numarası 4 uzunluğu |
+| `LNST5` | NUMC | 2 | Vergi numarası 5 uzunluğu |
+| `NMFMT` | CHAR | 2 | Standart ad biçimi |
+| `PRBKN` | CHAR | 1 | Banka hesap numarası kontrol kuralı |
+| `PRBKS` | CHAR | 1 | Banka anahtarı kontrol kuralı |
+| `PRBLZ` | CHAR | 1 | Banka kodu kontrol kuralı |
+| `PRPLZ` | CHAR | 1 | Posta kodu kontrol kuralı |
+| `PRPSK` | CHAR | 1 | Posta çeki hesabı kontrol kuralı |
+| `PRST1` | CHAR | 1 | Vergi numarası 1 kontrol kuralı |
+| `PRST2` | CHAR | 1 | Vergi numarası 2 kontrol kuralı |
+| `PRST3` | CHAR | 1 | Vergi numarası 3 kontrol kuralı |
+| `PRST4` | CHAR | 1 | Vergi numarası 4 kontrol kuralı |
+| `PRST5` | CHAR | 1 | Vergi numarası 5 kontrol kuralı |
+| `PRUIN` | CHAR | 1 | KDV numarası kontrol kuralı |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `SUREG` | CHAR | 4 | Üst bölge (perakende) |
+| `UINLN` | NUMC | 2 | KDV numarası uzunluğu |
+| `UMRWRT` | CURR | 13,2 | Amortisman yöntemi değişikliğinde net defter değeri sınırı |
+| `WECHF` | DEC | 3 | Senet ödeme süresi (gün) |
+| `XADDR` | CHAR | 1 | Adrese ülke adı yazılır (X) |
+| `XANZUM` | CHAR | 1 | Avanssız yapılmakta olan yatırım aktifleştirilir (X) |
+| `XDEZP` | CHAR | 1 | Ondalık gösterim biçimi |
+| `XGCCV` | CHAR | 1 | Körfez İşbirliği Konseyi üyesi (X) |
+| `XLAND` | CHAR | 2 | Ülke sürümü göstergesi |
+| `XMWSN` | CHAR | 1 | Vergi matrahı iskonto düşülmüş net tutardır (X) |
+| `XPLPF` | CHAR | 1 | Posta kutusu için posta kodu zorunlu (X) |
+| `XPLST` | CHAR | 1 | Sokak adresi için posta kodu zorunlu (X) |
+| `XPLZS` | CHAR | 1 | Posta kodu zorunlu (X) |
+| `XPRBK` | CHAR | 1 | Banka verisi kontrol edilir (X) |
+| `XPRSO` | CHAR | 1 | Diğer veriler kontrol edilir (X) |
+| `XREGS` | CHAR | 1 | Şehir dosyası kontrolü etkin (X) |
+| `XSKFN` | CHAR | 1 | İskonto matrahı vergisiz net tutardır (X) |
+| `XXINVE` | CHAR | 1 | Yatırım malı göstergesi kullanılır (X) |
 
 ## T005T
 
@@ -205,6 +345,23 @@ Bölge (il) adları
 | `ZAEHL` | INT4 | 10 | Boyutun temel birimine çevrim payı |
 | `NENNR` | INT4 | 10 | Boyutun temel birimine çevrim paydası |
 | `ISOCODE` | CHAR | 3 | ISO kodu |
+| `ADDKO` | DEC | 9,6 | Temel birime çevrimde eklenen sabit |
+| `ANDEC` | INT2 | 5 | Yuvarlamada ondalık basamak sayısı |
+| `DECAN` | INT2 | 5 | Gösterilecek ondalık basamak sayısı |
+| `EXP10` | INT2 | 5 | Gösterimde 10 tabanlı üs |
+| `EXPON` | INT2 | 5 | Çevrimde 10 tabanlı üs |
+| `FAMUNIT` | CHAR | 3 | Ölçü birimi ailesi |
+| `KZ1EH` | CHAR | 1 | Birim göstergesi 1 |
+| `KZ2EH` | CHAR | 1 | Birim göstergesi 2 |
+| `KZEX3` | CHAR | 1 | Dış gösterimde üç haneli kod var (X) |
+| `KZEX6` | CHAR | 1 | Dış gösterimde altı haneli kod var (X) |
+| `KZKEH` | CHAR | 1 | Ticari ölçü birimi (X) |
+| `KZWOB` | CHAR | 1 | Değer bazlı taahhüt göstergesi |
+| `PRESS_UNIT` | UNIT | 3 | Basınç birimi |
+| `PRESS_VAL` | FLTP | 16 | Basınç değeri |
+| `PRIMARY` | CHAR | 1 | ISO kodunun birincil birimi (X) |
+| `TEMP_UNIT` | UNIT | 3 | Sıcaklık birimi |
+| `TEMP_VALUE` | FLTP | 16 | Sıcaklık |
 
 ## T006A
 
@@ -687,7 +844,7 @@ Tatil takvimleri: tatil günleri
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `IDENT` | CHAR | 2 | Fabrika takvimi kimliği |
+| `IDENT` | CHAR | 2 | Resmî tatil takvimi kimliği |
 | `DATUM` | DATS | 8 | Tarih |
 | `FTGID` | CHAR | 3 | Resmî tatil kodu |
 | `GARANT` | CHAR | 1 | Tatil kesin (X) |
@@ -760,9 +917,9 @@ Resmî tatil adları
 |---|---|---|---|
 | `LAND1` | CHAR | 3 | Ülke anahtarı |
 | `MANDT` | CLNT | 3 | Üst birim (client) |
-| `TELEFTO` | - |  | Bu ülkeyi arama kodu |
-| `TELEFFROM` | - |  | Bu ülkeden yurt dışı arama kodu |
-| `TELEFRM` | - |  | Ülke içi arama öneki |
+| `TELEFTO` | CHAR | 10 | Bu ülkeyi arama kodu |
+| `TELEFFROM` | CHAR | 10 | Bu ülkeden yurt dışı arama kodu |
+| `TELEFRM` | CHAR | 10 | Ülke içi arama öneki |
 | `TELEXTO` | - |  | Bu ülkeye teleks kodu |
 | `TELEXFROM` | - |  | Bu ülkeden teleks kodu |
 
@@ -796,16 +953,25 @@ Etki alanları (domain)
 | `AS4LOCAL` | CHAR | 1 | Etkinlik durumu (A: Etkin) |
 | `AS4VERS` | NUMC | 4 | Sürüm |
 | `DATATYPE` | CHAR | 1 | Veri tipi (CHAR, DATS, CURR gibi) |
-| `LENG` | - |  | Uzunluk |
+| `LENG` | NUMC | 6 | Uzunluk |
 | `OUTPUTLEN` | NUMC | 6 | Ekrandaki uzunluk |
 | `DECIMALS` | NUMC | 6 | Ondalık hane |
-| `LOWERCASE` | - |  | Küçük harfe izin var (X) |
-| `SIGNFLAG` | - |  | Eksi değer alabilir (X) |
-| `VALEXI` | - |  | Sabit değerleri var (X) |
-| `ENTITYTAB` | - |  | Kontrol (değer) tablosu |
+| `LOWERCASE` | CHAR | 1 | Küçük harfe izin var (X) |
+| `SIGNFLAG` | CHAR | 1 | Eksi değer alabilir (X) |
+| `VALEXI` | CHAR | 1 | Sabit değerleri var (X) |
+| `ENTITYTAB` | CHAR | 30 | Kontrol (değer) tablosu |
 | `CONVEXIT` | CHAR | 5 | Dönüşüm yordamı (örneğin ALPHA) |
 | `AS4USER` | CHAR | 12 | Son değiştiren kullanıcı |
 | `AS4DATE` | DATS | 8 | Son değişiklik tarihi |
+| `ACTFLAG` | CHAR | 1 | Etkinleştirme göstergesi |
+| `APPLCLASS` | CHAR | 4 | Uygulama sınıfı |
+| `AS4TIME` | TIMS | 6 | Son değişiklik saati |
+| `AUTHCLASS` | CHAR | 1 | Etkinleştirme türü (kimin değiştirebileceği) |
+| `DOMMASTER` | LANG | 1 | Asıl dil |
+| `LANGFLAG` | CHAR | 1 | Sabit değerler dile bağlı (X) |
+| `MASK` | CHAR | 20 | Gösterim şablonu |
+| `MASKLEN` | NUMC | 2 | Gösterim şablonunun uzunluğu |
+| `OUTPUTSTYLE` | NUMC | 2 | Ondalık kayan noktalı sayının gösterim biçimi |
 
 ## DD04L
 
@@ -822,18 +988,188 @@ Veri öğeleri (data element)
 | `AS4VERS` | NUMC | 4 | Sürüm |
 | `DOMNAME` | CHAR | 30 | Etki alanı (domain) adı |
 | `MEMORYID` | CHAR | 20 | Oturum parametresi (GET/SET) |
-| `LOGFLAG` | - |  | Değişiklik belgesine yazılır (X) |
-| `SHLPNAME` | - |  | Arama yardımı |
-| `SHLPFIELD` | - |  | Arama yardımının alanı |
+| `LOGFLAG` | CHAR | 1 | Değişiklik belgesine yazılır (X) |
+| `SHLPNAME` | CHAR | 30 | Arama yardımı |
+| `SHLPFIELD` | CHAR | 30 | Arama yardımının alanı |
 | `DATATYPE` | CHAR | 1 | Veri tipi (CHAR, DATS, CURR gibi) |
-| `LENG` | - |  | Uzunluk |
+| `LENG` | NUMC | 6 | Uzunluk |
 | `DECIMALS` | NUMC | 6 | Ondalık hane |
-| `ENTITYTAB` | - |  | Kontrol (değer) tablosu |
+| `ENTITYTAB` | CHAR | 30 | Kontrol (değer) tablosu |
 | `AS4USER` | CHAR | 12 | Son değiştiren kullanıcı |
 | `AS4DATE` | DATS | 8 | Son değişiklik tarihi |
+| `ACTFLAG` | CHAR | 1 | Etkinleştirme göstergesi |
+| `APPLCLASS` | CHAR | 4 | Uygulama sınıfı |
+| `AS4TIME` | TIMS | 6 | Son değişiklik saati |
+| `AUTHCLASS` | CHAR | 1 | Etkinleştirme türü (kimin değiştirebileceği) |
+| `CONVEXIT` | CHAR | 5 | Dönüşüm yordamı (örneğin ALPHA) |
+| `DEFFDNAME` | CHAR | 30 | Önerilen bileşen adı |
+| `DTELMASTER` | LANG | 1 | Asıl dil |
+| `HEADLEN` | NUMC | 2 | Başlık metninin uzunluğu |
+| `LOWERCASE` | CHAR | 1 | Küçük harfe izin var (X) |
+| `NOHISTORY` | CHAR | 1 | Giriş geçmişi tutulmaz (X) |
+| `OUTPUTLEN` | NUMC | 6 | Ekrandaki uzunluk |
+| `REFKIND` | CHAR | 1 | Tür kategorisi (D: Alan (domain), R: Referans, boş: yerleşik tür) |
+| `REFTYPE` | CHAR | 10 | Gösterilen nesnenin türü |
+| `SCRLEN1` | NUMC | 2 | Kısa alan metninin uzunluğu |
+| `SCRLEN2` | NUMC | 2 | Orta alan metninin uzunluğu |
+| `SCRLEN3` | NUMC | 2 | Uzun alan metninin uzunluğu |
+| `SIGNFLAG` | CHAR | 1 | Eksi değer alabilir (X) |
+| `VALEXI` | CHAR | 1 | Sabit değerleri var (X) |
 
 **İlişkiler**
 
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `DOMNAME` | [`DD01L`](#dd01l) | DOMNAME eşit |
+
+## T005E
+
+İlçeler
+
+**Birincil anahtar:** `MANDT`, `LAND1`, `REGIO`, `COUNC`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `LAND1` | CHAR | 3 | Ülke anahtarı |
+| `REGIO` | CHAR | 3 | Bölge / il kodu |
+| `COUNC` | CHAR | 3 | İlçe kodu |
+
+## T005F
+
+İlçe adları
+
+**Birincil anahtar:** `MANDT`, `SPRAS`, `LAND1`, `REGIO`, `COUNC`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `LAND1` | CHAR | 3 | Ülke anahtarı |
+| `REGIO` | CHAR | 3 | Bölge / il kodu |
+| `COUNC` | CHAR | 3 | İlçe kodu |
+| `BEZEI` | CHAR | 20 | Tanım |
+
+## T005G
+
+Şehir kodları
+
+**Birincil anahtar:** `MANDT`, `LAND1`, `REGIO`, `CITYC`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `LAND1` | CHAR | 3 | Ülke anahtarı |
+| `REGIO` | CHAR | 3 | Bölge / il kodu |
+| `CITYC` | CHAR | 4 | Şehir kodu |
+
+## T005H
+
+Şehir adları
+
+**Birincil anahtar:** `MANDT`, `SPRAS`, `LAND1`, `REGIO`, `CITYC`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `LAND1` | CHAR | 3 | Ülke anahtarı |
+| `REGIO` | CHAR | 3 | Bölge / il kodu |
+| `CITYC` | CHAR | 4 | Şehir kodu |
+| `BEZEI` | CHAR | 20 | Tanım |
+
+## T005X
+
+Ülkenin ondalık ve tarih biçimi
+
+**Birincil anahtar:** `MANDT`, `LAND`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `LAND` | CHAR | 3 | Ülke |
+| `XDEZP` | CHAR | 1 | Ondalık gösterim biçimi |
+| `DATFM` | CHAR | 1 | Tarih biçimi |
+| `TIMEFM` | CHAR | 1 | Saat biçimi |
+
+## T006M
+
+Ölçü birimi grupları
+
+**Birincil anahtar:** `MANDT`, `MEGRP`, `MEINH`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `MEGRP` | CHAR | 4 | Ölçü birimi grubu |
+| `MEINH` | UNIT | 3 | Alternatif ölçü birimi |
+| `UMREZ` | DEC | 5 | Sipariş biriminden temel birime çevrim payı |
+| `UMREN` | DEC | 5 | Sipariş biriminden temel birime çevrim paydası |
+
+## TOA02
+
+Arşivlenen belge bağlantıları 2 (ArchiveLink)
+
+**Birincil anahtar:** `MANDT`, `SAP_OBJECT`, `OBJECT_ID`, `ARCHIV_ID`, `ARC_DOC_ID`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SAP_OBJECT` | CHAR | 10 | İş nesnesi türü |
+| `OBJECT_ID` | CHAR | 50 | İş nesnesinin anahtarı |
+| `ARCHIV_ID` | CHAR | 2 | İçerik deposu |
+| `ARC_DOC_ID` | CHAR | 40 | Arşiv belgesinin kimliği |
+| `AR_OBJECT` | CHAR | 10 | Belge türü |
+| `AR_DATE` | DATS | 8 | Arşivlenme tarihi |
+| `DEL_DATE` | DATS | 8 | Silinebileceği tarih |
+
+## TOA03
+
+Arşivlenen belge bağlantıları 3 (ArchiveLink)
+
+**Birincil anahtar:** `MANDT`, `SAP_OBJECT`, `OBJECT_ID`, `ARCHIV_ID`, `ARC_DOC_ID`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SAP_OBJECT` | CHAR | 10 | İş nesnesi türü |
+| `OBJECT_ID` | CHAR | 50 | İş nesnesinin anahtarı |
+| `ARCHIV_ID` | CHAR | 2 | İçerik deposu |
+| `ARC_DOC_ID` | CHAR | 40 | Arşiv belgesinin kimliği |
+| `AR_OBJECT` | CHAR | 10 | Belge türü |
+| `AR_DATE` | DATS | 8 | Arşivlenme tarihi |
+| `DEL_DATE` | DATS | 8 | Silinebileceği tarih |
+
+## TOAOM
+
+Belge türünün arşiv deposuna atanması
+
+**Birincil anahtar:** `MANDT`, `SAP_OBJECT`, `AR_OBJECT`, `AR_STATUS`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SAP_OBJECT` | CHAR | 10 | İş nesnesi türü |
+| `AR_OBJECT` | CHAR | 10 | Belge türü |
+| `AR_STATUS` | CHAR | 1 | Bağlantının durumu |
+| `ARCHIV_ID` | CHAR | 2 | İçerik deposu |
+| `CONNECTION` | CHAR | 5 | Bağlantı tablosu (TOA01, TOA02, TOA03) |
+| `DOC_TYPE` | CHAR | 20 | Belge biçimi (PDF, FAX) |

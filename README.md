@@ -1,6 +1,6 @@
 # SAP R/3 (ECC) Tablo Rehberi
 
-SAP R/3 ve SAP ECC'nin en çok kullanılan tabloları için modüllere ayrılmış Türkçe başvuru kaynağı. 1.263 tablo ve 11.774 alan; anahtarları, tipleri, açıklamaları ve ilişkileriyle burada.
+SAP R/3 ve SAP ECC'nin en çok kullanılan tabloları için modüllere ayrılmış Türkçe başvuru kaynağı. 1.927 tablo ve 28.010 alan; anahtarları, tipleri, açıklamaları ve ilişkileriyle burada.
 
 > **Not:** Açıklamalar yapay zekâ yardımıyla hazırlanmıştır. Bu proje SAP'nin resmî dokümanı değildir ve hata içerebilir. Tablolar sürüme ve kuruluma göre değişir; kullanmadan önce kendi sisteminizde kontrol edin.
 
@@ -20,35 +20,41 @@ S/4HANA kullanıyorsanız: [SAP S/4HANA Tablo Rehberi](https://github.com/denizc
 
 | Modül | Tablo sayısı |
 |---|---|
-| [Finans ve Genel Muhasebe](moduller/01-finans.md) | 93 |
-| [Müşteri, Satıcı ve İş Ortağı](moduller/02-musteri-satici.md) | 91 |
-| [Kontrol (Maliyet Muhasebesi)](moduller/03-kontrol.md) | 89 |
-| [Duran Varlık](moduller/04-duran-varlik.md) | 32 |
-| [Banka, Ödeme ve İhtar](moduller/05-banka-odeme.md) | 61 |
-| [Satış, Sevkiyat ve Fatura](moduller/06-satis.md) | 158 |
-| [Satınalma ve Fatura Kontrolü](moduller/07-satinalma.md) | 80 |
-| [Malzeme ve Stok](moduller/08-malzeme-stok.md) | 104 |
-| [Üretim](moduller/09-uretim.md) | 99 |
+| [Finans ve Genel Muhasebe](moduller/01-finans.md) | 146 |
+| [Müşteri, Satıcı ve İş Ortağı](moduller/02-musteri-satici.md) | 124 |
+| [Kontrol (Maliyet Muhasebesi)](moduller/03-kontrol.md) | 108 |
+| [Duran Varlık](moduller/04-duran-varlik.md) | 51 |
+| [Banka, Ödeme ve İhtar](moduller/05-banka-odeme.md) | 94 |
+| [Satış, Sevkiyat ve Fatura](moduller/06-satis.md) | 234 |
+| [Satınalma ve Fatura Kontrolü](moduller/07-satinalma.md) | 116 |
+| [Malzeme ve Stok](moduller/08-malzeme-stok.md) | 130 |
+| [Üretim](moduller/09-uretim.md) | 168 |
 | [Kalite Yönetimi](moduller/10-kalite.md) | 52 |
-| [Bakım ve Müşteri Hizmetleri](moduller/11-bakim.md) | 56 |
-| [Proje ve Yatırım Yönetimi](moduller/12-proje.md) | 29 |
-| [Depo Yönetimi (WM)](moduller/13-depo.md) | 38 |
-| [İnsan Kaynakları](moduller/14-insan-kaynaklari.md) | 81 |
-| [Genel Tanımlar](moduller/15-genel.md) | 41 |
+| [Bakım ve Müşteri Hizmetleri](moduller/11-bakim.md) | 70 |
+| [Proje ve Yatırım Yönetimi](moduller/12-proje.md) | 34 |
+| [Depo Yönetimi (WM)](moduller/13-depo.md) | 40 |
+| [İnsan Kaynakları](moduller/14-insan-kaynaklari.md) | 122 |
+| [Genel Tanımlar](moduller/15-genel.md) | 50 |
 | [Nakliye](moduller/16-nakliye.md) | 15 |
-| [Yetki ve IDoc](moduller/17-yetki-ve-idoc.md) | 29 |
-| [Ürün Maliyeti ve Malzeme Defteri](moduller/18-maliyet-malzeme-defteri.md) | 27 |
+| [Yetki ve IDoc](moduller/17-yetki-ve-idoc.md) | 40 |
+| [Ürün Maliyeti ve Malzeme Defteri](moduller/18-maliyet-malzeme-defteri.md) | 37 |
 | [Lojistik Bilgi Sistemi (LIS)](moduller/19-lis.md) | 33 |
-| [Sistem, Veri Sözlüğü ve İş Akışı](moduller/20-sistem.md) | 55 |
+| [Sistem, Veri Sözlüğü ve İş Akışı](moduller/20-sistem.md) | 72 |
+| [Hazine ve Finansal İşlemler](moduller/21-hazine.md) | 58 |
+| [Bütçe ve Fon Yönetimi](moduller/22-butce-fon.md) | 28 |
+| [Gayrimenkul Yönetimi](moduller/23-gayrimenkul.md) | 26 |
+| [Konsolidasyon (EC-CS)](moduller/24-konsolidasyon.md) | 20 |
+| [Dış Ticaret ve Gümrük](moduller/25-dis-ticaret.md) | 32 |
+| [Konfigürasyon, Değişiklik ve Belge Yönetimi](moduller/26-siniflandirma-degisiklik.md) | 27 |
 
-Her tabloda anahtarlar ve öne çıkan alanlar bulunur, alanların tamamı değil. `BSEG` ve `VBAP` gibi tablolarda yüzlerce alan vardır; tam liste için SE11'e veya `DD03L` tablosuna bakın.
+Her tabloda anahtarlar ve kaynaklarda doğrulanabilen anlamlı alanlar bulunur. `MARA`, `VBAP`, `EKPO` ve `BSEG` gibi en çok kullanılan tablolarda bunlar yüzlercedir, küçük tablolarda yalnızca öne çıkanlar yazıldı. Tam liste için SE11'e veya `DD03L` tablosuna bakın.
 
 ## Diğer dosyalar
 
 - [Bütün tabloların listesi](https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablolar.html): her tablo için ayrı sayfa
 - [Hızlı başlangıç: en çok kullanılan tablolar ve kod listeleri](r3/tablolar.md)
 - [S/4HANA'ya geçiş: neyin yerini ne aldı?](r3/s4hana-gecis.md)
-- [Hazır raporlar](r3/raporlar/README.md): yaşlandırma, mizan, stok, malzeme hareketleri, açık siparişler, aylık satış, masraf yeri giderleri, duran varlıklar, IDoc hataları
+- [Hazır raporlar](r3/raporlar/README.md): yaşlandırma, mizan, stok, malzeme hareketleri, açık siparişler, aylık satış, masraf yeri giderleri, duran varlıklar, bütçe kullanımı, kredi limiti, gönderilmeyen çıktılar, zaman çizelgesi, bordro kaydı, IDoc hataları
 - [Türkiye'ye özel bilgiler](r3/turkiye.md): e-Fatura, KDV, tekdüzen hesap planı, çek ve kasa
 - [Tablo ilişki şeması](r3/iliski-semasi.md)
 - [Sık yapılan hatalar](r3/sik-yapilan-hatalar.md): küme tabloları, üst birim, dil, baştaki sıfırlar, boş alanlar
@@ -63,8 +69,8 @@ Bütün programlarda birden arama ve tablo karşılıkları: [ERP Tablo Rehberi]
 
 ## Okuma notları
 
-- Sonunda `*` olan alan veya kodlar açık kaynaklarda doğrulanamadı; kullanmadan önce SE11'de kontrol edin. Alanların yaklaşık %2'si böyledir ve çoğu sistem tablolarındadır.
-- Tiplerin bir kısmı aynı adlı alanın başka tablolardaki tipinden alındı; kesin olmayanlarda tip yerine `-` yazar. [Doğrulama aracı](dogrulama/README.md) hepsini kendi sisteminizle karşılaştırır.
+- Sonunda `*` olan alan veya kodlar açık kaynaklarda doğrulanamadı; kullanmadan önce SE11'de kontrol edin. Böyle alanlar yüzde birden azdır ve çoğu sistem tablolarındadır.
+- Tiplerin bir kısmı aynı adlı alanın başka tablolardaki tipinden veya alanın türünden (tarih `DATS` 8, X göstergesi `CHAR` 1) çıkarıldı; kesin olmayanlarda tip yerine `-` yazar. [Doğrulama aracı](dogrulama/README.md) hepsini kendi sisteminizle karşılaştırır.
 - Üst birim (client) SAP kurulumundaki bağımsız veri alanıdır. `MANDT` koşulu ilişkilerde tekrar yazılmadı, her birleştirmeye ekleyin.
 - `CE1XXXX` gibi adlardaki `XXXX`, kârlılık analizindeki işletme alanınızın kodudur.
 - `GLT0`, `FAGLFLEXT`, `COSP` gibi toplam tablolarında her dönem ayrı alandır (`HSL01`, `HSL02` gibi). Bütün dönemler yalnızca şirket kodu veya kontrol alanı para birimi için yazıldı.
@@ -90,6 +96,8 @@ Tablo ve alan adları şu açık lisanslı projelerle karşılaştırıldı. Aç
 - [NYokan/SAPTableHub](https://github.com/NYokan/SAPTableHub), Apache 2.0: ECC alan adları, anahtarlar ve tipler
 - [GoogleCloudPlatform/cortex-framework](https://github.com/GoogleCloudPlatform/cortex-framework), [cortex-data-foundation](https://github.com/GoogleCloudPlatform/cortex-data-foundation) ve [cortex-dag-generator](https://github.com/GoogleCloudPlatform/cortex-dag-generator), Apache 2.0: ECC tablo tanımları
 - [fivetran/dbt_sap](https://github.com/fivetran/dbt_sap), Apache 2.0
+- [bcperry/web-agents](https://github.com/bcperry/web-agents), MIT: hazine, bütçe, gayrimenkul, konsolidasyon ve insan kaynakları tablolarının alan adları
+- [lc-leuc/ABAPQuickFixS4Conversion](https://github.com/lc-leuc/ABAPQuickFixS4Conversion), MIT: ECC tablo ve alan adları
 - [open-abap/open-abap-core](https://github.com/open-abap/open-abap-core) ve [abapGit](https://github.com/abapGit/abapGit), MIT: sistem tabloları
 - Bu projelerde bulunmayan alanlar ve S/4HANA durumu için SAP Help, SAP Community ve genel web araması; bağlantılar [geçiş sayfasındadır](r3/s4hana-gecis.md#kaynaklar)
 

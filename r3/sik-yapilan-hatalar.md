@@ -123,3 +123,27 @@ WHERE '20260630' BETWEEN BEGDA AND ENDDA
 ## 18. Büyük tabloları filtresiz okumak
 
 `MSEG`, `COEP`, `VBFA` ve `FAGLFLEXA` yüz milyonlarca satıra ulaşabilir. `SELECT *` kullanmayın. Koşulları tablonun anahtarındaki sırayla verin: `MSEG` için önce belge numarası ve yıl, `BSID` için önce şirket kodu ve müşteri. İlk alan eksikse veritabanı bütün tabloyu tarayabilir.
+
+## 19. Fon yönetiminde fatura ile ödemeyi toplamak
+
+`FMIOI` taahhütleri (talep, sipariş, fon ayırma), `FMIFIIT` gerçekleşmeleri tutar. Aynı harcama sistem ayarına göre hem fatura (`WRTTP` 54) hem ödeme (`WRTTP` 57) satırı üretebilir; `WRTTP` ayrımı yapmadan toplarsanız harcama iki kez sayılır. `STATS` dolu satırlar istatistiktir, bütçeyi tüketmez. Giderler çoğu sistemde eksi işaretlidir. [Hazır rapor](raporlar/18-butce-kullanimi.sql) sütunları bu yüzden ayrı verir.
+
+## 20. Kredi limitini yalnızca müşteride aramak
+
+`KNKK.KNKLI` doluysa müşterinin riski o kredi hesabında izlenir. Limiti her müşterinin kendi satırından okumak, ortak hesaba bağlı müşterilerde yanlış sonuç verir. `KNKA` ise bütün kredi kontrol alanlarının üst sınırıdır.
+
+## 21. Bordro tutarını `PCL2` tablosundan okumaya çalışmak
+
+Bordro sonuçları `PCL2` içinde sıkıştırılmış durur, SQL ile çözülemez. Muhasebeye aktarılan tutarlar `PPOIX` tablosundadır: `ACTSIGN = 'A'` geçerli satırdır, `P` önceki çalıştırmaya aittir. `PEVST.SIMU` dolu çalıştırmalar benzetimdir, sayılmamalıdır.
+
+## 22. Arşivlenen belgeleri kayıp sanmak
+
+Eski yılların belgeleri arşivlendiyse veritabanı tablolarında bulunmaz, SQL sorgusu eksik toplam verir. Hangi verinin ne zaman arşivlendiğini `ADMI_RUN` ve `ADMI_FILES` gösterir; belgelerin kendisi arşiv dosyasındadır ve SARA veya SARI ile okunur.
+
+## 23. `NAST` kaydı olmayan çıktıyı hata saymak
+
+`NAST` yalnızca oluşmuş çıktıları tutar. Çıktı koşulu bulunamadıysa satır hiç yoktur. Satır varsa `VSTAT` sonucu gösterir: `0` işlenmedi, `1` başarılı, `2` hatalı. `AKTIV` dolu satır devre dışı bırakılmıştır.
+
+## 24. Sınıflandırmada nesneyi doğrudan malzemeyle eşlemek
+
+`AUSP.OBJEK` her zaman malzeme numarası değildir. Bazı sınıf türlerinde (örneğin parti) iç numaradır ve `INOB` tablosundaki `CUOBJ` ile çözülür. Ayrıca `KLART` koşulunu yazın, yoksa farklı sınıf türlerinin değerleri karışır.

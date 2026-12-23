@@ -13,6 +13,8 @@ veya kod alınmadı:
 - GoogleCloudPlatform/cortex-data-foundation (Apache License 2.0)
 - GoogleCloudPlatform/cortex-dag-generator (Apache License 2.0)
 - fivetran/dbt_sap ve fivetran/dbt_sap_source (Apache License 2.0)
+- bcperry/web-agents (MIT License): tablo ve alan adları
+- lc-leuc/ABAPQuickFixS4Conversion (MIT License): tablo ve alan adları
 - open-abap/open-abap-core (MIT License)
 - abapGit/abapGit, SAP/abap-cleaner, SAP/code-pal-for-abap ve benzeri açık
   lisanslı ABAP projeleri: yalnızca sistem tablolarının alan adları

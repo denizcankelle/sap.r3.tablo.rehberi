@@ -1,26 +1,26 @@
 # Yetki ve IDoc Modülü
 
-[← Ana sayfa](../README.md) · 29 tablo
+[← Ana sayfa](../README.md) · 40 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
 | [`AGR_DEFINE`](#agr_define) | Yetki rolleri | 7 |
 | [`AGR_1251`](#agr_1251) | Rollerin yetki değerleri | 10 |
 | [`AGR_USERS`](#agr_users) | Kullanıcılara atanan roller | 9 |
-| [`EDIDC`](#edidc) | IDoc kontrol kayıtları | 21 |
+| [`EDIDC`](#edidc) | IDoc kontrol kayıtları | 45 |
 | [`EDID4`](#edid4) | IDoc veri kayıtları | 9 |
-| [`EDIDS`](#edids) | IDoc durum geçmişi | 15 |
+| [`EDIDS`](#edids) | IDoc durum geçmişi | 17 |
 | [`USR04`](#usr04) | Kullanıcının yetki profilleri | 7 |
-| [`USR21`](#usr21) | Kullanıcı ile adres kaydının bağlantısı | 5 |
+| [`USR21`](#usr21) | Kullanıcı ile adres kaydının bağlantısı | 6 |
 | [`EDP12`](#edp12) | IDoc ortak profili: giden mesajların çıktı kontrolü | 12 |
-| [`EDP13`](#edp13) | IDoc ortak profili: giden mesajlar | 15 |
-| [`EDP21`](#edp21) | IDoc ortak profili: gelen mesajlar | 13 |
-| [`EDPP1`](#edpp1) | IDoc ortak profilleri | 7 |
+| [`EDP13`](#edp13) | IDoc ortak profili: giden mesajlar | 22 |
+| [`EDP21`](#edp21) | IDoc ortak profili: gelen mesajlar | 15 |
+| [`EDPP1`](#edpp1) | IDoc ortak profilleri | 9 |
 | [`EDIPOA`](#edipoa) | ALE bağlantı noktaları (tRFC portları) | 4 |
 | [`EDID2`](#edid2) | IDoc veri kayıtları, 3.0C ile 3.1 arası | 9 |
 | [`TBDLS`](#tbdls) | Mantıksal sistemler | 1 |
 | [`USR01`](#usr01) | Kullanıcının oturum ayarları | 11 |
-| [`USR03`](#usr03) | Kullanıcı adres bilgileri (eski) | 7 |
+| [`USR03`](#usr03) | Kullanıcı adres bilgileri (eski) | 23 |
 | [`USR05`](#usr05) | Kullanıcının parametre değerleri | 4 |
 | [`USR40`](#usr40) | Kullanılması yasak parolalar | 2 |
 | [`UST04`](#ust04) | Kullanıcıya atanmış yetki profilleri | 3 |
@@ -33,6 +33,17 @@
 | [`USR10`](#usr10) | Yetki profilleri | 4 |
 | [`USR12`](#usr12) | Yetkiler | 4 |
 | [`USH02`](#ush02) | Kullanıcı oturum bilgilerinin değişiklik geçmişi | 10 |
+| [`USGRP`](#usgrp) | Kullanıcı grupları | 2 |
+| [`USGRPT`](#usgrpt) | Kullanıcı grubu adları | 4 |
+| [`TBD05`](#tbd05) | ALE dağıtım modeli: ileti türleri | 11 |
+| [`BDCP`](#bdcp) | Değişiklik işaretçileri (ALE) | 12 |
+| [`BDCPS`](#bdcps) | Değişiklik işaretçilerinin işlenme durumu | 4 |
+| [`BDCP2`](#bdcp2) | Değişiklik işaretçileri (birleşik) | 14 |
+| [`USOBT_C`](#usobt_c) | İşlem kodunun yetki önerileri (SU24, müşteri) | 9 |
+| [`USOBX_C`](#usobx_c) | İşlem kodunun yetki kontrol göstergeleri (SU24, müşteri) | 8 |
+| [`AGR_1252`](#agr_1252) | Rolün organizasyon düzeyi değerleri | 6 |
+| [`TOBJ`](#tobj) | Yetki nesneleri | 4 |
+| [`TDDAT`](#tddat) | Tabloların yetki grupları | 2 |
 
 ## AGR_DEFINE
 
@@ -47,10 +58,10 @@ Yetki rolleri
 | `MANDT` | CLNT | 3 | Üst birim (client) |
 | `AGR_NAME` | CHAR | 30 | Rol adı |
 | `PARENT_AGR` | CHAR | 30 | Türetildiği ana rol |
-| `CREATE_USR` | CHAR | 12 | Oluşturan kullanıcı * |
-| `CREATE_DAT` | DATS | 8 | Oluşturulma tarihi * |
-| `CHANGE_USR` | CHAR | 12 | Son değiştiren kullanıcı * |
-| `CHANGE_DAT` | DATS | 8 | Değişiklik tarihi * |
+| `CREATE_USR` | CHAR | 12 | Oluşturan kullanıcı |
+| `CREATE_DAT` | DATS | 8 | Oluşturulma tarihi |
+| `CHANGE_USR` | CHAR | 12 | Son değiştiren kullanıcı |
+| `CHANGE_DAT` | DATS | 8 | Değişiklik tarihi |
 
 ## AGR_1251
 
@@ -126,6 +137,30 @@ IDoc kontrol kayıtları
 | `UPDTIM` | TIMS | 6 | Son değişiklik saati |
 | `TEST` | CHAR | 1 | Test IDoc'u (X) |
 | `ARCKEY` | CHAR | 70 | Karşı sistemdeki kimlik |
+| `DOCREL` | CHAR | 4 | IDoc'un SAP sürümü |
+| `DOCTYP` | CHAR | 8 | IDoc türü (eski alan) |
+| `RCVSAD` | CHAR | 10 | Alıcı adresi |
+| `RCVSMN` | CLNT | 3 | Alıcı adresinin üst birim (client)si |
+| `RCVSCA` | CHAR | 3 | Alıcının iletişim türü |
+| `RCVSLF` | CHAR | 3 | Alıcı adresinin sıra numarası |
+| `RCVLAD` | CHAR | 70 | Alıcının mantıksal adresi |
+| `STD` | CHAR | 1 | EDI standardı (E: EDIFACT, X: ANSI X12) |
+| `STDVRS` | CHAR | 6 | EDI standardının sürümü |
+| `STDMES` | CHAR | 6 | EDI mesaj türü |
+| `OUTMOD` | CHAR | 1 | Çıktı biçimi (toplu veya hemen) |
+| `SNDSAD` | CHAR | 10 | Gönderen adresi |
+| `SNDSMN` | CLNT | 3 | Gönderen adresinin üst birim (client)si |
+| `SNDSCA` | CHAR | 3 | Gönderenin iletişim türü |
+| `SNDSLF` | CHAR | 3 | Gönderen adresinin sıra numarası |
+| `SNDLAD` | CHAR | 70 | Gönderenin mantıksal adresi |
+| `REFINT` | CHAR | 14 | EDI değişim dosyası referansı |
+| `REFGRP` | CHAR | 14 | EDI mesaj grubu referansı |
+| `REFMES` | CHAR | 14 | EDI mesaj referansı |
+| `RCVPFC` | CHAR | 2 | Alıcının muhatap işlevi |
+| `SNDPFC` | CHAR | 2 | Gönderenin muhatap işlevi |
+| `SERIAL` | CHAR | 20 | Seri numarası profili (depo tarafı) |
+| `EXPRSS` | CHAR | 1 | Gelen işlemede öncelik (X) |
+| `MAXSEGNUM` | NUMC | 6 | Veri kaydı sayısı |
 
 ## EDID4
 
@@ -182,6 +217,8 @@ IDoc durum geçmişi
 | `SEGNUM` | NUMC | 6 | Hatalı bölüm |
 | `SEGFLD` | CHAR | 30 | Hatalı alan |
 | `UNAME` | CHAR | 12 | Kullanıcı |
+| `CREDAT` | DATS | 8 | Oluşturulma tarihi |
+| `CRETIM` | TIMS | 6 | Oluşturulma saati |
 
 **İlişkiler**
 
@@ -222,6 +259,7 @@ Kullanıcı ile adres kaydının bağlantısı
 | `PERSNUMBER` | CHAR | 10 | Kişi numarası |
 | `ADDRNUMBER` | CHAR | 10 | Adres numarası |
 | `KOSTL` | CHAR | 8 | Masraf yeri |
+| `RESPONSIBLE` | CHAR | 12 | Sorumlu kişi |
 
 **İlişkiler**
 
@@ -278,6 +316,13 @@ IDoc ortak profili: giden mesajlar
 | `PCKSIZ` | NUMC | 4 | Paket büyüklüğü |
 | `USRTYP` | CHAR | 10 | Sorumlunun nesne türü |
 | `USRKEY` | CHAR | 70 | Sorumlu kişi veya birim |
+| `METHOD` | CHAR | 1 | Yapılan işlem |
+| `DOCTYP` | CHAR | 8 | IDoc türü (eski alan) |
+| `SYNCHK` | CHAR | 1 | Sözdizimi denetimi yapılsın (X) |
+| `USRLNG` | LANG | 1 | Sorumlunun dili |
+| `STD` | CHAR | 1 | EDI standardı (E: EDIFACT, X: ANSI X12) |
+| `STDVRS` | CHAR | 6 | EDI standardının sürümü |
+| `STDMES` | CHAR | 6 | EDI mesaj türü |
 
 ## EDP21
 
@@ -302,6 +347,8 @@ IDoc ortak profili: gelen mesajlar
 | `INMOD` | CHAR | 1 | İşleme zamanı (hemen veya sonra) |
 | `USRTYP` | CHAR | 10 | Sorumlunun nesne türü |
 | `USRKEY` | CHAR | 70 | Sorumlu kişi veya birim |
+| `METHOD` | CHAR | 1 | Yapılan işlem |
+| `USRLNG` | LANG | 1 | Sorumlunun dili |
 
 ## EDPP1
 
@@ -320,6 +367,8 @@ IDoc ortak profilleri
 | `USRTYP` | CHAR | 10 | Sorumlunun nesne türü |
 | `USRKEY` | CHAR | 70 | Sorumlu kişi veya birim |
 | `USRLNG` | LANG | 1 | Sorumlunun dili |
+| `CLASS` | CHAR | 3 | Kullanıcı grubu |
+| `TEST` | CHAR | 1 | Test IDoc'u (X) |
 
 ## EDIPOA
 
@@ -417,6 +466,22 @@ Kullanıcı adres bilgileri (eski)
 | `ABTLG` | CHAR | 12 | Bölüm (departman) |
 | `KOSTL` | CHAR | 8 | Masraf yeri |
 | `TELNR` | CHAR | 16 | Telefon numarası |
+| `NAME3` | CHAR | 30 | Ad 3 |
+| `NAME4` | CHAR | 30 | Ad 4 |
+| `STRAS` | CHAR | 30 | Sokak ve kapı numarası |
+| `PFACH` | CHAR | 10 | Posta kutusu |
+| `PSTLZ` | CHAR | 10 | Posta kodu |
+| `ORT01` | CHAR | 25 | Şehir |
+| `REGIO` | CHAR | 3 | Bölge / il kodu |
+| `LAND1` | CHAR | 3 | Ülke anahtarı |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `TEL01` | CHAR | 5 | 1. telefon |
+| `TELX1` | CHAR | 30 | Teleks numarası |
+| `TELFX` | CHAR | 31 | Faks numarası |
+| `TELTX` | CHAR | 30 | Teleteks numarası |
+| `ORT02` | CHAR | 25 | Semt veya ilçe |
+| `PSTL2` | CHAR | 10 | Posta kutusunun posta kodu |
+| `TZONE` | CHAR | 6 | Kullanıcının saat dilimi |
 
 **İlişkiler**
 
@@ -491,7 +556,7 @@ Rol adları ve açıklamaları
 | `MANDT` | CLNT | 3 | Üst birim (client) |
 | `AGR_NAME` | CHAR | 30 | Rol adı |
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
-| `LINE` | - |  | Metin satırının sırası |
+| `LINE` | NUMC | 5 | Metin satırının sırası |
 | `TEXT` | CHAR | 80 | Tanım |
 
 **İlişkiler**
@@ -512,11 +577,11 @@ Rolün menüsündeki işlem kodları
 |---|---|---|---|
 | `MANDT` | CLNT | 3 | Üst birim (client) |
 | `AGR_NAME` | CHAR | 30 | Rol adı |
-| `TYPE` | - |  | Kayıt türü |
+| `TYPE` | CHAR | 2 | Kayıt türü |
 | `TCODE` | CHAR | 20 | İşlem kodu |
 | `EXCLUDE` | CHAR | 1 | Menüden çıkarıldı göstergesi |
 | `DIRECT` | CHAR | 1 | Doğrudan atanma göstergesi |
-| `INHERITED` | - |  | Ana rolden devralındı göstergesi |
+| `INHERITED` | CHAR | 1 | Ana rolden devralındı göstergesi |
 | `FOLDER` | - |  | Menü klasörü |
 
 **İlişkiler**
@@ -572,10 +637,10 @@ Yetki profilinin içerdiği yetkiler
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `MANDT` | CLNT | 3 | Üst birim (client) |
-| `PROFN` | CHAR | 12 | Yetki profilinin adı * |
-| `AKTPS` | CHAR | 1 | Etkin veya bakım sürümü (A: Etkin) * |
-| `OBJCT` | CHAR | 10 | Yetki nesnesi * |
-| `AUTH` | CHAR | 12 | Yetki kaydının adı * |
+| `PROFN` | CHAR | 12 | Yetki profilinin adı |
+| `AKTPS` | CHAR | 1 | Etkin veya bakım sürümü (A: Etkin) |
+| `OBJCT` | CHAR | 10 | Yetki nesnesi |
+| `AUTH` | CHAR | 12 | Yetki kaydının adı |
 
 **İlişkiler**
 
@@ -594,12 +659,12 @@ Yetki değerleri
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `MANDT` | CLNT | 3 | Üst birim (client) |
-| `OBJCT` | CHAR | 10 | Yetki nesnesi * |
-| `AUTH` | CHAR | 12 | Yetki kaydının adı * |
-| `AKTPS` | CHAR | 1 | Etkin veya bakım sürümü (A: Etkin) * |
+| `OBJCT` | CHAR | 10 | Yetki nesnesi |
+| `AUTH` | CHAR | 12 | Yetki kaydının adı |
+| `AKTPS` | CHAR | 1 | Etkin veya bakım sürümü (A: Etkin) |
 | `FIELD` | CHAR | 10 | Yetki alanı |
 | `VON` | CHAR | 40 | Değer (alt sınır) * |
-| `BIS` | DATS | 8 | Değer (üst sınır) * |
+| `BIS` | CHAR | 40 | Değer (üst sınır) * |
 
 ## USR10
 
@@ -612,9 +677,9 @@ Yetki profilleri
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `MANDT` | CLNT | 3 | Üst birim (client) |
-| `PROFN` | CHAR | 12 | Yetki profilinin adı * |
+| `PROFN` | CHAR | 12 | Yetki profilinin adı |
 | `AKTPS` | CHAR | 1 | Etkin veya bakım sürümü (A: Etkin) * |
-| `TYP` | CHAR | 1 | Profilin türü * |
+| `TYP` | CHAR | 1 | Profilin türü |
 
 ## USR12
 
@@ -646,9 +711,9 @@ Kullanıcı oturum bilgilerinin değişiklik geçmişi
 | `MODDA` | DATS | 8 | Değişiklik tarihi |
 | `MODTI` | TIMS | 6 | Değişiklik saati |
 | `MODBE` | CHAR | 12 | Değiştiren kullanıcı |
-| `UFLAG` | - |  | Kilit durumu (0: Kilitli değil) |
+| `UFLAG` | INT1 | 3 | Kilit durumu (0: Kilitli değil) |
 | `USTYP` | CHAR | 1 | Kullanıcı türü (A: Diyalog, B: Sistem, S: Servis, C: İletişim) |
-| `CLASS` | - |  | Kullanıcı grubu |
+| `CLASS` | CHAR | 12 | Kullanıcı grubu |
 | `GLTGV` | DATS | 8 | Geçerlilik başlangıcı |
 | `GLTGB` | DATS | 8 | Geçerlilik bitişi |
 
@@ -657,3 +722,238 @@ Kullanıcı oturum bilgilerinin değişiklik geçmişi
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BNAME` | [`USR02`](15-genel.md#usr02) | BNAME eşit |
+
+## USGRP
+
+Kullanıcı grupları
+
+**Birincil anahtar:** `MANDT`, `USERGROUP`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `USERGROUP` | CHAR | 12 | Kullanıcı grubu |
+
+## USGRPT
+
+Kullanıcı grubu adları
+
+**Birincil anahtar:** `MANDT`, `SPRSL`, `USERGROUP`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SPRSL` | LANG | 1 | Dil anahtarı |
+| `USERGROUP` | CHAR | 12 | Kullanıcı grubu |
+| `TEXT` | CHAR | 60 | Kullanıcı grubunun adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `USERGROUP` | [`USGRP`](#usgrp) | USERGROUP eşit |
+
+## TBD05
+
+ALE dağıtım modeli: ileti türleri
+
+**Birincil anahtar:** `MANDT`, `CUSTMODEL`, `SNDSYSTEM`, `MESTYP`, `RCVSYSTEM`, `COMBINENUM`, `COUNTER`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `CUSTMODEL` | CHAR | 10 | Dağıtım modeli görünümü |
+| `SNDSYSTEM` | CHAR | 10 | Gönderen mantıksal sistem |
+| `MESTYP` | CHAR | 30 | Mesaj türü (örneğin ORDERS, INVOIC) |
+| `RCVSYSTEM` | CHAR | 10 | Alan mantıksal sistem |
+| `COMBINENUM` | NUMC | 4 | Süzgeç grubu numarası |
+| `COUNTER` | NUMC | 4 | Sayaç |
+| `FTYPE` | CHAR | 1 | Süzgeç türü |
+| `FOBJTYPE` | CHAR | 30 | Süzgeç nesne türü |
+| `FOBJVALUE` | CHAR | 70 | Süzgeç değeri |
+| `FMESTYP` | CHAR | 30 | Süzgecin ileti türü |
+
+## BDCP
+
+Değişiklik işaretçileri (ALE)
+
+> Ana veri değişikliklerinin IDoc ile gönderilmesi için tutulur; işlenme durumu `BDCPS` tablosundadır. Yeni sistemlerde `BDCP2` ikisinin yerini alır.
+
+**Birincil anahtar:** `MANDT`, `CPIDENT`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `CPIDENT` | NUMC | 10 | Değişiklik işaretçisi numarası |
+| `TABNAME` | CHAR | 30 | Tablo adı |
+| `TABKEY` | CHAR | 254 | Değişen kaydın tablo anahtarı |
+| `FLDNAME` | CHAR | 30 | Değişen alan |
+| `CRETIME` | CHAR | 14 | Oluşturulma zamanı |
+| `ACTTIME` | CHAR | 14 | İşaretçinin etkinleşme zamanı |
+| `USRNAME` | CHAR | 12 | Değişikliği yapan kullanıcı |
+| `CDOBJCL` | CHAR | 15 | Değişiklik belgesi nesne sınıfı |
+| `CDOBJID` | CHAR | 90 | Değişen nesnenin anahtarı |
+| `CDCHGNO` | CHAR | 10 | Değişiklik belgesi numarası |
+| `CDCHGID` | CHAR | 1 | Değişiklik türü (U: Değişti, I: Eklendi, D: Silindi) |
+
+## BDCPS
+
+Değişiklik işaretçilerinin işlenme durumu
+
+**Birincil anahtar:** `MANDT`, `CPIDENT`, `MESTYPE`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `CPIDENT` | NUMC | 10 | Değişiklik işaretçisi numarası |
+| `MESTYPE` | CHAR | 30 | İleti türü |
+| `PROCESS` | CHAR | 1 | İşlendi (X) |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `CPIDENT` | [`BDCP`](#bdcp) | CPIDENT eşit |
+
+## BDCP2
+
+Değişiklik işaretçileri (birleşik)
+
+**Birincil anahtar:** `MANDT`, `MESTYPE`, `CPIDENT`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `MESTYPE` | CHAR | 30 | İleti türü |
+| `CPIDENT` | NUMC | 10 | Değişiklik işaretçisi numarası |
+| `PROCESS` | CHAR | 1 | İşlendi (X) |
+| `TABNAME` | CHAR | 30 | Tablo adı |
+| `TABKEY` | CHAR | 254 | Değişen kaydın anahtarı |
+| `FLDNAME` | CHAR | 30 | Değişen alan |
+| `CRETIME` | CHAR | 14 | Oluşturulma zamanı |
+| `ACTTIME` | CHAR | 14 | İşaretçinin etkinleşme zamanı |
+| `USRNAME` | CHAR | 12 | Değişikliği yapan kullanıcı |
+| `CDOBJCL` | CHAR | 15 | Değişiklik belgesi nesne sınıfı |
+| `CDOBJID` | CHAR | 90 | Değişen nesnenin anahtarı |
+| `CDCHGNO` | CHAR | 10 | Değişiklik belgesi numarası |
+| `CDCHGID` | CHAR | 1 | Değişiklik türü (U: Değişti, I: Eklendi, D: Silindi) |
+
+## USOBT_C
+
+İşlem kodunun yetki önerileri (SU24, müşteri)
+
+> Profil üreteci (PFCG) menüye eklenen işlem kodunun yetki değerlerini buradan önerir. SAP'nin özgün önerileri `USOBT` tablosundadır.
+
+**Birincil anahtar:** `NAME`, `TYPE`, `OBJECT`, `FIELD`, `LOW`, `HIGH`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `NAME` | CHAR | 30 | İşlem kodu, program veya işlev adı |
+| `TYPE` | CHAR | 2 | Ad türü (TR: İşlem kodu, RF: RFC işlevi) |
+| `OBJECT` | CHAR | 10 | Yetki nesnesi |
+| `FIELD` | CHAR | 10 | Yetki alanı |
+| `LOW` | CHAR | 40 | Önerilen değer (alt sınır) |
+| `HIGH` | CHAR | 40 | Önerilen değer (üst sınır) |
+| `MODIFIER` | CHAR | 12 | Son değiştiren kullanıcı |
+| `MODDATE` | DATS | 8 | Son değişiklik tarihi |
+| `MODTIME` | TIMS | 6 | Son değişiklik saati |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `OBJECT` | [`TOBJ`](#tobj) | OBJECT = TOBJ.OBJCT |
+
+## USOBX_C
+
+İşlem kodunun yetki kontrol göstergeleri (SU24, müşteri)
+
+**Birincil anahtar:** `NAME`, `TYPE`, `OBJECT`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `NAME` | CHAR | 30 | İşlem kodu, program veya işlev adı |
+| `TYPE` | CHAR | 2 | Ad türü (TR: İşlem kodu, RF: RFC işlevi) |
+| `OBJECT` | CHAR | 10 | Yetki nesnesi |
+| `OKFLAG` | CHAR | 1 | Kontrol göstergesi (N: Kontrol edilmez, X: Kontrol edilir, Y: Kontrol edilir ve öneri vardır) |
+| `MODIFIED` | CHAR | 1 | Kayıt değiştirildi göstergesi |
+| `MODIFIER` | CHAR | 12 | Son değiştiren kullanıcı |
+| `MODDATE` | DATS | 8 | Son değişiklik tarihi |
+| `MODTIME` | TIMS | 6 | Son değişiklik saati |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `OBJECT` | [`TOBJ`](#tobj) | OBJECT = TOBJ.OBJCT |
+
+## AGR_1252
+
+Rolün organizasyon düzeyi değerleri
+
+> Rolün hangi şirket kodu, üretim yeri ya da satış organizasyonuna açık olduğu buradan okunur.
+
+**Birincil anahtar:** `MANDT`, `AGR_NAME`, `COUNTER`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) * |
+| `AGR_NAME` | CHAR | 30 | Rol adı |
+| `COUNTER` | NUMC | 6 | Sayaç * |
+| `VARBL` | CHAR | 10 | Organizasyon düzeyi değişkeni (örneğin $BUKRS) |
+| `LOW` | CHAR | 40 | Alt değer |
+| `HIGH` | CHAR | 40 | Üst değer |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `AGR_NAME` | [`AGR_DEFINE`](#agr_define) | AGR_NAME eşit |
+
+## TOBJ
+
+Yetki nesneleri
+
+**Birincil anahtar:** `OBJCT`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `OBJCT` | CHAR | 10 | Yetki nesnesi |
+| `FIEL1` | CHAR | 10 | 1. yetki alanı * |
+| `FIEL2` | CHAR | 10 | 2. yetki alanı * |
+| `OCLSS` | CHAR | 4 | Yetki nesnesi sınıfı * |
+
+## TDDAT
+
+Tabloların yetki grupları
+
+> SE16 ve SM30 erişimini sınırlayan tablo yetki grubu burada tutulur.
+
+**Birincil anahtar:** `TABNAME`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `TABNAME` | CHAR | 30 | Tablo adı |
+| `CCLASS` | CHAR | 4 | Tablonun yetki grubu (S_TABU_DIS kontrolünde) * |

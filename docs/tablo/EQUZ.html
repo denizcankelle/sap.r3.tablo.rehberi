@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EQUZ tablosu: Ekipmanın zaman dilimleri | SAP R/3 (ECC)</title>
-<meta name="description" content="SAP R/3 (ECC) EQUZ tablosu: Ekipmanın zaman dilimleri. 10 alanın Türkçe açıklaması ve tipi: MANDT, EQUNR, DATBI, EQLFN, DATAB, ILOAN.">
+<meta name="description" content="SAP R/3 (ECC) EQUZ tablosu: Ekipmanın zaman dilimleri. 36 alanın Türkçe açıklaması ve tipi: MANDT, EQUNR, DATBI, EQLFN, DATAB, ILOAN.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/EQUZ.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -26,8 +26,34 @@
 <tr><td><code>ILOAN</code></td><td>Yerleşim ve hesap tayini kaydı</td><td>CHAR (12)</td></tr>
 <tr><td><code>IWERK</code></td><td>Bakım planlama yeri</td><td>CHAR (4)</td></tr>
 <tr><td><code>INGRP</code></td><td>Planlayıcı grubu</td><td>CHAR (3)</td></tr>
-<tr><td><code>GEWRK</code></td><td>Sorumlu iş yeri (iç numara) *</td><td>NUMC (8)</td></tr>
+<tr><td><code>GEWRK</code></td><td>Sorumlu iş yeri (iç numara)</td><td>NUMC (8)</td></tr>
 <tr><td><code>HEQUI</code></td><td>Üst ekipman</td><td>CHAR (18)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Son değişiklik tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>AENAM</code></td><td>Son değiştiren kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>BLDAT</code></td><td>Belge tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>EQUZN</code></td><td>Aynı gündeki kullanım kaydı sırası</td><td>NUMC (3)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Oluşturulma tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>Kaydı oluşturan kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>FUNCID</code></td><td>İşlev kimliği</td><td>CHAR (40)</td></tr>
+<tr><td><code>GEWRKI</code></td><td>Ana iş yerinin kaynağı (miras göstergesi)</td><td>CHAR (1)</td></tr>
+<tr><td><code>HEQNR</code></td><td>Üst ekipmandaki yer sırası</td><td>CHAR (4)</td></tr>
+<tr><td><code>IBLNR</code></td><td>Sayım belgesi numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>INGRPI</code></td><td>Planlama grubunun kaynağı (miras göstergesi)</td><td>CHAR (1)</td></tr>
+<tr><td><code>IWERKI</code></td><td>Planlama üretim yerinin kaynağı (miras göstergesi)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KUND1</code></td><td>Müşteri</td><td>CHAR (10)</td></tr>
+<tr><td><code>KUND2</code></td><td>Son müşteri</td><td>CHAR (10)</td></tr>
+<tr><td><code>KUND3</code></td><td>İşletmeci</td><td>CHAR (10)</td></tr>
+<tr><td><code>LIZNR</code></td><td>Lisans numarası</td><td>CHAR (20)</td></tr>
+<tr><td><code>LVORM</code></td><td>Silme işareti (X: Silinecek)</td><td>CHAR (1)</td></tr>
+<tr><td><code>MAPAR</code></td><td>Üretici parça numarası</td><td>CHAR (30)</td></tr>
+<tr><td><code>PM_OBJTY</code></td><td>İş yerinin nesne türü</td><td>CHAR (2)</td></tr>
+<tr><td><code>RBNR</code></td><td>Katalog profili</td><td>CHAR (9)</td></tr>
+<tr><td><code>RBNR_I</code></td><td>Katalog profilinin kaynağı (miras göstergesi)</td><td>CHAR (1)</td></tr>
+<tr><td><code>SUBMT</code></td><td>Yapı tipi</td><td>CHAR (18)</td></tr>
+<tr><td><code>TECHS</code></td><td>Standart varyant</td><td>CHAR (12)</td></tr>
+<tr><td><code>TIDNR</code></td><td>Teknik kimlik numarası</td><td>CHAR (25)</td></tr>
+<tr><td><code>TIDNRI</code></td><td>Teknik kimliğin kaynağı (miras göstergesi)</td><td>CHAR (1)</td></tr>
+<tr><td><code>TIMBI</code></td><td>Kaydın bitiş saati</td><td>TIMS (6)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

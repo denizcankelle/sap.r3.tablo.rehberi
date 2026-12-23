@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KNKK tablosu: Müşterinin kredi limiti (klasik kredi yönetimi) | SAP R/3 (ECC)</title>
-<meta name="description" content="SAP R/3 (ECC) KNKK tablosu: Müşterinin kredi limiti (klasik kredi yönetimi). 11 alanın Türkçe açıklaması ve tipi: MANDT, KUNNR, KKBER, KLIMK, SKFOR, SAUFT.">
+<meta name="description" content="SAP R/3 (ECC) KNKK tablosu: Müşterinin kredi limiti (klasik kredi yönetimi). 34 alanın Türkçe açıklaması ve tipi: MANDT, KUNNR, KKBER, KLIMK, SKFOR, SAUFT.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/KNKK.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -25,12 +25,35 @@
 <tr><td><code>KKBER</code></td><td>Kredi kontrol alanı</td><td>CHAR (4)</td></tr>
 <tr><td><code>KLIMK</code></td><td>Kredi limiti</td><td>CURR (15,2)</td></tr>
 <tr><td><code>SKFOR</code></td><td>Limitle ilgili alacak toplamı</td><td>CURR (15,2)</td></tr>
-<tr><td><code>SAUFT</code></td><td>Açık sipariş, teslimat ve fatura değeri toplamı</td><td>CURR</td></tr>
+<tr><td><code>SAUFT</code></td><td>Açık sipariş, teslimat ve fatura değeri toplamı</td><td>CURR (15,2)</td></tr>
 <tr><td><code>CTLPC</code></td><td>Risk kategorisi</td><td>CHAR (3)</td></tr>
 <tr><td><code>CRBLB</code></td><td>Kredi blokajı (X)</td><td>CHAR (1)</td></tr>
 <tr><td><code>SBGRP</code></td><td>Kredi temsilcisi grubu</td><td>CHAR (3)</td></tr>
 <tr><td><code>NXTRV</code></td><td>Bir sonraki kredi incelemesi tarihi</td><td>DATS (8)</td></tr>
 <tr><td><code>KNKLI</code></td><td>Limitin izlendiği müşteri hesabı</td><td>CHAR (10)</td></tr>
+<tr><td><code>ABSBT</code></td><td>Teminat altındaki alacak tutarı</td><td>CURR (15,2)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Son değişiklik tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>AENAM</code></td><td>Son değiştiren kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>AETXT</code></td><td>Metnin son değişiklik tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>CASHA</code></td><td>Son ödemenin tutarı</td><td>CURR (13,2)</td></tr>
+<tr><td><code>CASHC</code></td><td>Son ödemenin para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>CASHD</code></td><td>Son ödemenin tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>DBMON</code></td><td>Dun &amp; Bradstreet izleme göstergesi</td><td>NUMC (2)</td></tr>
+<tr><td><code>DBPAY</code></td><td>Dun &amp; Bradstreet ödeme endeksi</td><td>CHAR (3)</td></tr>
+<tr><td><code>DBRAT</code></td><td>Dun &amp; Bradstreet derecesi</td><td>CHAR (3)</td></tr>
+<tr><td><code>DBRTG</code></td><td>Kredi derecesi</td><td>CHAR (4)</td></tr>
+<tr><td><code>DBWAE</code></td><td>Önerilen kredi limitinin para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>DTREV</code></td><td>Son iç kredi değerlendirme tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Oluşturulma tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>Kaydı oluşturan kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>GRUPP</code></td><td>Nakit planlama grubu</td><td>CHAR (4)</td></tr>
+<tr><td><code>KDGRP</code></td><td>Müşteri grubu</td><td>CHAR (2)</td></tr>
+<tr><td><code>KRAUS</code></td><td>Kredi bilgi kuruluşundaki müşteri numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>PAYDB</code></td><td>Dun &amp; Bradstreet ödeme göstergesi</td><td>CHAR (1)</td></tr>
+<tr><td><code>REVDB</code></td><td>Son dış kredi değerlendirme tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>SBDAT</code></td><td>Kredi limiti belirlemede esas alınan tarih</td><td>DATS (8)</td></tr>
+<tr><td><code>SSOBL</code></td><td>Kredi limitini etkileyen özel yükümlülük toplamı</td><td>CURR (15,2)</td></tr>
+<tr><td><code>UEDAT</code></td><td>Kredi limitinin aşıldığı tarih</td><td>DATS (8)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

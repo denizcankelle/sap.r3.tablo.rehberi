@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>FAGLFLEXA tablosu: Yeni genel muhasebe: fiili kalemler | SAP R/3 (ECC)</title>
-<meta name="description" content="SAP R/3 (ECC) FAGLFLEXA tablosu: Yeni genel muhasebe: fiili kalemler. 43 alanın Türkçe açıklaması ve tipi: RCLNT, RYEAR, DOCNR, RLDNR, RBUKRS, DOCLN.">
+<meta name="description" content="SAP R/3 (ECC) FAGLFLEXA tablosu: Yeni genel muhasebe: fiili kalemler. 46 alanın Türkçe açıklaması ve tipi: RCLNT, RYEAR, DOCNR, RLDNR, RBUKRS, DOCLN.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/FAGLFLEXA.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -34,7 +34,7 @@
 <tr><td><code>DRCRK</code></td><td>Borç/alacak göstergesi (S: Borç, H: Alacak)</td><td>CHAR (1)</td></tr>
 <tr><td><code>BELNR</code></td><td>Belge numarası</td><td>CHAR (10)</td></tr>
 <tr><td><code>BUZEI</code></td><td>Belge içindeki kalem numarası</td><td>NUMC (3)</td></tr>
-<tr><td><code>KSL</code></td><td>Global para biriminde tutar</td><td>-</td></tr>
+<tr><td><code>KSL</code></td><td>Global para biriminde tutar</td><td>CURR (23,2)</td></tr>
 <tr><td><code>MSL</code></td><td>Miktar</td><td>QUAN (15,3)</td></tr>
 <tr><td><code>RUNIT</code></td><td>Miktarın ölçü birimi</td><td>UNIT (3)</td></tr>
 <tr><td><code>GJAHR</code></td><td>Belgenin mali yılı</td><td>NUMC (4)</td></tr>
@@ -47,13 +47,13 @@
 <tr><td><code>RTCUR</code></td><td>İşlem para birimi</td><td>CUKY (5)</td></tr>
 <tr><td><code>RWCUR</code></td><td>Belge para birimi</td><td>CUKY (5)</td></tr>
 <tr><td><code>BSCHL</code></td><td>Kayıt anahtarı</td><td>CHAR (2)</td></tr>
-<tr><td><code>BSTAT</code></td><td>Belge durumu</td><td>-</td></tr>
+<tr><td><code>BSTAT</code></td><td>Belge durumu</td><td>CHAR (1)</td></tr>
 <tr><td><code>LINETYPE</code></td><td>Kalem türü</td><td>CHAR (5)</td></tr>
 <tr><td><code>PPRCTR</code></td><td>Karşı kâr merkezi</td><td>CHAR (10)</td></tr>
 <tr><td><code>PSEGMENT</code></td><td>Karşı bölüm (segment)</td><td>CHAR (10)</td></tr>
 <tr><td><code>SCNTR</code></td><td>Gönderen masraf yeri</td><td>CHAR (10)</td></tr>
 <tr><td><code>RASSC</code></td><td>Ticari ortak şirket</td><td>CHAR (6)</td></tr>
-<tr><td><code>COST_ELEM</code></td><td>Masraf çeşidi</td><td>-</td></tr>
+<tr><td><code>COST_ELEM</code></td><td>Masraf çeşidi</td><td>CHAR (10)</td></tr>
 <tr><td><code>BUDAT</code></td><td>Kayıt tarihi</td><td>DATS (8)</td></tr>
 <tr><td><code>AWTYP</code></td><td>Referans işlem</td><td>CHAR (5)</td></tr>
 <tr><td><code>USNAM</code></td><td>Kaydı giren kullanıcı</td><td>CHAR (12)</td></tr>
@@ -61,8 +61,11 @@
 <tr><td><code>XSPLITMOD</code></td><td>Belge bölme elle değiştirildi (X)</td><td>CHAR (1)</td></tr>
 <tr><td><code>RRCTY</code></td><td>Kayıt türü (0: Fiili)</td><td>CHAR (1)</td></tr>
 <tr><td><code>RVERS</code></td><td>Sürüm (001: Fiili)</td><td>CHAR (3)</td></tr>
-<tr><td><code>ACTIV</code></td><td>İş işlemi</td><td>-</td></tr>
+<tr><td><code>ACTIV</code></td><td>İş işlemi</td><td>CHAR (4)</td></tr>
 <tr><td><code>LOGSYS</code></td><td>Mantıksal sistem</td><td>CHAR (10)</td></tr>
+<tr><td><code>OSL</code></td><td>Dördüncü para biriminde tutar</td><td>CURR (23,2)</td></tr>
+<tr><td><code>RMVCT</code></td><td>Hareket türü (konsolidasyon)</td><td>CHAR (3)</td></tr>
+<tr><td><code>SBUSA</code></td><td>Karşı iş alanı</td><td>CHAR (4)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>COOI tablosu: Taahhüt kalemleri (açık talep ve siparişler) | SAP R/3 (ECC)</title>
-<meta name="description" content="SAP R/3 (ECC) COOI tablosu: Taahhüt kalemleri (açık talep ve siparişler). 14 alanın Türkçe açıklaması ve tipi: MANDT, REFBT, REFBN, RFPOS, RFKNT, RFTRM.">
+<meta name="description" content="SAP R/3 (ECC) COOI tablosu: Taahhüt kalemleri (açık talep ve siparişler). 51 alanın Türkçe açıklaması ve tipi: MANDT, REFBT, REFBN, RFPOS, RFKNT, RFTRM.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/COOI.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -32,6 +32,43 @@
 <tr><td><code>RFORG</code></td><td>Referans organizasyon birimleri</td><td>CHAR (10)</td></tr>
 <tr><td><code>RFTYP</code></td><td>Referans işlem</td><td>CHAR (5)</td></tr>
 <tr><td><code>RFSYS</code></td><td>Kaynak belgenin mantıksal sistemi</td><td>CHAR (10)</td></tr>
+<tr><td><code>VRGNG</code></td><td>İşlem (iş hareketi)</td><td>CHAR (4)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Mali yıl</td><td>NUMC (4)</td></tr>
+<tr><td><code>WRTTP</code></td><td>Değer türü (04: Fiili, 11: İstatistiksel fiili)</td><td>CHAR (2)</td></tr>
+<tr><td><code>VERSN</code></td><td>Sürüm</td><td>CHAR (3)</td></tr>
+<tr><td><code>SAKTO</code></td><td>Ana hesap</td><td>CHAR (10)</td></tr>
+<tr><td><code>VBUND</code></td><td>Ticari ortak şirket</td><td>CHAR (6)</td></tr>
+<tr><td><code>PARGB</code></td><td>Karşı iş alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>BEKNZ</code></td><td>Borç/alacak göstergesi</td><td>CHAR (1)</td></tr>
+<tr><td><code>TWAER</code></td><td>İşlem para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>UNAME</code></td><td>Son değiştiren kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>BLDAT</code></td><td>Belge tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>BUDAT</code></td><td>Kayıt tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>PERIO</code></td><td>Dönem</td><td>NUMC (3)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Şirket kodu</td><td>CHAR (4)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Kontrol alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>MATNR</code></td><td>Malzeme numarası</td><td>CHAR (18)</td></tr>
+<tr><td><code>MATKL</code></td><td>Mal grubu</td><td>CHAR (9)</td></tr>
+<tr><td><code>SGTXT</code></td><td>Kalem metni</td><td>CHAR (50)</td></tr>
+<tr><td><code>GESMNG</code></td><td>Planlanan toplam miktar</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>MEINH</code></td><td>Alternatif ölçü birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>MEGBTR</code></td><td>Toplam miktar</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>MBGBTR</code></td><td>Miktar</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>MEINB</code></td><td>Kaydedilen ölçü birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>WKURS</code></td><td>Kur</td><td>DEC (9,5)</td></tr>
+<tr><td><code>ORGWTH</code></td><td>Planlanan tutar (yerel para birimi)</td><td>CURR (15,2)</td></tr>
+<tr><td><code>WHGBTR</code></td><td>Kalan taahhüt (yerel para birimi)</td><td>CURR (15,2)</td></tr>
+<tr><td><code>ORGWTK</code></td><td>Planlanan tutar (kontrol alanı para birimi)</td><td>CURR (15,2)</td></tr>
+<tr><td><code>WKGBTR</code></td><td>Kontrol alanı para biriminde tutar</td><td>CURR (15,2)</td></tr>
+<tr><td><code>ORGWTT</code></td><td>Planlanan tutar (işlem para birimi)</td><td>CURR (15,2)</td></tr>
+<tr><td><code>WTGBTR</code></td><td>İşlem para biriminde tutar</td><td>CURR (15,2)</td></tr>
+<tr><td><code>ORGWTO</code></td><td>Planlanan tutar (nesne para birimi)</td><td>CURR (15,2)</td></tr>
+<tr><td><code>WOGBTR</code></td><td>Nesne para biriminde tutar</td><td>CURR (15,2)</td></tr>
+<tr><td><code>ORGWTL</code></td><td>Planlanan tutar (defter para birimi)</td><td>CURR (15,2)</td></tr>
+<tr><td><code>WLGBTR</code></td><td>Kalan taahhüt (defter para birimi)</td><td>CURR (15,2)</td></tr>
+<tr><td><code>LOEKZ</code></td><td>Silme göstergesi</td><td>CHAR (1)</td></tr>
+<tr><td><code>DABRZ</code></td><td>Mutabakat referans tarihi (alıcı)</td><td>DATS (8)</td></tr>
+<tr><td><code>TIMESTMP</code></td><td>Kaydın zaman damgası</td><td>DEC (16)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

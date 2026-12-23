@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EDIDC tablosu: IDoc kontrol kayıtları | SAP R/3 (ECC)</title>
-<meta name="description" content="SAP R/3 (ECC) EDIDC tablosu: IDoc kontrol kayıtları. 21 alanın Türkçe açıklaması ve tipi: MANDT, DOCNUM, STATUS, DIRECT, MESTYP, IDOCTP.">
+<meta name="description" content="SAP R/3 (ECC) EDIDC tablosu: IDoc kontrol kayıtları. 45 alanın Türkçe açıklaması ve tipi: MANDT, DOCNUM, STATUS, DIRECT, MESTYP, IDOCTP.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/EDIDC.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -39,6 +39,30 @@
 <tr><td><code>UPDTIM</code></td><td>Son değişiklik saati</td><td>TIMS (6)</td></tr>
 <tr><td><code>TEST</code></td><td>Test IDoc&#x27;u (X)</td><td>CHAR (1)</td></tr>
 <tr><td><code>ARCKEY</code></td><td>Karşı sistemdeki kimlik</td><td>CHAR (70)</td></tr>
+<tr><td><code>DOCREL</code></td><td>IDoc&#x27;un SAP sürümü</td><td>CHAR (4)</td></tr>
+<tr><td><code>DOCTYP</code></td><td>IDoc türü (eski alan)</td><td>CHAR (8)</td></tr>
+<tr><td><code>RCVSAD</code></td><td>Alıcı adresi</td><td>CHAR (10)</td></tr>
+<tr><td><code>RCVSMN</code></td><td>Alıcı adresinin üst birim (client)si</td><td>CLNT (3)</td></tr>
+<tr><td><code>RCVSCA</code></td><td>Alıcının iletişim türü</td><td>CHAR (3)</td></tr>
+<tr><td><code>RCVSLF</code></td><td>Alıcı adresinin sıra numarası</td><td>CHAR (3)</td></tr>
+<tr><td><code>RCVLAD</code></td><td>Alıcının mantıksal adresi</td><td>CHAR (70)</td></tr>
+<tr><td><code>STD</code></td><td>EDI standardı (E: EDIFACT, X: ANSI X12)</td><td>CHAR (1)</td></tr>
+<tr><td><code>STDVRS</code></td><td>EDI standardının sürümü</td><td>CHAR (6)</td></tr>
+<tr><td><code>STDMES</code></td><td>EDI mesaj türü</td><td>CHAR (6)</td></tr>
+<tr><td><code>OUTMOD</code></td><td>Çıktı biçimi (toplu veya hemen)</td><td>CHAR (1)</td></tr>
+<tr><td><code>SNDSAD</code></td><td>Gönderen adresi</td><td>CHAR (10)</td></tr>
+<tr><td><code>SNDSMN</code></td><td>Gönderen adresinin üst birim (client)si</td><td>CLNT (3)</td></tr>
+<tr><td><code>SNDSCA</code></td><td>Gönderenin iletişim türü</td><td>CHAR (3)</td></tr>
+<tr><td><code>SNDSLF</code></td><td>Gönderen adresinin sıra numarası</td><td>CHAR (3)</td></tr>
+<tr><td><code>SNDLAD</code></td><td>Gönderenin mantıksal adresi</td><td>CHAR (70)</td></tr>
+<tr><td><code>REFINT</code></td><td>EDI değişim dosyası referansı</td><td>CHAR (14)</td></tr>
+<tr><td><code>REFGRP</code></td><td>EDI mesaj grubu referansı</td><td>CHAR (14)</td></tr>
+<tr><td><code>REFMES</code></td><td>EDI mesaj referansı</td><td>CHAR (14)</td></tr>
+<tr><td><code>RCVPFC</code></td><td>Alıcının muhatap işlevi</td><td>CHAR (2)</td></tr>
+<tr><td><code>SNDPFC</code></td><td>Gönderenin muhatap işlevi</td><td>CHAR (2)</td></tr>
+<tr><td><code>SERIAL</code></td><td>Seri numarası profili (depo tarafı)</td><td>CHAR (20)</td></tr>
+<tr><td><code>EXPRSS</code></td><td>Gelen işlemede öncelik (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>MAXSEGNUM</code></td><td>Veri kaydı sayısı</td><td>NUMC (6)</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="EDID4.html"><code>EDID4</code></a>, <a href="EDIDS.html"><code>EDIDS</code></a></p>

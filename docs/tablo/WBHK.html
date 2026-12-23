@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WBHK tablosu: Ticaret sözleşmesi başlığı (Global Trade) | SAP R/3 (ECC)</title>
+<meta name="description" content="SAP R/3 (ECC) WBHK tablosu: Ticaret sözleşmesi başlığı (Global Trade). 64 alanın Türkçe açıklaması ve tipi: MANDT, TKONN, TCTYP, KUNNR, BTBSTA, TKWAERS.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/WBHK.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP R/3 (ECC) Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "WBHK", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/WBHK.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP R/3 (ECC) Tablo Rehberi</a> / <a href="../tablolar.html#m24">Dış Ticaret ve Gümrük</a></nav>
+<h1><code>WBHK</code> tablosu</h1>
+<p>Ticaret sözleşmesi başlığı (Global Trade). SAP R/3 (ECC) veritabanında, Dış Ticaret ve Gümrük modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, TKONN</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>TKONN</code></td><td>Ticaret sözleşmesi numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>TCTYP</code></td><td>Ticaret sözleşmesi türü</td><td>CHAR (4)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Müşteri numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>BTBSTA</code></td><td>Sözleşmenin uygulama durumu</td><td>CHAR (1)</td></tr>
+<tr><td><code>TKWAERS</code></td><td>Sözleşmenin para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>TKRATE</code></td><td>Sözleşmenin kuru</td><td>DEC (9,5)</td></tr>
+<tr><td><code>ERNAM</code></td><td>Kaydı oluşturan kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Oluşturulma tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>ERZEIT</code></td><td>Oluşturma saati</td><td>TIMS (6)</td></tr>
+<tr><td><code>AENAM</code></td><td>Son değiştiren kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Son değişiklik tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>AEZEIT</code></td><td>Son değişiklik saati</td><td>TIMS (6)</td></tr>
+<tr><td><code>VKORG</code></td><td>Satış organizasyonu</td><td>CHAR (4)</td></tr>
+<tr><td><code>VTWEG</code></td><td>Dağıtım kanalı</td><td>CHAR (2)</td></tr>
+<tr><td><code>SPART</code></td><td>Bölüm (sektör)</td><td>CHAR (2)</td></tr>
+<tr><td><code>TKSACHB</code></td><td>Sorumlu kişi</td><td>CHAR (12)</td></tr>
+<tr><td><code>BSTNK</code></td><td>Müşterinin sipariş numarası</td><td>CHAR (20)</td></tr>
+<tr><td><code>BSTDK</code></td><td>Müşteri sipariş tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>SDWRS</code></td><td>Satış tarafının para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>TKRATE_SD</code></td><td>Satış tarafının kuru</td><td>DEC (9,5)</td></tr>
+<tr><td><code>KURST_SD</code></td><td>Satış tarafının kur türü</td><td>CHAR (4)</td></tr>
+<tr><td><code>BUDAT</code></td><td>Kayıt tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>PRSDT_SD</code></td><td>Satış fiyatlandırma tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>KURST</code></td><td>Kur türü (M: Ortalama)</td><td>CHAR (4)</td></tr>
+<tr><td><code>AUGRU</code></td><td>Sipariş nedeni</td><td>CHAR (3)</td></tr>
+<tr><td><code>ABSSC</code></td><td>Ödeme garantisi şeması</td><td>CHAR (6)</td></tr>
+<tr><td><code>LCNUM</code></td><td>Finansal belge (akreditif) numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>AKPRZ</code></td><td>Amortisman yüzdesi (finansal belge)</td><td>DEC (5,2)</td></tr>
+<tr><td><code>LOGSYS</code></td><td>Mantıksal sistem</td><td>CHAR (10)</td></tr>
+<tr><td><code>AUDAT</code></td><td>Belge tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>EXNUM</code></td><td>Dış ticaret verisi numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>FT_HEADER_COM</code></td><td>Dış ticaret verisi tamam (başlık, X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>COMPLETE</code></td><td>Belge tamam (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ANGDT_SD</code></td><td>Satış geçerlilik başlangıcı</td><td>DATS (8)</td></tr>
+<tr><td><code>BNDDT_SD</code></td><td>Satış geçerlilik bitişi</td><td>DATS (8)</td></tr>
+<tr><td><code>SUBMI_SD</code></td><td>Satış toplu numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>LIFSK_SD</code></td><td>Teslimat blokajı</td><td>CHAR (2)</td></tr>
+<tr><td><code>FAKSK_SD</code></td><td>Fatura blokajı</td><td>CHAR (2)</td></tr>
+<tr><td><code>NETWR_SD</code></td><td>Satış net tutarı</td><td>CURR (15,2)</td></tr>
+<tr><td><code>VKGRP</code></td><td>Satış grubu</td><td>CHAR (3)</td></tr>
+<tr><td><code>VKBUR</code></td><td>Satış bürosu</td><td>CHAR (4)</td></tr>
+<tr><td><code>AUTLF_SD</code></td><td>Tek seferde tam teslimat (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>VSBED_SD</code></td><td>Sevkiyat koşulu</td><td>CHAR (2)</td></tr>
+<tr><td><code>BSARK_SD</code></td><td>Müşteri siparişi türü</td><td>CHAR (4)</td></tr>
+<tr><td><code>IHREZ_SD</code></td><td>Müşterinin referansı</td><td>CHAR (12)</td></tr>
+<tr><td><code>BNAME_SD</code></td><td>Sipariş verenin adı</td><td>CHAR (35)</td></tr>
+<tr><td><code>AUART</code></td><td>Sipariş veya belge türü</td><td>CHAR (4)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Kontrol alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>KKBER</code></td><td>Kredi kontrol alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>KNKLI</code></td><td>Limitin izlendiği müşteri hesabı</td><td>CHAR (10)</td></tr>
+<tr><td><code>GRUPP</code></td><td>Nakit planlama grubu</td><td>CHAR (4)</td></tr>
+<tr><td><code>SBGRP</code></td><td>Kredi temsilcisi grubu</td><td>CHAR (3)</td></tr>
+<tr><td><code>CTLPC</code></td><td>Risk kategorisi</td><td>CHAR (3)</td></tr>
+<tr><td><code>CMWAE</code></td><td>Kredi kontrol alanı para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>CMFRE</code></td><td>Kredi kontrolünden serbest bırakma tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>CMNUP</code></td><td>Kredi kontrolünün en geç yenileneceği tarih</td><td>DATS (8)</td></tr>
+<tr><td><code>CMNGV</code></td><td>Kredi kontrolünde bir sonraki tarih</td><td>DATS (8)</td></tr>
+<tr><td><code>AMTBL</code></td><td>Serbest bırakılan kredi tutarı</td><td>CURR (15,2)</td></tr>
+<tr><td><code>KURRF</code></td><td>Muhasebe kuru</td><td>DEC (9,5)</td></tr>
+<tr><td><code>STCEG_L</code></td><td>Vergi hedef ülkesi</td><td>CHAR (3)</td></tr>
+<tr><td><code>LANDTX</code></td><td>Vergi beyan ülkesi</td><td>CHAR (3)</td></tr>
+<tr><td><code>XEGDR</code></td><td>AB üçgen ticareti (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>PS_PSP_PNR</code></td><td>PYP öğesi (iç numara)</td><td>NUMC (8)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>KUNNR</code></td><td><a href="KNA1.html"><code>KNA1</code></a></td><td>KUNNR eşit</td></tr>
+<tr><td><code>VKORG</code></td><td><a href="TVKO.html"><code>TVKO</code></a></td><td>VKORG eşit</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="WBHI.html"><code>WBHI</code></a>, <a href="WBHD.html"><code>WBHD</code></a>, <a href="WBHE.html"><code>WBHE</code></a>, <a href="WBHP.html"><code>WBHP</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/moduller/25-dis-ticaret.md#wbhk">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve R/3, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

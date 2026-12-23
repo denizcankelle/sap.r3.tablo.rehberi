@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>HIKO tablosu: Geçmiş bakım siparişi başlığı | SAP R/3 (ECC)</title>
-<meta name="description" content="SAP R/3 (ECC) HIKO tablosu: Geçmiş bakım siparişi başlığı. 24 alanın Türkçe açıklaması ve tipi: MANDT, AUFNR, AUART, AUTYP, KTEXT, BUKRS.">
+<meta name="description" content="SAP R/3 (ECC) HIKO tablosu: Geçmiş bakım siparişi başlığı. 52 alanın Türkçe açıklaması ve tipi: MANDT, AUFNR, AUART, AUTYP, KTEXT, BUKRS.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/HIKO.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -42,6 +42,34 @@
 <tr><td><code>ILART</code></td><td>Bakım faaliyet türü</td><td>CHAR (3)</td></tr>
 <tr><td><code>QMNUM</code></td><td>Bildirim numarası</td><td>CHAR (12)</td></tr>
 <tr><td><code>HISDA</code></td><td>Geçmişe aktarma tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>LTEXT</code></td><td>Uzun metin var (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>LOEKZ</code></td><td>Silme göstergesi</td><td>CHAR (1)</td></tr>
+<tr><td><code>MAUFNR</code></td><td>Üst sipariş</td><td>CHAR (12)</td></tr>
+<tr><td><code>LEAD_AUFNR</code></td><td>Sipariş ağında en üstteki sipariş</td><td>CHAR (12)</td></tr>
+<tr><td><code>PLVAR</code></td><td>Plan sürümü (geçerli plan çoğunlukla 01)</td><td>CHAR (2)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Nesne numarası (durum ve maliyet kayıtlarına bağlar)</td><td>CHAR (22)</td></tr>
+<tr><td><code>VAPLZ</code></td><td>Ana iş yeri</td><td>CHAR (8)</td></tr>
+<tr><td><code>GSBER</code></td><td>İş alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Kontrol alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>WAERS</code></td><td>Para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>PSPEL</code></td><td>Bağlı PYP öğesi (iç numara)</td><td>NUMC (8)</td></tr>
+<tr><td><code>PLNTY</code></td><td>İş planı türü</td><td>CHAR (1)</td></tr>
+<tr><td><code>PLNNR</code></td><td>İş planı grubu</td><td>CHAR (8)</td></tr>
+<tr><td><code>PLNAL</code></td><td>Grup sayacı</td><td>CHAR (2)</td></tr>
+<tr><td><code>ZAEHL</code></td><td>Sayaç</td><td>NUMC (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>Kaydı oluşturan kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Oluşturulma tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>AENAM</code></td><td>Son değiştiren kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Son değişiklik tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>ANLZU</code></td><td>Bakımda sistemin durumu (çalışır, duruşta)</td><td>CHAR (1)</td></tr>
+<tr><td><code>PM_OBJTY</code></td><td>İş yerinin nesne türü</td><td>CHAR (2)</td></tr>
+<tr><td><code>KUNUM</code></td><td>Müşteri numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>ABNUM</code></td><td>Bakım planı çağrı numarası</td><td>INT4 (10)</td></tr>
+<tr><td><code>WAPOS</code></td><td>Bakım kalemi</td><td>CHAR (16)</td></tr>
+<tr><td><code>OBKNR</code></td><td>Nesne listesi numarası</td><td>INT4 (10)</td></tr>
+<tr><td><code>REVNR</code></td><td>Revizyon numarası</td><td>CHAR (8)</td></tr>
+<tr><td><code>USER4</code></td><td>Tahmini toplam maliyet</td><td>CURR (11,2)</td></tr>
+<tr><td><code>SERIALNR</code></td><td>Seri numarası</td><td>CHAR (18)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

@@ -4,10 +4,10 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`QALS`](#qals) | Kontrol partileri | 22 |
-| [`QAVE`](#qave) | Kullanım kararları | 11 |
+| [`QALS`](#qals) | Kontrol partileri | 145 |
+| [`QAVE`](#qave) | Kullanım kararları | 13 |
 | [`QMEL`](#qmel) | Bildirimler (kalite, bakım, servis) | 18 |
-| [`QMFE`](#qmfe) | Bildirim kalemleri (hatalar) | 8 |
+| [`QMFE`](#qmfe) | Bildirim kalemleri (hatalar) | 10 |
 | [`PLMK`](#plmk) | Kontrol planı özellikleri | 10 |
 | [`QALT`](#qalt) | Kontrol partisinin kısmi partileri | 10 |
 | [`QAMB`](#qamb) | Kontrol partisi ve malzeme belgesi bağlantısı | 7 |
@@ -26,7 +26,7 @@
 | [`QMUR`](#qmur) | Bildirimdeki hata nedenleri | 8 |
 | [`QPCD`](#qpcd) | Kalite kataloğu kodları | 12 |
 | [`QPGR`](#qpgr) | Kalite kataloğu kod grupları | 8 |
-| [`QPMK`](#qpmk) | Ana kontrol özellikleri | 13 |
+| [`QPMK`](#qpmk) | Ana kontrol özellikleri | 57 |
 | [`TQ08`](#tq08) | Satınalma kalite kontrol anahtarları | 7 |
 | [`TQ30`](#tq30) | Kontrol türleri | 4 |
 | [`TQ80`](#tq80) | Bildirim türleri | 6 |
@@ -52,10 +52,10 @@
 | [`TQ08T`](#tq08t) | Satınalmadaki kalite kontrol anahtarı adları | 4 |
 | [`TQ15`](#tq15) | Kalite katalogu türleri | 8 |
 | [`TQ15T`](#tq15t) | Kalite katalogu türü adları | 5 |
-| [`QASH`](#qash) | Kalite kontrol kartları | 15 |
-| [`QAST`](#qast) | Kalite kontrol kartının sınırları | 11 |
+| [`QASH`](#qash) | Kalite kontrol kartları | 36 |
+| [`QAST`](#qast) | Kalite kontrol kartının sınırları | 13 |
 | [`QAES`](#qaes) | Kontrol partisinin numune birimleri (seri numarası) | 5 |
-| [`QCPR`](#qcpr) | Satınalmada istenen kalite sertifikaları | 19 |
+| [`QCPR`](#qcpr) | Satınalmada istenen kalite sertifikaları | 26 |
 
 ## QALS
 
@@ -83,14 +83,137 @@ Kontrol partileri
 | `LMENGE01` | QUAN | 13,3 | Serbest stoka aktarılan miktar |
 | `LMENGE02` | QUAN | 13,3 | Hurdaya aktarılan miktar |
 | `LMENGE03` | QUAN | 13,3 | Numuneye ayrılan miktar |
-| `LMENGE04` | QUAN | 13,3 | Bloke stoka aktarılan miktar * |
+| `LMENGE04` | QUAN | 13,3 | Bloke stoka aktarılan miktar |
 | `STAT35` | CHAR | 1 | Kullanım kararı verildi (X) |
 | `ENSTEHDAT` | DATS | 8 | Partinin oluşma tarihi |
-| `AUFNR` | CHAR | 12 | Sipariş numarası (iç, üretim veya bakım) * |
+| `AUFNR` | CHAR | 12 | Sipariş numarası (iç, üretim veya bakım) |
 | `LIFNR` | CHAR | 10 | Satıcı numarası |
 | `EBELN` | CHAR | 10 | Satınalma belge numarası |
-| `EBELP` | NUMC | 5 | Satınalma belge kalemi * |
-| `MBLNR` | CHAR | 10 | Malzeme belgesi * |
+| `EBELP` | NUMC | 5 | Satınalma belge kalemi |
+| `MBLNR` | CHAR | 10 | Malzeme belgesi |
+| `AENDERDAT` | DATS | 8 | Son değişiklik tarihi |
+| `AENDERER` | CHAR | 12 | Son değiştiren |
+| `AENDERZEIT` | TIMS | 6 | Son değişiklik saati |
+| `ANLN1` | CHAR | 12 | Ana varlık numarası |
+| `ANLN2` | CHAR | 4 | Varlık alt numarası |
+| `ANTEIL` | FLTP | 16 | Partideki hatalı oranı |
+| `ANZGEB` | - |  | Kap (ambalaj) sayısı |
+| `ANZSN` | INT4 | 10 | Seri numarası sayısı |
+| `APLZL` | NUMC | 8 | Operasyon sayacı |
+| `AUFNR_CO` | CHAR | 12 | Kalite maliyetlerini toplayan sipariş |
+| `AUFPL` | NUMC | 10 | Siparişteki operasyon planı numarası |
+| `AUFPS` | NUMC | 4 | Sipariş kalemi |
+| `BLART` | CHAR | 2 | Belge türü |
+| `BUDAT` | DATS | 8 | Kayıt tarihi |
+| `BUKRS` | CHAR | 4 | Şirket kodu |
+| `BWART` | CHAR | 3 | Hareket türü |
+| `CHARGNEU` | CHAR | 10 | Stokun aktarıldığı yeni parti |
+| `DYNHEAD` | - |  | Kontrol dinamikleştirme düzeyi |
+| `DYNREGEL` | CHAR | 3 | Dinamik değiştirme kuralı |
+| `EIN` | CHAR | 1 | Partide seri numarası olabilir (X) |
+| `EINHPROBE` | UNIT | 3 | Örnek miktarının birimi |
+| `EKORG` | CHAR | 4 | Satınalma organizasyonu |
+| `EMATNR` | CHAR | 18 | Üretici parça numarası |
+| `ENTSTEZEIT` | TIMS | 6 | Partinin oluştuğu saat |
+| `ERSTELDAT` | DATS | 8 | Oluşturulma tarihi |
+| `ERSTELLER` | CHAR | 12 | Oluşturan kullanıcı |
+| `ERSTELZEIT` | TIMS | 6 | Kaydın oluşturma saati |
+| `ETENR` | NUMC | 4 | Termin satırı numarası |
+| `GEBEH` | UNIT | 3 | Kap birimi |
+| `GESSTICHPR` | QUAN | 13,3 | Toplam örnek miktarı |
+| `GSBER` | CHAR | 4 | İş alanı |
+| `GUELTIGAB` | DATS | 8 | Geçerlilik başlangıcı |
+| `HERSTELLER` | CHAR | 10 | Üretici |
+| `HPZ` | CHAR | 1 | Yüzde yüz kontrol (X) |
+| `INSMK` | CHAR | 1 | Stok türü (boş veya F: Serbest, X veya 2: Kalite, S veya 3: Bloke) |
+| `INSP_DOC_NUMBER` | - |  | Dış kontrol belgesi numarası |
+| `KDAUF` | CHAR | 10 | Müşteri siparişi |
+| `KDPOS` | NUMC | 6 | Müşteri siparişi kalemi |
+| `KNTTP` | CHAR | 1 | Hesap tayin kategorisi |
+| `KOKRS` | CHAR | 4 | Kontrol alanı |
+| `KONTO` | CHAR | 10 | Müşteri veya satıcı numarası |
+| `KONT_KDAUF` | CHAR | 10 | Maliyet için müşteri siparişi |
+| `KONT_KDPOS` | NUMC | 6 | Maliyet için müşteri siparişi kalemi |
+| `KONT_PSPNR` | NUMC | 8 | Maliyet için PYP öğesi |
+| `KOSTL` | CHAR | 10 | Masraf yeri |
+| `KTEXTLOS` | CHAR | 40 | Kontrol partisi kısa metni |
+| `KTEXTMAT` | CHAR | 40 | Kontrol nesnesinin kısa metni |
+| `KUNNR` | CHAR | 10 | Müşteri numarası |
+| `KZSKIPLOT` | CHAR | 1 | Parti atlandı, kontrol yapılmadı (skip lot, X) |
+| `KZVBR` | CHAR | 1 | Tüketim göstergesi |
+| `LAGORTVORG` | CHAR | 4 | Önerilen depo yeri |
+| `LGNUM` | CHAR | 3 | Depo (ambar) numarası |
+| `LGPLA` | CHAR | 10 | Depo adresi (raf) |
+| `LGTYP` | CHAR | 3 | Depo tipi |
+| `LICHN` | CHAR | 15 | Satıcının parti numarası |
+| `LMENGEIST` | QUAN | 13,3 | Fiili parti miktarı |
+| `LMENGELZ` | QUAN | 13,3 | Uzun süreli özellikler için örnek miktarı |
+| `LMENGEPR` | QUAN | 13,3 | Fiilen kontrol edilen miktar |
+| `LMENGESCH` | QUAN | 13,3 | Hatalı bulunan miktar |
+| `LMENGEZER` | QUAN | 13,3 | Kontrolde tahrip edilen miktar |
+| `LMENGEZUB` | QUAN | 13,3 | Stoka kaydedilecek miktar |
+| `LS_ABRVW` | CHAR | 1 | Teslimatın kullanım göstergesi |
+| `LS_KDAUF` | CHAR | 10 | Müşteri siparişi |
+| `LS_KDMAT` | CHAR | 35 | Müşterinin malzeme numarası |
+| `LS_KDPOS` | NUMC | 6 | Müşteri siparişi kalemi |
+| `LS_KUNAG` | CHAR | 10 | Siparişi veren müşteri |
+| `LS_LLAND` | CHAR | 3 | Varış ülkesi |
+| `LS_POSNR` | NUMC | 6 | Teslimat kalemi |
+| `LS_ROUTE` | CHAR | 6 | Rota |
+| `LS_VBELN` | CHAR | 10 | Teslimat numarası |
+| `LS_VKORG` | CHAR | 4 | Satış organizasyonu |
+| `MATNRNEU` | CHAR | 18 | Stokun aktarıldığı yeni malzeme |
+| `MJAHR` | NUMC | 4 | Malzeme belgesi yılı |
+| `NPLNR` | CHAR | 12 | Ağ planı numarası |
+| `OBTYP` | CHAR | 3 | Nesne kategorisi |
+| `OFFENNLZMK` | INT2 | 5 | Açık kısa süreli özellik sayısı |
+| `OFFEN_LZMK` | INT2 | 5 | Açık uzun süreli özellik sayısı |
+| `PAENDTERM` | DATS | 8 | Kontrolün bitiş tarihi |
+| `PAENDZEIT` | TIMS | 6 | Kontrolün bitiş saati |
+| `PAOBJNR` | NUMC | 10 | Kârlılık segmenti numarası |
+| `PASTRTERM` | DATS | 8 | Kontrolün başlangıç tarihi |
+| `PASTRZEIT` | TIMS | 6 | Kontrolün başlangıç saati |
+| `PLNAL` | CHAR | 2 | Grup sayacı |
+| `PLNNR` | CHAR | 8 | İş planı grubu |
+| `PLNTY` | CHAR | 1 | İş planı türü |
+| `PPLVERW` | CHAR | 3 | Kontrol planının kullanımı |
+| `PRBNAVERF` | CHAR | 8 | Örnek alma yöntemi |
+| `PRBNAVV` | NUMC | 6 | Örnek alma yönteminin sürümü |
+| `PRCTR` | CHAR | 10 | Kâr merkezi |
+| `PRIO_PUNKTE` | - |  | Kontrol öncelik puanı |
+| `PRSCHAERFE` | NUMC | 3 | Kontrol sıklığı düzeyi |
+| `PRSTUFE` | NUMC | 4 | Kontrol aşaması |
+| `PSTYP` | CHAR | 1 | Kalem kategorisi |
+| `PS_PSP_PNR` | NUMC | 8 | PYP öğesi (iç numara) |
+| `QMATAUTH` | CHAR | 6 | Malzemenin kalite yetki grubu |
+| `QPMATLOS` | - |  | Partide izin verilen hatalı oranı |
+| `REVLV` | CHAR | 2 | Malzeme revizyon düzeyi |
+| `SA_AUFNR` | CHAR | 12 | Seri üretim (run schedule) siparişi |
+| `SELHERST` | CHAR | 10 | Plan seçiminde üretici |
+| `SELKUNNR` | CHAR | 10 | Plan seçiminde müşteri |
+| `SELLIFNR` | CHAR | 10 | Plan seçiminde satıcı |
+| `SELMATNR` | CHAR | 18 | Plan seçiminde malzeme |
+| `SELPPLVERW` | CHAR | 3 | Plan seçiminde kullanım |
+| `SELREVLV` | CHAR | 2 | Plan seçiminde revizyon düzeyi |
+| `SELWERK` | CHAR | 4 | Plan seçiminde üretim yeri |
+| `SERNP` | CHAR | 4 | Seri numarası profili |
+| `SIGNSTRAT_UD` | CHAR | 8 | Kullanım kararı için imza stratejisi |
+| `SIGN_TYPE_UD` | CHAR | 1 | Kullanım kararı için imza türü |
+| `SLWBEZ` | CHAR | 3 | Kontrol noktası tanımlayıcısı |
+| `SOBKZ` | CHAR | 1 | Özel stok göstergesi (E: Müşteri siparişi, K: Satıcı konsinyesi, O: Fasoncuda, Q: Proje, W: Müşteri konsinyesi) |
+| `SPRACHE` | LANG | 1 | Dil anahtarı |
+| `STAT01` | CHAR | 1 | Parti kendiliğinden oluşturuldu (X) |
+| `STPRVER` | CHAR | 8 | Örnekleme yöntemi |
+| `STRAT` | CHAR | 6 | Bakım stratejisi |
+| `STSMA` | CHAR | 8 | Durum profili |
+| `VERID` | CHAR | 4 | Üretim versiyonu |
+| `WAPOS` | CHAR | 16 | Bakım kalemi |
+| `WARPL` | CHAR | 12 | Bakım planı numarası |
+| `WERKVORG` | CHAR | 4 | Önerilen üretim yeri |
+| `XCHPF` | CHAR | 1 | Parti yönetimi (X) |
+| `ZAEHL` | NUMC | 8 | Sayaç |
+| `ZEILE` | NUMC | 4 | Malzeme belgesi kalemi |
+| `ZUSMKZAEHL` | INT2 | 5 | Kaydedilen ek özellik sayısı |
 
 **İlişkiler**
 
@@ -123,6 +246,8 @@ Kullanım kararları
 | `VNAME` | CHAR | 12 | Kararı veren kullanıcı |
 | `VDATUM` | DATS | 8 | Karar tarihi |
 | `VEZEITERF` | TIMS | 6 | Karar saati |
+| `QKENNZAHL` | DEC | 3 | Kalite puanı |
+| `VAUSWAHLMG` | CHAR | 8 | Kullanım kararının seçili kod kümesi |
 
 **İlişkiler**
 
@@ -145,10 +270,10 @@ Bildirimler (kalite, bakım, servis)
 | `QMART` | CHAR | 2 | Bildirim türü (örneğin Q1: Müşteri şikâyeti, M1: Bakım talebi, M2: Arıza bildirimi) |
 | `QMTXT` | CHAR | 40 | Kısa metin |
 | `QMDAT` | DATS | 8 | Bildirim tarihi |
-| `STRMN` | DATS | 8 | İstenen başlangıç * |
-| `LTRMN` | DATS | 8 | İstenen bitiş * |
+| `STRMN` | DATS | 8 | İstenen başlangıç |
+| `LTRMN` | DATS | 8 | İstenen bitiş |
 | `PRIOK` | CHAR | 1 | Öncelik |
-| `AUFNR` | CHAR | 12 | Sipariş numarası (iç, üretim veya bakım) * |
+| `AUFNR` | CHAR | 12 | Sipariş numarası (iç, üretim veya bakım) |
 | `MATNR` | CHAR | 18 | Malzeme numarası |
 | `MAWERK` | CHAR | 4 | Malzemenin üretim yeri |
 | `CHARG` | CHAR | 10 | Parti numarası |
@@ -157,7 +282,7 @@ Bildirimler (kalite, bakım, servis)
 | `PRUEFLOS` | NUMC | 12 | Kontrol partisi numarası |
 | `OBJNR` | CHAR | 22 | Nesne numarası (durum ve maliyet kayıtlarına bağlar) |
 | `ERDAT` | DATS | 8 | Oluşturulma tarihi |
-| `ERNAM` | CHAR | 12 | Kaydı oluşturan kullanıcı * |
+| `ERNAM` | CHAR | 12 | Kaydı oluşturan kullanıcı |
 
 **İlişkiler**
 
@@ -183,7 +308,9 @@ Bildirim kalemleri (hatalar)
 | `FEGRP` | CHAR | 8 | Hata kod grubu |
 | `FECOD` | CHAR | 4 | Hata kodu |
 | `OTGRP` | CHAR | 8 | Nesne parçası kod grubu |
-| `OTEIL` | CHAR | 4 | Nesne parçası kodu * |
+| `OTEIL` | CHAR | 4 | Nesne parçası kodu |
+| `FEKAT` | CHAR | 1 | Hata katalogu türü |
+| `OTKAT` | CHAR | 1 | Nesne parçası katalogu türü |
 
 **İlişkiler**
 
@@ -693,6 +820,50 @@ Ana kontrol özellikleri
 | `TOLERANZUN` | FLTP | 16,16 | Alt tolerans sınırı |
 | `ATINN` | NUMC | 10 | Özelliğin iç numarası |
 | `LOEKZ` | CHAR | 1 | Silme göstergesi |
+| `AEAUT` | CHAR | 12 | Değiştiren kullanıcı |
+| `AUTOR` | CHAR | 12 | Oluşturan kullanıcı |
+| `CHARACT_ID1` | CHAR | 40 | Özelliğin genel (küresel) adı |
+| `CODE9O` | CHAR | 4 | Üst sınır aşımında hata kodu |
+| `CODE9U` | CHAR | 4 | Alt sınır aşımında hata kodu |
+| `CODEGR9O` | CHAR | 8 | Üst sınır aşımında hata kod grubu |
+| `CODEGR9U` | CHAR | 8 | Alt sınır aşımında hata kod grubu |
+| `CODEGRQUAL` | CHAR | 8 | Ret durumunda hata kod grubu |
+| `CODEQUAL` | CHAR | 4 | Ret durumunda hata kodu |
+| `DATAE` | DATS | 8 | Değişiklik tarihi |
+| `DATES` | DATS | 8 | Oluşturulma tarihi |
+| `DUMMY10` | CHAR | 10 | Bilgi alanı 1 |
+| `DUMMY20` | CHAR | 20 | Bilgi alanı 2 |
+| `DUMMY40` | CHAR | 40 | Bilgi alanı 3 |
+| `EEANTVERF` | - |  | Hatalı oranı tahmin yöntemi |
+| `GRENZEOB1` | FLTP | 16,16 | Birinci üst özellik sınırı |
+| `GRENZEOB2` | FLTP | 16,16 | İkinci üst özellik sınırı |
+| `GRENZEUN1` | FLTP | 16,16 | Birinci alt özellik sınırı |
+| `GRENZEUN2` | FLTP | 16,16 | İkinci alt özellik sınırı |
+| `GRENZOB1NI` | CHAR | 1 | Birinci üst sınır tanımlı (X) |
+| `GRENZOB2NI` | CHAR | 1 | İkinci üst sınır tanımlı (X) |
+| `GRENZUN1NI` | CHAR | 1 | Birinci alt sınır tanımlı (X) |
+| `GRENZUN2NI` | CHAR | 1 | İkinci alt sınır tanımlı (X) |
+| `INPPROC` | - |  | Sonuç giriş yöntemi |
+| `KONSISTENT` | CHAR | 1 | Tutarlı kopyalama veya referans modeli göstergesi |
+| `MERKGEW` | - |  | Özelliğin önem derecesi |
+| `PLAUSIOBEN` | FLTP | 16 | Üst makullük sınırı |
+| `PLAUSIOBNI` | CHAR | 1 | Üst makullük sınırı tanımlı (X) |
+| `PLAUSIUNNI` | CHAR | 1 | Alt makullük sınırı tanımlı (X) |
+| `PLAUSIUNTE` | FLTP | 16 | Alt makullük sınırı |
+| `PRFQL` | CHAR | 5 | Kontrolcünün yetkinliği |
+| `QAUTH` | CHAR | 6 | Kalite ana verisi yetki grubu |
+| `SOLLWNI` | CHAR | 1 | Hedef değer tanımlı (X) |
+| `STEUERKZ` | - |  | Özellik kontrol göstergeleri |
+| `TOLERANZSL` | CHAR | 4 | Tolerans anahtarı |
+| `TOLERWAB` | DATS | 8 | Tolerans değişikliğinin geçerlilik başlangıcı |
+| `TOLERWBIS` | DATS | 8 | Tolerans değişikliğinin geçerlilik bitişi |
+| `TOLERWEIOB` | FLTP | 16 | Üst sınırdaki değişiklik |
+| `TOLERWEIUN` | FLTP | 16 | Alt sınırdaki değişiklik |
+| `TOLOBNI` | CHAR | 1 | Üst tolerans sınırı tanımlı (X) |
+| `TOLUNNI` | CHAR | 1 | Alt tolerans sınırı tanımlı (X) |
+| `TOLWOBNI` | CHAR | 1 | Üst sınır değişikliği tanımlı (X) |
+| `TOLWUNNI` | CHAR | 1 | Alt sınır değişikliği tanımlı (X) |
+| `WERKS` | CHAR | 4 | Üretim yeri |
 
 **İlişkiler**
 
@@ -1269,6 +1440,27 @@ Kalite kontrol kartları
 | `TOLERANZOB` | FLTP | 16,16 | Üst tolerans sınırı |
 | `TOLERANZUN` | FLTP | 16,16 | Alt tolerans sınırı |
 | `STELLEN` | INT1 | 3 | Ondalık sayısı |
+| `PLNFL` | CHAR | 6 | Operasyon dizisi |
+| `PLNKN` | NUMC | 8 | Operasyon düğümü |
+| `ENAME` | CHAR | 12 | Oluşturan kullanıcı |
+| `EDATUM` | DATS | 8 | Oluşturulma tarihi |
+| `EZEIT` | TIMS | 6 | Saat |
+| `ANAME` | CHAR | 12 | Oluşturan kullanıcı |
+| `ADATUM` | DATS | 8 | Değişiklik tarihi |
+| `GRENZEOB1` | FLTP | 16,16 | Birinci üst özellik sınırı |
+| `GRENZEUN1` | FLTP | 16,16 | Birinci alt özellik sınırı |
+| `GRENZEOB2` | FLTP | 16,16 | İkinci üst özellik sınırı |
+| `GRENZEUN2` | FLTP | 16,16 | İkinci alt özellik sınırı |
+| `SOLLWNI` | CHAR | 1 | Hedef değer tanımlı (X) |
+| `TOLOBNI` | CHAR | 1 | Üst tolerans sınırı tanımlı (X) |
+| `TOLUNNI` | CHAR | 1 | Alt tolerans sınırı tanımlı (X) |
+| `GRENZOB1NI` | CHAR | 1 | Birinci üst sınır tanımlı (X) |
+| `GRENZUN1NI` | CHAR | 1 | Birinci alt sınır tanımlı (X) |
+| `GRENZOB2NI` | CHAR | 1 | İkinci üst sınır tanımlı (X) |
+| `GRENZUN2NI` | CHAR | 1 | İkinci alt sınır tanımlı (X) |
+| `DUMMY10` | CHAR | 10 | Bilgi alanı 1 |
+| `DUMMY20` | CHAR | 20 | Bilgi alanı 2 |
+| `DUMMY40` | CHAR | 40 | Bilgi alanı 3 |
 
 ## QAST
 
@@ -1291,6 +1483,8 @@ Kalite kontrol kartının sınırları
 | `ENAME` | CHAR | 12 | Oluşturan kullanıcı |
 | `EDATUM` | DATS | 8 | Oluşturulma tarihi |
 | `EZEIT` | TIMS | 6 | Saat |
+| `ANAME` | CHAR | 12 | Oluşturan kullanıcı |
+| `ADATUM` | DATS | 8 | Değişiklik tarihi |
 
 ## QAES
 
@@ -1343,6 +1537,13 @@ Satınalmada istenen kalite sertifikaları
 | `REMDAT` | DATS | 8 | Hatırlatma tarihi |
 | `CERTDAT` | DATS | 8 | Sertifika tarihi |
 | `CERTREC` | CHAR | 12 | Sertifika geldi (X) |
+| `HERSTELLER` | CHAR | 10 | Üretici |
+| `ERSTELLER` | CHAR | 12 | Oluşturan kullanıcı |
+| `ERSTELDAT` | DATS | 8 | Oluşturulma tarihi |
+| `ERSTELZEIT` | TIMS | 6 | Kaydın oluşturma saati |
+| `AENDERER` | CHAR | 12 | Son değiştiren |
+| `AENDERDAT` | DATS | 8 | Son değişiklik tarihi |
+| `AENDERZEIT` | TIMS | 6 | Son değişiklik saati |
 
 **İlişkiler**
 

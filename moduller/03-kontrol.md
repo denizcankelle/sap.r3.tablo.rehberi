@@ -1,26 +1,26 @@
 # Kontrol (Maliyet Muhasebesi) Modülü
 
-[← Ana sayfa](../README.md) · 89 tablo
+[← Ana sayfa](../README.md) · 108 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`CSKS`](#csks) | Masraf yerleri | 15 |
+| [`CSKS`](#csks) | Masraf yerleri | 68 |
 | [`CSKT`](#cskt) | Masraf yeri adları | 7 |
-| [`CSKB`](#cskb) | Masraf çeşitleri (kontrol alanı düzeyi) | 6 |
-| [`COBK`](#cobk) | Kontrol belgesi başlığı | 15 |
-| [`COEP`](#coep) | Kontrol belgesi kalemleri | 44 |
-| [`COSP`](#cosp) | Birincil maliyet toplamları | 36 |
-| [`COSS`](#coss) | İkincil maliyet toplamları | 36 |
+| [`CSKB`](#cskb) | Masraf çeşitleri (kontrol alanı düzeyi) | 14 |
+| [`COBK`](#cobk) | Kontrol belgesi başlığı | 39 |
+| [`COEP`](#coep) | Kontrol belgesi kalemleri | 79 |
+| [`COSP`](#cosp) | Birincil maliyet toplamları | 46 |
+| [`COSS`](#coss) | İkincil maliyet toplamları | 47 |
 | [`COVP`](#covp) | Kontrol belgesi başlığı ve kalemi (görünüm) | 30 |
-| [`AUFK`](#aufk) | Siparişler: iç, üretim, bakım ve diğer siparişlerin ana kaydı | 18 |
-| [`CEPC`](#cepc) | Kâr merkezleri | 9 |
+| [`AUFK`](#aufk) | Siparişler: iç, üretim, bakım ve diğer siparişlerin ana kaydı | 97 |
+| [`CEPC`](#cepc) | Kâr merkezleri | 45 |
 | [`GLPCA`](#glpca) | Kâr merkezi muhasebesi: fiili kalemler | 11 |
-| [`GLPCT`](#glpct) | Kâr merkezi muhasebesi: dönem toplamları | 14 |
+| [`GLPCT`](#glpct) | Kâr merkezi muhasebesi: dönem toplamları | 38 |
 | [`CE1XXXX`](#ce1xxxx) | Kârlılık analizi: fiili kalemler | 41 |
 | [`CE2XXXX`](#ce2xxxx) | Kârlılık analizi: plan kalemleri | 14 |
 | [`CE3XXXX`](#ce3xxxx) | Kârlılık analizi: dönem toplamları | 13 |
 | [`CE4XXXX`](#ce4xxxx) | Kârlılık analizi: kârlılık segmentleri | 22 |
-| [`TKA01`](#tka01) | Kontrol alanları | 8 |
+| [`TKA01`](#tka01) | Kontrol alanları | 21 |
 | [`TKA02`](#tka02) | Şirket kodunun bağlı olduğu kontrol alanı | 4 |
 | [`CEPCT`](#cepct) | Kâr merkezi adları | 7 |
 | [`CSKU`](#csku) | Masraf çeşidi adları | 6 |
@@ -33,7 +33,7 @@
 | [`COBRA`](#cobra) | Sipariş/proje kapatma kuralı başlığı | 10 |
 | [`COBRB`](#cobrb) | Sipariş/proje kapatma kuralının dağıtım satırları | 12 |
 | [`CSKA`](#cska) | Masraf çeşitleri (hesap planı düzeyi) | 6 |
-| [`CSLA`](#csla) | Faaliyet türleri | 8 |
+| [`CSLA`](#csla) | Faaliyet türleri | 22 |
 | [`CSSK`](#cssk) | Masraf yeri ve masraf çeşidi bağlantısı | 7 |
 | [`CSSL`](#cssl) | Masraf yerinin faaliyet türleri | 10 |
 | [`JCDS`](#jcds) | Durum değişiklik geçmişi | 9 |
@@ -67,13 +67,13 @@
 | [`COEPL`](#coepl) | Kontrol belgesi: faaliyet türü fiili kalemleri | 10 |
 | [`COEPR`](#coepr) | Kontrol belgesi: istatistiksel gösterge fiili kalemleri | 10 |
 | [`COFIS`](#cofis) | Mutabakat defteri kalemleri (CO ile FI arası) | 12 |
-| [`COFIT`](#cofit) | Mutabakat defteri toplamları (CO ile FI arası) | 14 |
+| [`COFIT`](#cofit) | Mutabakat defteri toplamları (CO ile FI arası) | 35 |
 | [`COKA`](#coka) | Nesne ve masraf çeşidi kontrol bilgileri | 7 |
 | [`COKL`](#cokl) | Faaliyet türü planlama bilgileri | 9 |
-| [`COKP`](#cokp) | Birincil maliyet planlama bilgileri | 13 |
-| [`COKS`](#coks) | İkincil maliyet planlama bilgileri | 13 |
-| [`COOI`](#cooi) | Taahhüt kalemleri (açık talep ve siparişler) | 14 |
-| [`COSB`](#cosb) | Fark ve sonuç analizi toplamları | 15 |
+| [`COKP`](#cokp) | Birincil maliyet planlama bilgileri | 14 |
+| [`COKS`](#coks) | İkincil maliyet planlama bilgileri | 14 |
+| [`COOI`](#cooi) | Taahhüt kalemleri (açık talep ve siparişler) | 51 |
+| [`COSB`](#cosb) | Fark ve sonuç analizi toplamları | 21 |
 | [`COSL`](#cosl) | Faaliyet türü ve kapasite toplamları | 11 |
 | [`COSR`](#cosr) | İstatistiksel gösterge toplamları | 12 |
 | [`COST`](#cost) | Faaliyet fiyatları (tarifeler) | 11 |
@@ -86,13 +86,32 @@
 | [`TKVS`](#tkvs) | Kontrol sürümleri | 7 |
 | [`TJ02`](#tj02) | Sistem durumları | 2 |
 | [`TJ20`](#tj20) | Kullanıcı durum şemaları | 3 |
-| [`TKA00`](#tka00) | Kontrol alanının yıla bağlı ayarları | 10 |
-| [`CSKR`](#cskr) | Kaynak kartları (kaynak planlama) | 11 |
-| [`COKEY`](#cokey) | Kontrol nesnesinin ek boyutları | 6 |
-| [`CMFP`](#cmfp) | Kontrol işlemlerinin hata günlüğü | 12 |
+| [`TKA00`](#tka00) | Kontrol alanının yıla bağlı ayarları | 11 |
+| [`CSKR`](#cskr) | Kaynak kartları (kaynak planlama) | 13 |
+| [`COKEY`](#cokey) | Kontrol nesnesinin ek boyutları | 9 |
+| [`CMFP`](#cmfp) | Kontrol işlemlerinin hata günlüğü | 16 |
 | [`KANZ`](#kanz) | Satış siparişi kalemi ile maliyet nesnesinin bağlantısı | 7 |
 | [`ONR00`](#onr00) | Genel nesne numaraları | 2 |
 | [`ONROR`](#onror) | Siparişlerin nesne numarası dizini | 3 |
+| [`CKPH`](#ckph) | Maliyet nesnesi ana kaydı | 28 |
+| [`CKPHT`](#ckpht) | Maliyet nesnesi adları | 5 |
+| [`CKPE`](#ckpe) | Maliyet nesnesi hiyerarşisi atamaları | 14 |
+| [`CSKV`](#cskv) | Kaynak (planlama) adları | 8 |
+| [`CBAR`](#cbar) | İş süreci türleri | 2 |
+| [`CBART`](#cbart) | İş süreci türü adları | 4 |
+| [`COEPD`](#coepd) | Hesaplaştırılan kalemler (değerlemesiz) | 15 |
+| [`COEPBR`](#coepbr) | Hesaplaştırılan kalemler (değerlenmiş) | 8 |
+| [`COEPT`](#coept) | Fiyat kalemleri (dönem) | 18 |
+| [`COEJT`](#coejt) | Fiyat kalemleri (mali yıl) | 20 |
+| [`COSBD`](#cosbd) | Hesaplaştırılan sapma ve tahakkuk toplamları | 18 |
+| [`COSLD`](#cosld) | Hesaplaştırılan faaliyet türü toplamları | 10 |
+| [`COSPD`](#cospd) | Hesaplaştırılan birincil maliyet toplamları | 17 |
+| [`COSSD`](#cossd) | Hesaplaştırılan ikincil maliyet toplamları | 17 |
+| [`COKR`](#cokr) | İstatistiki göstergelerin kontrol verisi | 11 |
+| [`COFIP`](#cofip) | Mutabakat defteri plan kalemleri | 53 |
+| [`AUAI`](#auai) | Hesaplaşma tutarları, amortisman alanı bazında | 5 |
+| [`AUAT`](#auat) | Hesaplaşma belgesi toplamları | 21 |
+| [`AUAY`](#auay) | Hesaplaşma belgesi toplam anahtarları | 5 |
 
 ## CSKS
 
@@ -121,6 +140,59 @@ Masraf yerleri
 | `BKZKP` | CHAR | 1 | Birincil fiili kayıt kilidi |
 | `BKZKS` | CHAR | 1 | İkincil fiili kayıt kilidi |
 | `OBJNR` | CHAR | 22 | Nesne numarası (durum ve maliyet kayıtlarına bağlar) |
+| `ABTEI` | CHAR | 12 | Bölüm |
+| `AFUNK` | CHAR | 1 | Masraf yerinin alternatif fonksiyonu |
+| `ANRED` | CHAR | 15 | Hitap (Bay, Bayan, Firma) |
+| `BKZER` | CHAR | 1 | Fiili gelir kaydı kilitli (X) |
+| `BKZOB` | CHAR | 1 | Taahhüt güncellemesine kapalı (X) |
+| `CCKEY` | CHAR | 12 | Maliyet toplayıcı anahtarı |
+| `CPD_TEMPL` | CHAR | 10 | Faaliyete bağlı formül planlama şablonu |
+| `CPI_TEMPL` | CHAR | 10 | Faaliyetten bağımsız formül planlama şablonu |
+| `DATLT` | CHAR | 14 | Veri iletişim hattı numarası |
+| `DRNAM` | CHAR | 4 | Rapor yazıcısı |
+| `ERSDA` | DATS | 8 | Oluşturulma tarihi |
+| `FUNC_AREA` | CHAR | 16 | Fonksiyonel alan |
+| `FUNKT` | CHAR | 4 | Görev |
+| `KALSM` | CHAR | 6 | Fiyatlandırma şeması |
+| `KAPPL` | CHAR | 2 | Uygulama (V: Satış, M: Satınalma) |
+| `KOMPL` | CHAR | 1 | Kayıt tamamlandı (X) |
+| `KOSZSCHL` | CHAR | 6 | Genel gider anahtarı |
+| `KVEWE` | CHAR | 1 | Koşul tablosu kullanımı (A: Fiyatlandırma) |
+| `LAND1` | CHAR | 3 | Ülke anahtarı |
+| `LOGSYSTEM` | CHAR | 10 | Mantıksal sistem |
+| `MGEFL` | CHAR | 1 | Miktar da tutulsun (X) |
+| `NAME1` | CHAR | 35 | Ad / unvan 1 |
+| `NAME2` | CHAR | 35 | Ad / unvan 2 |
+| `NAME3` | CHAR | 35 | Ad 3 |
+| `NAME4` | CHAR | 35 | Ad 4 |
+| `NKOST` | CHAR | 10 | Yerine geçen masraf yeri |
+| `ORT01` | CHAR | 35 | Şehir |
+| `ORT02` | CHAR | 35 | Semt veya ilçe |
+| `PFACH` | CHAR | 10 | Posta kutusu |
+| `PKZER` | CHAR | 1 | Gelir planı kilitli (X) |
+| `PKZKP` | CHAR | 1 | Birincil maliyet planı kilitli (X) |
+| `PKZKS` | CHAR | 1 | İkincil maliyet planı kilitli (X) |
+| `PSTL2` | CHAR | 10 | Posta kutusunun posta kodu |
+| `PSTLZ` | CHAR | 10 | Posta kodu |
+| `REGIO` | CHAR | 3 | Bölge / il kodu |
+| `SCD_TEMPL` | CHAR | 10 | Faaliyete bağlı dağıtım şablonu |
+| `SCI_TEMPL` | CHAR | 10 | Faaliyetten bağımsız dağıtım şablonu |
+| `SKD_TEMPL` | CHAR | 10 | Fiili istatistiki gösterge şablonu (faaliyete bağlı) |
+| `SKI_TEMPL` | CHAR | 10 | Fiili istatistiki gösterge şablonu (faaliyetten bağımsız) |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `STAKZ` | CHAR | 1 | İstatistiki masraf yeri göstergesi |
+| `STRAS` | CHAR | 35 | Sokak ve kapı numarası |
+| `TELBX` | CHAR | 15 | Telebox numarası |
+| `TELF1` | CHAR | 16 | Telefon |
+| `TELF2` | CHAR | 16 | İkinci telefon numarası |
+| `TELFX` | CHAR | 31 | Faks numarası |
+| `TELTX` | CHAR | 30 | Teleteks numarası |
+| `TELX1` | CHAR | 30 | Teleks numarası |
+| `TXJCD` | CHAR | 15 | Vergi yetki alanı kodu |
+| `USNAM` | CHAR | 12 | Kullanıcı |
+| `VERAK_USER` | CHAR | 12 | Sorumlunun kullanıcı adı |
+| `VMETH` | CHAR | 6 | İzin verilen dağıtım yöntemleri |
+| `WERKS` | CHAR | 4 | Üretim yeri |
 
 **İlişkiler**
 
@@ -174,6 +246,14 @@ Masraf çeşitleri (kontrol alanı düzeyi)
 | `DATBI` | DATS | 8 | Geçerlilik bitişi |
 | `DATAB` | DATS | 8 | Geçerlilik başlangıcı |
 | `KATYP` | NUMC | 2 | Masraf çeşidi türü (01: Birincil masraf, 11: Gelir, 21: İç hesaplaşma, 42: Pay dağıtımı, 43: Faaliyet dağıtımı) |
+| `AUFNR` | CHAR | 12 | Sipariş numarası (iç, üretim veya bakım) |
+| `DEAKT` | DATS | 8 | Pasifleştirme tarihi |
+| `ERSDA` | DATS | 8 | Oluşturulma tarihi |
+| `KOSTL` | CHAR | 10 | Masraf yeri |
+| `LOEVM` | CHAR | 1 | Silme işareti (X: Silinecek) |
+| `MGEFL` | CHAR | 1 | Miktar da tutulsun (X) |
+| `MSEHI` | UNIT | 3 | Ölçü birimi (iç gösterim) |
+| `USNAM` | CHAR | 12 | Kullanıcı |
 
 ## COBK
 
@@ -200,6 +280,30 @@ Kontrol belgesi başlığı
 | `STOKZ` | CHAR | 1 | Ters kaydı yapılmış |
 | `AWTYP` | CHAR | 5 | Referans işlem |
 | `PERAB` | NUMC | 3 | Dönem |
+| `ALEBN` | CHAR | 10 | ALE ile gelen kaynak belge |
+| `AWORG` | CHAR | 10 | Referans organizasyon birimleri |
+| `AWSYS` | CHAR | 10 | Kaynak mantıksal sistem |
+| `BLART` | CHAR | 2 | Belge türü |
+| `CPUTM` | TIMS | 6 | Sisteme giriş saati |
+| `CTYP1` | CHAR | 2 | Para birimi türü 1 |
+| `CTYP2` | CHAR | 2 | Para birimi türü 2 |
+| `CTYP3` | CHAR | 2 | Para birimi türü 3 |
+| `CTYP4` | CHAR | 2 | Para birimi türü 4 |
+| `DELBZ` | NUMC | 3 | Silinen belge satırı sayısı |
+| `KURST` | CHAR | 4 | Kur türü (M: Ortalama) |
+| `KWAER` | CUKY | 5 | Hesap para birimi |
+| `LOGSYSTEM` | CHAR | 10 | Mantıksal sistem |
+| `ORGVG` | CHAR | 4 | Orijinal kontrol işlemi |
+| `PERBI` | NUMC | 3 | Belgenin bitiş dönemi |
+| `REFBK` | CHAR | 4 | Referans belgenin şirket kodu |
+| `REFBT` | CHAR | 1 | Referans belgenin türü (talep, sipariş, fon ayırma gibi) |
+| `REFGJ` | NUMC | 4 | Referans belgenin mali yılı |
+| `STFLG` | CHAR | 1 | Belge ters kaydedildi (X) |
+| `SUMBZ` | NUMC | 3 | Özetlenen belge satırı sayısı |
+| `TIMESTMP` | DEC | 16 | Kaydın zaman damgası |
+| `VALDT` | DATS | 8 | Sabit valör tarihi |
+| `VARNR` | CHAR | 10 | Giriş ekranı varyantı |
+| `WSDAT` | DATS | 8 | Değerleme (kur) tarihi |
 
 ## COEP
 
@@ -259,6 +363,41 @@ Kontrol belgesi kalemleri
 | `REFBZ` | NUMC | 3 | Referans belgenin kalemi |
 | `SEGMENT` | CHAR | 10 | Bölüm (segment) |
 | `BWSTRAT` | CHAR | 1 | Fiyat belirleme stratejisi |
+| `BELTP` | NUMC | 1 | Borç türü |
+| `BTRKL` | NUMC | 2 | Tutar sınıfı |
+| `BUDGET_PD` | CHAR | 10 | Bütçe dönemi |
+| `BW_REFBZ` | NUMC | 3 | İşlem sürümündeki belge satırı |
+| `DABRZ` | DATS | 8 | Mutabakat referans tarihi (alıcı) |
+| `ERLKZ` | CHAR | 1 | Kalem tamamlandı (X) |
+| `GEBER` | CHAR | 10 | Fon |
+| `GRANT_NBR` | CHAR | 20 | Hibe |
+| `LOGSYSO` | CHAR | 10 | Nesnenin mantıksal sistemi |
+| `LOGSYSP` | CHAR | 10 | Karşı nesnenin mantıksal sistemi |
+| `MBFBTR` | QUAN | 15,3 | Girilen sabit miktar |
+| `MEFBTR` | QUAN | 15,3 | Sabit miktar |
+| `MVFLG` | CHAR | 1 | Miktar tam değil göstergesi |
+| `OBJNR_HK` | CHAR | 22 | Kaynak nesne |
+| `OBJNR_N1` | CHAR | 22 | Yan hesap tayini 1 |
+| `OBJNR_N2` | CHAR | 22 | Yan hesap tayini 2 |
+| `OBJNR_N3` | CHAR | 22 | Yan hesap tayini 3 |
+| `PAFBTR` | CURR | 15,2 | Sabit fiyat farkı |
+| `PAGBTR` | CURR | 15,2 | Toplam fiyat farkı |
+| `PAOBJNR` | NUMC | 10 | Kârlılık segmenti numarası |
+| `PBUKRS` | CHAR | 4 | Karşı şirket kodu |
+| `PFKBER` | CHAR | 16 | Karşı fonksiyonel alan |
+| `PGEBER` | CHAR | 10 | Karşı fon |
+| `PGRANT_NBR` | CHAR | 20 | Karşı hibe |
+| `PKSTAR` | CHAR | 10 | Karşı masraf çeşidi |
+| `PRODPER` | - |  | Üretim ayı |
+| `PSCOPE` | CHAR | 2 | Karşı nesne sınıfı |
+| `PSEGMENT` | CHAR | 10 | Karşı bölüm (segment) |
+| `QMNUM` | CHAR | 12 | Bildirim numarası |
+| `RBEST` | NUMC | 3 | Taahhüt referans belgesi kategorisi |
+| `REFBZ_FI` | NUMC | 3 | Muhasebe belgesinin kalemi |
+| `SCOPE` | CHAR | 2 | Nesne sınıfı (OCOST: Genel gider, PRODT: Üretim, INVST: Yatırım) |
+| `TIMESTMP` | DEC | 16 | Kaydın zaman damgası |
+| `ZEKKN` | NUMC | 2 | Hesap tayini sıra numarası |
+| `ZLENR` | NUMC | 3 | Kaynak belgenin kalemi |
 
 **İlişkiler**
 
@@ -316,6 +455,16 @@ Birincil maliyet toplamları
 | `WKG014` | CURR | 15,2 | 14. dönem tutarı (kontrol alanı para birimi) |
 | `WKG015` | CURR | 15,2 | 15. dönem tutarı (kontrol alanı para birimi) |
 | `WKG016` | CURR | 15,2 | 16. dönem tutarı (kontrol alanı para birimi) |
+| `BELTP` | NUMC | 1 | Borç türü |
+| `BUDGET_PD` | CHAR | 10 | Bütçe dönemi |
+| `GEBER` | CHAR | 10 | Fon |
+| `GRANT_NBR` | CHAR | 20 | Hibe |
+| `MEF001` | QUAN | 15,3 | Dönem 1 sabit miktar |
+| `MUV001` | CHAR | 1 | Dönem 1 miktar eksik göstergesi |
+| `PAG001` | CURR | 15,2 | Dönem 1 toplam fiyat farkı |
+| `TIMESTMP` | DEC | 16 | Kaydın zaman damgası |
+| `WKF001` | CURR | 15,2 | Dönem 1 sabit tutar (kontrol alanı para birimi) |
+| `WOG001` | CURR | 15,2 | Dönem 1 tutar (nesne para birimi) |
 
 **İlişkiler**
 
@@ -377,6 +526,17 @@ Birincil maliyet toplamları
 | `WKG014` | CURR | 15,2 | 14. dönem tutarı (kontrol alanı para birimi) |
 | `WKG015` | CURR | 15,2 | 15. dönem tutarı (kontrol alanı para birimi) |
 | `WKG016` | CURR | 15,2 | 16. dönem tutarı (kontrol alanı para birimi) |
+| `BELTP` | NUMC | 1 | Borç türü |
+| `BUDGET_PD` | CHAR | 10 | Bütçe dönemi |
+| `GEBER` | CHAR | 10 | Fon |
+| `GRANT_NBR` | CHAR | 20 | Hibe |
+| `MEF001` | QUAN | 15,3 | Dönem 1 sabit miktar |
+| `MUV001` | CHAR | 1 | Dönem 1 miktar eksik göstergesi |
+| `PAF001` | CURR | 15,2 | Dönem 1 sabit fiyat farkı |
+| `PAG001` | CURR | 15,2 | Dönem 1 toplam fiyat farkı |
+| `TIMESTMP` | DEC | 16 | Kaydın zaman damgası |
+| `WKF001` | CURR | 15,2 | Dönem 1 sabit tutar (kontrol alanı para birimi) |
+| `WOG001` | CURR | 15,2 | Dönem 1 tutar (nesne para birimi) |
 
 **İlişkiler**
 
@@ -469,6 +629,85 @@ Siparişler: iç, üretim, bakım ve diğer siparişlerin ana kaydı
 | `PSPEL` | NUMC | 8 | Bağlı PYP öğesi (iç numara) |
 | `IDAT2` | DATS | 8 | Teknik kapanış tarihi |
 | `OBJNR` | CHAR | 22 | Nesne numarası (durum ve maliyet kayıtlarına bağlar) |
+| `ABGSL` | CHAR | 6 | Sonuç analizi anahtarı |
+| `ABKRS` | CHAR | 2 | Bordro alanı |
+| `ABUKR` | CHAR | 4 | Talep eden şirket kodu |
+| `ADRNRA` | CHAR | 10 | Adres numarası |
+| `AEDAT` | DATS | 8 | Son değişiklik tarihi |
+| `AENAM` | CHAR | 12 | Son değiştiren kullanıcı |
+| `AEZEIT` | TIMS | 6 | Son değişiklik saati |
+| `AKSTL` | CHAR | 10 | Talep eden masraf yeri |
+| `ANFAUFNR` | CHAR | 12 | Talep eden sipariş |
+| `ASTKZ` | CHAR | 1 | İstatistiki sipariş (X) |
+| `ASTNR` | NUMC | 2 | Sipariş durumu |
+| `AUFEX` | CHAR | 20 | Dış sipariş numarası |
+| `AWSLS` | CHAR | 6 | Fark anahtarı |
+| `BEMOT` | CHAR | 2 | Muhasebe göstergesi (garanti, iyi niyet gibi) |
+| `CCKEY` | CHAR | 12 | Maliyet toplayıcı anahtarı |
+| `CLAIM_CONTROL` | CHAR | 1 | Garanti talebi oluşturma göstergesi |
+| `COSTESTNR` | - |  | Maliyet tahmini numarası |
+| `CSTG_VRNT` | CHAR | 4 | Maliyetlendirme varyantı |
+| `CYCLE` | CHAR | 10 | Döngü adı |
+| `ERFZEIT` | TIMS | 6 | Oluşturma saati |
+| `ESTNR` | NUMC | 2 | Ulaşılan sipariş durumu |
+| `FLG_MLTPS` | CHAR | 1 | Siparişte birden çok kalem var (X) |
+| `FUNC_AREA` | CHAR | 16 | Fonksiyonel alan |
+| `IDAT1` | DATS | 8 | Serbest bırakma tarihi |
+| `IDAT3` | DATS | 8 | Kapatma tarihi |
+| `IVPRO` | CHAR | 6 | Yatırım profili |
+| `IZWEK` | CHAR | 2 | Yatırım nedeni |
+| `KALSM` | CHAR | 6 | Fiyatlandırma şeması |
+| `KAPPL` | CHAR | 2 | Uygulama (V: Satış, M: Satınalma) |
+| `KDAUF` | CHAR | 10 | Müşteri siparişi |
+| `KDPOS` | NUMC | 6 | Müşteri siparişi kalemi |
+| `KOSTL` | CHAR | 10 | Masraf yeri |
+| `KSTAR` | CHAR | 10 | Masraf çeşidi |
+| `KSTEMPF` | CHAR | 1 | Üretim maliyet toplayıcısı (X) |
+| `KVEWE` | CHAR | 1 | Koşul tablosu kullanımı (A: Fiyatlandırma) |
+| `LOGSYSTEM` | CHAR | 10 | Mantıksal sistem |
+| `LTEXT` | CHAR | 40 | Uzun ad |
+| `OBJID` | NUMC | 8 | Nesne numarası |
+| `OTYPE` | CHAR | 2 | Nesne türü (O: Organizasyon birimi, S: Pozisyon, C: İş, P: Kişi) |
+| `PDAT1` | DATS | 8 | Planlanan serbest bırakma tarihi |
+| `PDAT2` | DATS | 8 | Planlanan teknik tamamlama tarihi |
+| `PDAT3` | DATS | 8 | Planlanan kapatma tarihi |
+| `PHAS0` | CHAR | 1 | Sipariş oluşturuldu (X) |
+| `PHAS1` | CHAR | 1 | Sipariş serbest bırakıldı (X) |
+| `PHAS2` | CHAR | 1 | Sipariş teknik olarak tamamlandı (X) |
+| `PHAS3` | CHAR | 1 | Sipariş kapatıldı (X) |
+| `PKOSA` | CHAR | 12 | Maliyet nesnesi kontrolü etkin (X) |
+| `PLGKZ` | CHAR | 1 | Plan kalemleri yazılır göstergesi |
+| `PLINT` | CHAR | 1 | Tümleşik planlama etkin (X) |
+| `PROCNR` | NUMC | 12 | Üretim süreci numarası |
+| `PROTY` | CHAR | 4 | Üretim süreci türü |
+| `REFNR` | CHAR | 12 | Referans sipariş |
+| `RSORD` | CHAR | 1 | Onarım (yenileme) siparişi (X) |
+| `SAKNR` | CHAR | 10 | Ana hesap numarası |
+| `SCOPE` | CHAR | 2 | Nesne sınıfı (OCOST: Genel gider, PRODT: Üretim, INVST: Yatırım) |
+| `SDATE` | DATS | 8 | Döngünün başlangıç tarihi |
+| `SEQNR` | NUMC | 3 | Aynı anahtardaki kaydın sırası |
+| `SETNM` | CHAR | 7 | Dağıtım kümesi |
+| `SOWRK` | CHAR | 4 | Siparişin yapıldığı üretim yeri |
+| `STDAT` | DATS | 8 | Son durum değişikliğinin tarihi |
+| `STORT` | CHAR | 10 | Varlığın yeri |
+| `TXJCD` | CHAR | 15 | Vergi yetki alanı kodu |
+| `UMWKZ` | CHAR | 5 | Çevre yatırımı göstergesi |
+| `USER0` | CHAR | 20 | Talep eden kişi |
+| `USER1` | CHAR | 16 | Talep edenin telefonu |
+| `USER2` | CHAR | 20 | Sorumlu kişi |
+| `USER3` | CHAR | 20 | Sorumlunun telefonu |
+| `USER4` | CURR | 11,2 | Tahmini toplam maliyet |
+| `USER5` | DATS | 8 | Talep tarihi |
+| `USER6` | CHAR | 15 | Bölüm |
+| `USER7` | DATS | 8 | İşin başlangıç tarihi |
+| `USER8` | DATS | 8 | İşin bitiş tarihi |
+| `USER9` | CHAR | 1 | İş onayı verildi (X) |
+| `VAPLZ` | CHAR | 8 | Ana iş yeri |
+| `VERAA_USER` | CHAR | 12 | Sorumlunun kullanıcı adı |
+| `VOGRP` | CHAR | 4 | İzin verilmeyen iş işlemleri grubu |
+| `WAWRK` | CHAR | 4 | Ana iş yerinin üretim yeri |
+| `ZSCHL` | CHAR | 6 | Genel gider anahtarı |
+| `ZSCHM` | CHAR | 7 | Faiz hesaplama profili |
 
 **İlişkiler**
 
@@ -497,6 +736,42 @@ Kâr merkezleri
 | `VERAK` | CHAR | 20 | Sorumlu kişi |
 | `KHINR` | CHAR | 12 | Hiyerarşi alanı |
 | `LOCK_IND` | CHAR | 1 | Kilit göstergesi |
+| `ABTEI` | CHAR | 12 | Bölüm |
+| `ANRED` | CHAR | 15 | Hitap (Bay, Bayan, Firma) |
+| `BUKRS` | CHAR | 4 | Şirket kodu |
+| `DATLT` | CHAR | 14 | Veri iletişim hattı numarası |
+| `DRNAM` | CHAR | 4 | Rapor yazıcısı |
+| `ERSDA` | DATS | 8 | Oluşturulma tarihi |
+| `KALSM` | CHAR | 6 | Fiyatlandırma şeması |
+| `KAPPL` | CHAR | 2 | Uygulama (V: Satış, M: Satınalma) |
+| `KVEWE` | CHAR | 1 | Koşul tablosu kullanımı (A: Fiyatlandırma) |
+| `LAND1` | CHAR | 3 | Ülke anahtarı |
+| `LOGSYSTEM` | CHAR | 10 | Mantıksal sistem |
+| `MERKMAL` | CHAR | 6 | Kârlılık analizi özelliği |
+| `NAME1` | CHAR | 35 | Ad / unvan 1 |
+| `NAME2` | CHAR | 35 | Ad / unvan 2 |
+| `NAME3` | CHAR | 35 | Ad 3 |
+| `NAME4` | CHAR | 35 | Ad 4 |
+| `NPRCTR` | CHAR | 10 | Yerine geçen kâr merkezi |
+| `ORT01` | CHAR | 35 | Şehir |
+| `ORT02` | CHAR | 35 | Semt veya ilçe |
+| `PCA_TEMPLATE` | CHAR | 10 | Formül planlama şablonu |
+| `PFACH` | CHAR | 10 | Posta kutusu |
+| `PSTL2` | CHAR | 10 | Posta kutusunun posta kodu |
+| `PSTLZ` | CHAR | 10 | Posta kodu |
+| `REGIO` | CHAR | 3 | Bölge / il kodu |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `STRAS` | CHAR | 35 | Sokak ve kapı numarası |
+| `TELBX` | CHAR | 15 | Telebox numarası |
+| `TELF1` | CHAR | 16 | Telefon |
+| `TELF2` | CHAR | 16 | İkinci telefon numarası |
+| `TELFX` | CHAR | 31 | Faks numarası |
+| `TELTX` | CHAR | 30 | Teleteks numarası |
+| `TELX1` | CHAR | 30 | Teleks numarası |
+| `TXJCD` | CHAR | 15 | Vergi yetki alanı kodu |
+| `USNAM` | CHAR | 12 | Kullanıcı |
+| `VERAK_USER` | CHAR | 12 | Sorumlunun kullanıcı adı |
+| `WAERS` | CUKY | 5 | Para birimi |
 
 ## GLPCA
 
@@ -559,6 +834,30 @@ Kâr merkezi muhasebesi: dönem toplamları
 | `RPMAX` | NUMC | 3 | Dönem bloğu (son dönem) |
 | `RBUKRS` | CHAR | 4 | Şirket kodu |
 | `RPRCTR` | CHAR | 10 | Kâr merkezi |
+| `RFAREA` | CHAR | 16 | Fonksiyonel alan |
+| `KOKRS` | CHAR | 4 | Kontrol alanı |
+| `RACCT` | CHAR | 10 | Ana hesap |
+| `HRKFT` | CHAR | 4 | Maliyet kökeni |
+| `RASSC` | CHAR | 6 | Ticari ortak şirket |
+| `EPRCTR` | CHAR | 10 | Elimine edilen kâr merkezi |
+| `ACTIV` | CHAR | 4 | İş işlemi |
+| `AFABE` | NUMC | 2 | Amortisman alanı |
+| `OCLNT` | NUMC | 3 | Kaynak üst birim (client) |
+| `LOGSYS` | CHAR | 10 | Mantıksal sistem |
+| `SPRCTR` | CHAR | 10 | Karşı kâr merkezi |
+| `VERSA` | CHAR | 3 | Kullanılabilir kapasitenin etkin sürümü |
+| `TSLVT` | CURR | 15,2 | Devreden bakiye (işlem para birimi) |
+| `TSL01` | CURR | 15,2 | 1. dönem toplamı (işlem para birimi) |
+| `HSLVT` | CURR | 15,2 | Devreden bakiye (şirket kodu para birimi) |
+| `HSL01` | CURR | 15,2 | 1. dönem toplamı (şirket kodu para birimi) |
+| `KSLVT` | CURR | 15,2 | Devreden bakiye (global para birimi) |
+| `KSL01` | CURR | 15,2 | 1. dönem toplamı (global para birimi) |
+| `MSLVT` | QUAN | 15,3 | Devreden miktar |
+| `MSL01` | QUAN | 15,3 | Dönem 1 toplam miktar |
+| `STAGR` | CHAR | 6 | İstatistiksel gösterge |
+| `WERKS` | CHAR | 4 | Üretim yeri |
+| `RSCOPE` | CHAR | 2 | Nesne sınıfı |
+| `RMVCT` | CHAR | 3 | Hareket türü (konsolidasyon) |
 
 ## CE1XXXX
 
@@ -581,7 +880,7 @@ Kârlılık analizi: fiili kalemler
 | `BELNR` | CHAR | 10 | Belge numarası |
 | `POSNR` | NUMC | 6 | Kalem numarası |
 | `MANDT` | CLNT | 3 | Üst birim (client) |
-| `HZDAT` | - |  | Kaydın oluşturulma tarihi |
+| `HZDAT` | DATS | 8 | Kaydın oluşturulma tarihi |
 | `USNAM` | CHAR | 12 | Kullanıcı |
 | `GJAHR` | NUMC | 4 | Mali yıl |
 | `PERDE` | NUMC | 3 | Dönem (yıl olmadan) |
@@ -600,17 +899,17 @@ Kârlılık analizi: fiili kalemler
 | `SPART` | CHAR | 2 | Bölüm (sektör) |
 | `PSPNR` | NUMC | 8 | PYP öğesi (iç numara) |
 | `KSTRG` | CHAR | 12 | Maliyet nesnesi |
-| `RBELN` | - |  | Referans belge numarası |
-| `RPOSN` | - |  | Referans belge kalemi |
-| `STO_BELNR` | - |  | İptal edilen belge |
-| `STO_POSNR` | - |  | İptal edilen belge kalemi |
+| `RBELN` | CHAR | 10 | Referans belge numarası |
+| `RPOSN` | CHAR | 6 | Referans belge kalemi |
+| `STO_BELNR` | CHAR | 10 | İptal edilen belge |
+| `STO_POSNR` | CHAR | 6 | İptal edilen belge kalemi |
 | `PRCTR` | CHAR | 10 | Kâr merkezi |
 | `PPRCTR` | CHAR | 10 | Karşı kâr merkezi |
 | `SKOST` | CHAR | 10 | Gönderen masraf yeri |
 | `KSTAR` | CHAR | 10 | Masraf çeşidi |
-| `FRWAE` | - |  | Belge para birimi |
+| `FRWAE` | CUKY | 5 | Belge para birimi |
 | `KURSF` | DEC | 9,5 | Döviz kuru |
-| `REC_WAERS` | - |  | Kaydın para birimi |
+| `REC_WAERS` | CUKY | 5 | Kaydın para birimi |
 | `ABSMG` | QUAN | 15,3 | Satış miktarı |
 | `ERLOS` | CURR | 15,2 | Gelir |
 
@@ -649,7 +948,7 @@ Kârlılık analizi: plan kalemleri
 | `PERDE` | NUMC | 3 | Dönem (yıl olmadan) |
 | `BUKRS` | CHAR | 4 | Şirket kodu |
 | `KOKRS` | CHAR | 4 | Kontrol alanı |
-| `REC_WAERS` | - |  | Kaydın para birimi |
+| `REC_WAERS` | CUKY | 5 | Kaydın para birimi |
 
 **İlişkiler**
 
@@ -679,9 +978,9 @@ Kârlılık analizi: dönem toplamları
 | `PERBL` | NUMC | 3 | Dönem bloğu |
 | `HRKFT` | CHAR | 14 | Maliyet kökeni |
 | `PLIKZ` | CHAR | 1 | Plan / fiili göstergesi (0: Fiili, 1: Plan) |
-| `REC_WAERS` | - |  | Kaydın para birimi |
-| `ABSMG001` | - |  | 1. dönem satış miktarı |
-| `ERLOS001` | - |  | 1. dönem geliri |
+| `REC_WAERS` | CUKY | 5 | Kaydın para birimi |
+| `ABSMG001` | QUAN | 15,3 | 1. dönem satış miktarı |
+| `ERLOS001` | CURR | 15,2 | 1. dönem geliri |
 
 **İlişkiler**
 
@@ -751,6 +1050,19 @@ Kontrol alanları
 | `LMONA` | CHAR | 2 | Mali yıl varyantı |
 | `KHINR` | CHAR | 12 | Standart masraf yeri hiyerarşisi |
 | `PHINR` | CHAR | 12 | Standart kâr merkezi hiyerarşisi |
+| `BLART` | CHAR | 2 | Belge türü |
+| `BPHINR` | CHAR | 12 | Standart iş süreci hiyerarşisi |
+| `CTYP` | CHAR | 4 | Sertifika türü |
+| `DEFPRCTR` | CHAR | 10 | Varsayılan (kukla) kâr merkezi |
+| `ERKRS` | CHAR | 4 | Kârlılık analizi alanı (operating concern) |
+| `FIKRS` | CHAR | 4 | Mali yönetim alanı |
+| `KOKFI` | CHAR | 1 | Şirket kodu ile kontrol alanı atama göstergesi |
+| `KSTAR_FID` | CHAR | 10 | Borç avansları için varsayılan masraf çeşidi |
+| `KSTAR_FIN` | CHAR | 10 | Alacak avansları için varsayılan masraf çeşidi |
+| `LOGSYSTEM` | CHAR | 10 | Mantıksal sistem |
+| `PCACUR` | CUKY | 5 | Kâr merkezi muhasebesinin para birimi |
+| `PCACURTP` | CHAR | 2 | Kâr merkezi muhasebesinin para birimi türü |
+| `PCATRCUR` | CHAR | 1 | Kâr merkezinde işlem para birimi saklanır (X) |
 
 ## TKA02
 
@@ -1034,6 +1346,20 @@ Faaliyet türleri
 | `LEINH` | UNIT | 3 | Faaliyet ölçü birimi |
 | `LATYP` | CHAR | 1 | Faaliyet türü kategorisi |
 | `VKSTA` | CHAR | 10 | Faaliyetin dağıtıldığı ikincil masraf çeşidi |
+| `AUSEH` | UNIT | 3 | Çıktı ölçü birimi |
+| `AUSFK` | DEC | 5,2 | Çıktı çarpanı |
+| `ERSDA` | DATS | 8 | Oluşturulma tarihi |
+| `FIXVO` | CHAR | 1 | Sabit maliyet önceden dağıtılır (X) |
+| `HRKFT` | CHAR | 14 | Maliyet kökeni |
+| `KSTTY` | CHAR | 8 | Faaliyet türünün geçerli olduğu masraf yeri kategorileri |
+| `LATYPI` | CHAR | 1 | Fiili kayıtta faaliyet türü kategorisi |
+| `MANIST` | CHAR | 1 | Fiili miktar elle girilir (X) |
+| `MANPLAN` | CHAR | 1 | Planlanan miktar elle girilir (X) |
+| `SPRKZ` | CHAR | 1 | Faaliyet türü bloke (X) |
+| `TARKZ` | CHAR | 3 | Tarife (fiyat) göstergesi |
+| `TARKZ_I` | CHAR | 3 | Fiili dağıtım fiyatının belirlenme yöntemi |
+| `USNAM` | CHAR | 12 | Kullanıcı |
+| `YRATE` | CHAR | 1 | Yıl içinde ortalama fiyat kullanılır (X) |
 
 **İlişkiler**
 
@@ -1808,6 +2134,27 @@ Mutabakat defteri toplamları (CO ile FI arası)
 | `RPMAX` | NUMC | 3 | Dönem bloğu (son dönem) |
 | `RBUKRS` | CHAR | 4 | Şirket kodu |
 | `RACCT` | CHAR | 10 | Masraf çeşidi |
+| `RHRKFT` | CHAR | 4 | Menşe grubu |
+| `ROBART` | CHAR | 2 | Nesne türü |
+| `RSCOPE` | CHAR | 2 | Nesne sınıfı |
+| `RBUSA` | CHAR | 4 | İş alanı |
+| `RFAREA` | CHAR | 16 | Fonksiyonel alan |
+| `RFUND` | CHAR | 10 | Fon |
+| `RGRANT_NBR` | CHAR | 20 | Hibe |
+| `SBUSA` | CHAR | 4 | Karşı iş alanı |
+| `VRGNG` | CHAR | 4 | İşlem (iş hareketi) |
+| `KOKRS` | CHAR | 4 | Kontrol alanı |
+| `OCLNT` | NUMC | 3 | Kaynak üst birim (client) |
+| `WRTTP` | CHAR | 2 | Değer türü (04: Fiili, 11: İstatistiksel fiili) |
+| `ACTIV` | CHAR | 4 | Mutabakat defteri kayıt türü |
+| `TSLVT` | CURR | 17,2 | Devreden bakiye (işlem para birimi) |
+| `TSL01` | CURR | 17,2 | 1. dönem toplamı (işlem para birimi) |
+| `HSLVT` | CURR | 17,2 | Devreden bakiye (şirket kodu para birimi) |
+| `HSL01` | CURR | 17,2 | 1. dönem toplamı (şirket kodu para birimi) |
+| `KSLVT` | CURR | 17,2 | Devreden bakiye (global para birimi) |
+| `KSL01` | CURR | 17,2 | 1. dönem toplamı (global para birimi) |
+| `MSLVT` | QUAN | 15,3 | Devreden miktar |
+| `MSL01` | QUAN | 15,3 | Dönem 1 toplam miktar |
 
 ## COKA
 
@@ -1870,6 +2217,7 @@ Birincil maliyet planlama bilgileri
 | `PARGB` | CHAR | 4 | Karşı iş alanı |
 | `BEKNZ` | CHAR | 1 | Borç/alacak göstergesi |
 | `TWAER` | CUKY | 5 | İşlem para birimi |
+| `KALNR` | NUMC | 12 | Maliyet tahmini numarası |
 
 ## COKS
 
@@ -1894,6 +2242,7 @@ Birincil maliyet planlama bilgileri
 | `USPOB` | CHAR | 22 | Kaynak nesne |
 | `BEKNZ` | CHAR | 1 | Borç/alacak göstergesi |
 | `TWAER` | CUKY | 5 | İşlem para birimi |
+| `KALNR` | NUMC | 12 | Maliyet tahmini numarası |
 
 ## COOI
 
@@ -1919,6 +2268,43 @@ Taahhüt kalemleri (açık talep ve siparişler)
 | `RFORG` | CHAR | 10 | Referans organizasyon birimleri |
 | `RFTYP` | CHAR | 5 | Referans işlem |
 | `RFSYS` | CHAR | 10 | Kaynak belgenin mantıksal sistemi |
+| `VRGNG` | CHAR | 4 | İşlem (iş hareketi) |
+| `GJAHR` | NUMC | 4 | Mali yıl |
+| `WRTTP` | CHAR | 2 | Değer türü (04: Fiili, 11: İstatistiksel fiili) |
+| `VERSN` | CHAR | 3 | Sürüm |
+| `SAKTO` | CHAR | 10 | Ana hesap |
+| `VBUND` | CHAR | 6 | Ticari ortak şirket |
+| `PARGB` | CHAR | 4 | Karşı iş alanı |
+| `BEKNZ` | CHAR | 1 | Borç/alacak göstergesi |
+| `TWAER` | CUKY | 5 | İşlem para birimi |
+| `UNAME` | CHAR | 12 | Son değiştiren kullanıcı |
+| `BLDAT` | DATS | 8 | Belge tarihi |
+| `BUDAT` | DATS | 8 | Kayıt tarihi |
+| `PERIO` | NUMC | 3 | Dönem |
+| `BUKRS` | CHAR | 4 | Şirket kodu |
+| `KOKRS` | CHAR | 4 | Kontrol alanı |
+| `MATNR` | CHAR | 18 | Malzeme numarası |
+| `MATKL` | CHAR | 9 | Mal grubu |
+| `SGTXT` | CHAR | 50 | Kalem metni |
+| `GESMNG` | QUAN | 15,3 | Planlanan toplam miktar |
+| `MEINH` | UNIT | 3 | Alternatif ölçü birimi |
+| `MEGBTR` | QUAN | 15,3 | Toplam miktar |
+| `MBGBTR` | QUAN | 15,3 | Miktar |
+| `MEINB` | UNIT | 3 | Kaydedilen ölçü birimi |
+| `WKURS` | DEC | 9,5 | Kur |
+| `ORGWTH` | CURR | 15,2 | Planlanan tutar (yerel para birimi) |
+| `WHGBTR` | CURR | 15,2 | Kalan taahhüt (yerel para birimi) |
+| `ORGWTK` | CURR | 15,2 | Planlanan tutar (kontrol alanı para birimi) |
+| `WKGBTR` | CURR | 15,2 | Kontrol alanı para biriminde tutar |
+| `ORGWTT` | CURR | 15,2 | Planlanan tutar (işlem para birimi) |
+| `WTGBTR` | CURR | 15,2 | İşlem para biriminde tutar |
+| `ORGWTO` | CURR | 15,2 | Planlanan tutar (nesne para birimi) |
+| `WOGBTR` | CURR | 15,2 | Nesne para biriminde tutar |
+| `ORGWTL` | CURR | 15,2 | Planlanan tutar (defter para birimi) |
+| `WLGBTR` | CURR | 15,2 | Kalan taahhüt (defter para birimi) |
+| `LOEKZ` | CHAR | 1 | Silme göstergesi |
+| `DABRZ` | DATS | 8 | Mutabakat referans tarihi (alıcı) |
+| `TIMESTMP` | DEC | 16 | Kaydın zaman damgası |
 
 **İlişkiler**
 
@@ -1951,6 +2337,12 @@ Fark ve sonuç analizi toplamları
 | `AWKUS` | CHAR | 1 | Fark türü (fazla veya eksik maliyet) |
 | `TWAER` | CUKY | 5 | İşlem para birimi |
 | `PERBL` | NUMC | 3 | Dönem bloğu |
+| `WTG001` | CURR | 15,2 | 1. dönem toplamı (işlem para birimi) |
+| `WOG001` | CURR | 15,2 | Dönem 1 tutar (nesne para birimi) |
+| `WKG001` | CURR | 15,2 | 1. dönem toplamı (kontrol alanı para birimi) |
+| `WKF001` | CURR | 15,2 | Dönem 1 sabit tutar (kontrol alanı para birimi) |
+| `MEINH` | UNIT | 3 | Alternatif ölçü birimi |
+| `MEG001` | QUAN | 15,3 | 1. dönem toplam miktarı |
 
 ## COSL
 
@@ -2207,6 +2599,7 @@ Kontrol alanının yıla bağlı ayarları
 | `ERGBR` | CHAR | 1 | Kârlılık analizi etkinlik göstergesi |
 | `COABC` | CHAR | 1 | Faaliyet tabanlı maliyetleme etkinlik göstergesi |
 | `PCTRP` | CHAR | 1 | Kâr merkezi muhasebesi etkinlik göstergesi |
+| `KAEIN` | CHAR | 1 | Müşteri siparişleri kârlılık analizine aktarılır (X) |
 
 ## CSKR
 
@@ -2229,6 +2622,8 @@ Kaynak kartları (kaynak planlama)
 | `MATNR` | CHAR | 18 | Malzeme numarası |
 | `USNAM` | CHAR | 12 | Kullanıcı |
 | `ERFDT` | DATS | 8 | Kayıt tarihi |
+| `EKORG` | CHAR | 4 | Satınalma organizasyonu |
+| `INFNR` | CHAR | 10 | Bilgi kaydı numarası |
 
 **İlişkiler**
 
@@ -2253,6 +2648,9 @@ Kontrol nesnesinin ek boyutları
 | `MATNR` | CHAR | 18 | Malzeme numarası |
 | `HKGRP` | CHAR | 4 | Menşe grubu |
 | `PCVER` | CHAR | 14 | Üretim süreci |
+| `CBART` | CHAR | 2 | İş süreci özelliği |
+| `BEMOT` | CHAR | 2 | Muhasebe göstergesi (garanti, iyi niyet gibi) |
+| `PERNR` | NUMC | 8 | Personel numarası |
 
 **İlişkiler**
 
@@ -2283,6 +2681,10 @@ Kontrol işlemlerinin hata günlüğü
 | `OBJECT` | CHAR | 100 | Nesne |
 | `DATUM` | DATS | 8 | Tarih |
 | `UZEIT` | TIMS | 6 | Saat |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `KOKRS` | CHAR | 4 | Kontrol alanı |
+| `WERKS` | CHAR | 4 | Üretim yeri |
+| `LOGSYS` | CHAR | 32 | Mantıksal sistem |
 
 ## KANZ
 
@@ -2334,3 +2736,542 @@ Siparişlerin nesne numarası dizini
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `AUFNR` | [`AUFK`](#aufk) | AUFNR eşit |
+
+## CKPH
+
+Maliyet nesnesi ana kaydı
+
+**Birincil anahtar:** `MANDT`, `KSTRG`, `DATBI`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `KSTRG` | CHAR | 12 | Maliyet nesnesi |
+| `DATBI` | DATS | 8 | Geçerlilik bitişi |
+| `DATAB` | DATS | 8 | Geçerlilik başlangıcı |
+| `KOKRS` | CHAR | 4 | Kontrol alanı |
+| `BUKRS` | CHAR | 4 | Şirket kodu |
+| `WERKS` | CHAR | 4 | Üretim yeri |
+| `GSBER` | CHAR | 4 | İş alanı |
+| `FUNC_AREA` | CHAR | 16 | Fonksiyonel alan |
+| `OBJNR` | CHAR | 22 | Nesne numarası (durum ve maliyet kayıtlarına bağlar) |
+| `UEKTR` | CHAR | 12 | Üst maliyet nesnesi |
+| `KTRTY` | NUMC | 2 | Maliyet nesnesi türü |
+| `VAKTR` | CHAR | 20 | Maliyet nesnesinin sorumlusu |
+| `LTEXT` | CHAR | 1 | Uzun ad |
+| `ERNAM` | CHAR | 12 | Kaydı oluşturan kullanıcı |
+| `ERDAT` | DATS | 8 | Oluşturulma tarihi |
+| `AENAM` | CHAR | 12 | Son değiştiren kullanıcı |
+| `AEDAT` | DATS | 8 | Son değişiklik tarihi |
+| `KSTAT` | NUMC | 2 | Maliyet nesnesinin durumu |
+| `STDAT` | DATS | 8 | Son durum değişikliğinin tarihi |
+| `LOEKZ` | CHAR | 1 | Silme göstergesi |
+| `KVEWE` | CHAR | 1 | Koşul tablosu kullanımı (A: Fiyatlandırma) |
+| `KAPPL` | CHAR | 2 | Uygulama (V: Satış, M: Satınalma) |
+| `KALSM` | CHAR | 6 | Fiyatlandırma şeması |
+| `AWSLS` | CHAR | 6 | Fark anahtarı |
+| `PRCTR` | CHAR | 10 | Kâr merkezi |
+| `KALNR` | NUMC | 12 | Maliyet tahmini numarası |
+| `KLVAR` | CHAR | 4 | Maliyetleme varyantı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `PRCTR` | [`CEPC`](#cepc) | PRCTR eşit |
+
+## CKPHT
+
+Maliyet nesnesi adları
+
+**Birincil anahtar:** `MANDT`, `KSTRG`, `DATBI`, `SPRAS`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `KSTRG` | CHAR | 12 | Maliyet nesnesi |
+| `DATBI` | DATS | 8 | Geçerlilik bitişi |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `KTEXT` | CHAR | 40 | Kısa ad |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KSTRG`, `DATBI` | [`CKPH`](#ckph) | Alanların hepsi eşit |
+
+## CKPE
+
+Maliyet nesnesi hiyerarşisi atamaları
+
+**Birincil anahtar:** `MANDT`, `KSTRG`, `DATBI`, `POSNR`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `KSTRG` | CHAR | 12 | Maliyet nesnesi |
+| `DATBI` | DATS | 8 | Geçerlilik bitişi |
+| `POSNR` | NUMC | 4 | Kalem numarası |
+| `WERKS` | CHAR | 4 | Üretim yeri |
+| `MATNR` | CHAR | 18 | Malzeme numarası |
+| `VERSN` | CHAR | 4 | Sürüm |
+| `PLNAL` | CHAR | 2 | Grup sayacı |
+| `ARBPL` | CHAR | 8 | İş yeri |
+| `AUFNR` | CHAR | 12 | Sipariş numarası (iç, üretim veya bakım) |
+| `SAUFN` | CHAR | 12 | Seri üretim başlık numarası |
+| `PSPNR` | NUMC | 8 | PYP öğesi (iç numara) |
+| `PLNNR` | CHAR | 8 | İş planı grubu |
+| `PROCNR` | NUMC | 12 | Üretim süreci numarası |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `AUFNR` | [`AUFK`](#aufk) | AUFNR eşit |
+| `PSPNR` | [`PRPS`](12-proje.md#prps) | PSPNR eşit |
+
+## CSKV
+
+Kaynak (planlama) adları
+
+**Birincil anahtar:** `MANDT`, `SPRAS`, `KOKRS`, `RESRC`, `DATBI`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `KOKRS` | CHAR | 4 | Kontrol alanı |
+| `RESRC` | CHAR | 10 | Kaynak |
+| `DATBI` | DATS | 8 | Geçerlilik bitişi |
+| `KTEXT` | CHAR | 20 | Kısa ad |
+| `LTEXT` | CHAR | 40 | Uzun ad |
+| `MCTXT` | CHAR | 20 | Arama metni (büyük harf) |
+
+## CBAR
+
+İş süreci türleri
+
+**Birincil anahtar:** `MANDT`, `CBART`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `CBART` | CHAR | 2 | İş süreci türü |
+
+## CBART
+
+İş süreci türü adları
+
+**Birincil anahtar:** `MANDT`, `LANGU`, `CBART`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `LANGU` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `CBART` | CHAR | 2 | İş süreci türü |
+| `TXT` | CHAR | 20 | Tanım |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `CBART` | [`CBAR`](#cbar) | CBART eşit |
+
+## COEPD
+
+Hesaplaştırılan kalemler (değerlemesiz)
+
+**Birincil anahtar:** `MANDT`, `KOKRS`, `BELNR`, `BUZEI`, `ABWNR`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `KOKRS` | CHAR | 4 | Kontrol alanı |
+| `BELNR` | CHAR | 10 | Belge numarası |
+| `BUZEI` | NUMC | 3 | Belge içindeki kalem numarası |
+| `ABWNR` | NUMC | 2 | Hesaplaşma çalışması numarası |
+| `BUREG` | NUMC | 3 | Dağıtım kuralı grubu |
+| `ABWST` | CHAR | 2 | Kalemin aktarım veya hesaplaşma durumu |
+| `ABWDA` | DATS | 8 | Hesaplaşmanın kayıt tarihi |
+| `WTGBTA` | CURR | 15,2 | Hesaplaştırılan tutar (işlem para birimi) |
+| `WOGBTA` | CURR | 15,2 | Hesaplaştırılan tutar (nesne para birimi) |
+| `WKGBTA` | CURR | 15,2 | Hesaplaştırılan tutar (kontrol alanı para birimi) |
+| `WKFBTA` | CURR | 15,2 | Hesaplaştırılan sabit tutar (kontrol alanı para birimi) |
+| `OBJNR` | CHAR | 22 | Nesne numarası (durum ve maliyet kayıtlarına bağlar) |
+| `URZUO` | CHAR | 3 | Bağlantının sıra anahtarı |
+| `XSTOR` | CHAR | 1 | Ters kayıt göstergesi |
+
+## COEPBR
+
+Hesaplaştırılan kalemler (değerlenmiş)
+
+**Birincil anahtar:** `MANDT`, `KOKRS`, `BELNR`, `BUZEI`, `ABWNR`, `AFABE`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `KOKRS` | CHAR | 4 | Kontrol alanı |
+| `BELNR` | CHAR | 10 | Belge numarası |
+| `BUZEI` | NUMC | 3 | Belge içindeki kalem numarası |
+| `ABWNR` | NUMC | 2 | Hesaplaşma çalışması numarası |
+| `AFABE` | NUMC | 2 | Amortisman alanı |
+| `ANBTR` | CURR | 13,2 | Kaydedilen tutar |
+| `OBJNR` | CHAR | 22 | Nesne numarası (durum ve maliyet kayıtlarına bağlar) |
+
+## COEPT
+
+Fiyat kalemleri (dönem)
+
+**Birincil anahtar:** `MANDT`, `KOKRS`, `BELNR`, `BUZEI`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `KOKRS` | CHAR | 4 | Kontrol alanı |
+| `BELNR` | CHAR | 10 | Belge numarası |
+| `BUZEI` | NUMC | 3 | Belge içindeki kalem numarası |
+| `PERIO` | NUMC | 3 | Dönem |
+| `TKGBTR` | CURR | 11,2 | Birim başına toplam fiyat (kontrol alanı para birimi) |
+| `TKFBTR` | CURR | 11,2 | Birim başına sabit fiyat (kontrol alanı para birimi) |
+| `TKEBTR` | NUMC | 5 | Fiyat birimi |
+| `LEDNR` | CHAR | 2 | Defter |
+| `OBJNR` | CHAR | 22 | Nesne numarası (durum ve maliyet kayıtlarına bağlar) |
+| `GJAHR` | NUMC | 4 | Mali yıl |
+| `WRTTP` | CHAR | 2 | Değer türü (04: Fiili, 11: İstatistiksel fiili) |
+| `VERSN` | CHAR | 3 | Sürüm |
+| `TARKZ` | CHAR | 3 | Tarife (fiyat) göstergesi |
+| `VRGNG` | CHAR | 4 | İşlem (iş hareketi) |
+| `SGTXT` | CHAR | 50 | Kalem metni |
+| `REFBZ` | NUMC | 3 | Referans belgenin kalemi |
+| `ZLENR` | NUMC | 3 | Kaynak belgenin kalemi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KOKRS`, `BELNR`, `BUZEI` | [`COEP`](#coep) | Alanların hepsi eşit |
+
+## COEJT
+
+Fiyat kalemleri (mali yıl)
+
+**Birincil anahtar:** `MANDT`, `KOKRS`, `BELNR`, `BUZEI`, `PERBL`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `KOKRS` | CHAR | 4 | Kontrol alanı |
+| `BELNR` | CHAR | 10 | Belge numarası |
+| `BUZEI` | NUMC | 3 | Belge içindeki kalem numarası |
+| `PERBL` | NUMC | 3 | Dönem bloğu |
+| `TKG001` | CURR | 11,2 | 1. dönem toplam fiyatı |
+| `TKF001` | CURR | 11,2 | 1. dönem fiyatının sabit kısmı |
+| `TKE001` | NUMC | 5 | Dönem 1 fiyat birimi |
+| `TOG001` | CURR | 11,2 | Dönem 1 toplam fiyat (nesne para birimi) |
+| `TOF001` | CURR | 11,2 | Dönem 1 sabit fiyat (nesne para birimi) |
+| `LEDNR` | CHAR | 2 | Defter |
+| `OBJNR` | CHAR | 22 | Nesne numarası (durum ve maliyet kayıtlarına bağlar) |
+| `GJAHR` | NUMC | 4 | Mali yıl |
+| `WRTTP` | CHAR | 2 | Değer türü (04: Fiili, 11: İstatistiksel fiili) |
+| `VERSN` | CHAR | 3 | Sürüm |
+| `TARKZ` | CHAR | 3 | Tarife (fiyat) göstergesi |
+| `VRGNG` | CHAR | 4 | İşlem (iş hareketi) |
+| `SGTXT` | CHAR | 50 | Kalem metni |
+| `REFBZ` | NUMC | 3 | Referans belgenin kalemi |
+| `ZLENR` | NUMC | 3 | Kaynak belgenin kalemi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KOKRS`, `BELNR`, `BUZEI`, `PERBL` | [`COEJ`](#coej) | Alanların hepsi eşit |
+
+## COSBD
+
+Hesaplaştırılan sapma ve tahakkuk toplamları
+
+**Birincil anahtar:** `MANDT`, `LEDNR`, `OBJNR`, `GJAHR`, `WRTTP`, `VERSN`, `ABKAT`, `KSTAR`, `HRKFT`, `VRGNG`, `PAROB`, `BEKNZ`, `AWKUS`, `TWAER`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `LEDNR` | CHAR | 2 | Defter |
+| `OBJNR` | CHAR | 22 | Nesne numarası (durum ve maliyet kayıtlarına bağlar) |
+| `GJAHR` | NUMC | 4 | Mali yıl |
+| `WRTTP` | CHAR | 2 | Değer türü (04: Fiili, 11: İstatistiksel fiili) |
+| `VERSN` | CHAR | 3 | Sürüm |
+| `ABKAT` | NUMC | 2 | Fark kategorisi |
+| `KSTAR` | CHAR | 10 | Masraf çeşidi |
+| `HRKFT` | CHAR | 14 | Maliyet kökeni |
+| `VRGNG` | CHAR | 4 | İşlem (iş hareketi) |
+| `PAROB` | CHAR | 22 | Karşı nesne |
+| `BEKNZ` | CHAR | 1 | Borç/alacak göstergesi |
+| `AWKUS` | CHAR | 1 | Fark türü (fazla veya eksik maliyet) |
+| `TWAER` | CUKY | 5 | İşlem para birimi |
+| `WTGABG` | CURR | 15,2 | Hesaplaştırılan tutar (işlem para birimi) |
+| `WOGABG` | CURR | 15,2 | Hesaplaştırılan tutar (nesne para birimi) |
+| `WKGABG` | CURR | 15,2 | Hesaplaştırılan tutar (kontrol alanı para birimi) |
+| `MEINH` | UNIT | 3 | Alternatif ölçü birimi |
+
+## COSLD
+
+Hesaplaştırılan faaliyet türü toplamları
+
+**Birincil anahtar:** `MANDT`, `LEDNR`, `OBJNR`, `GJAHR`, `WRTTP`, `VERSN`, `VRGNG`, `PERBL`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `LEDNR` | CHAR | 2 | Defter |
+| `OBJNR` | CHAR | 22 | Nesne numarası (durum ve maliyet kayıtlarına bağlar) |
+| `GJAHR` | NUMC | 4 | Mali yıl |
+| `WRTTP` | CHAR | 2 | Değer türü (04: Fiili, 11: İstatistiksel fiili) |
+| `VERSN` | CHAR | 3 | Sürüm |
+| `VRGNG` | CHAR | 4 | İşlem (iş hareketi) |
+| `PERBL` | NUMC | 3 | Dönem bloğu |
+| `MEINH` | UNIT | 3 | Alternatif ölçü birimi |
+| `LSTABG` | QUAN | 15,3 | Hesaplaştırılan faaliyet miktarı |
+
+## COSPD
+
+Hesaplaştırılan birincil maliyet toplamları
+
+**Birincil anahtar:** `MANDT`, `LEDNR`, `OBJNR`, `GJAHR`, `WRTTP`, `VERSN`, `KSTAR`, `HRKFT`, `VRGNG`, `VBUND`, `PARGB`, `BEKNZ`, `TWAER`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `LEDNR` | CHAR | 2 | Defter |
+| `OBJNR` | CHAR | 22 | Nesne numarası (durum ve maliyet kayıtlarına bağlar) |
+| `GJAHR` | NUMC | 4 | Mali yıl |
+| `WRTTP` | CHAR | 2 | Değer türü (04: Fiili, 11: İstatistiksel fiili) |
+| `VERSN` | CHAR | 3 | Sürüm |
+| `KSTAR` | CHAR | 10 | Masraf çeşidi |
+| `HRKFT` | CHAR | 14 | Maliyet kökeni |
+| `VRGNG` | CHAR | 4 | İşlem (iş hareketi) |
+| `VBUND` | CHAR | 6 | Ticari ortak şirket |
+| `PARGB` | CHAR | 4 | Karşı iş alanı |
+| `BEKNZ` | CHAR | 1 | Borç/alacak göstergesi |
+| `TWAER` | CUKY | 5 | İşlem para birimi |
+| `MEINH` | UNIT | 3 | Alternatif ölçü birimi |
+| `WTGABG` | CURR | 15,2 | Hesaplaştırılan tutar (işlem para birimi) |
+| `WOGABG` | CURR | 15,2 | Hesaplaştırılan tutar (nesne para birimi) |
+| `WKGABG` | CURR | 15,2 | Hesaplaştırılan tutar (kontrol alanı para birimi) |
+
+## COSSD
+
+Hesaplaştırılan ikincil maliyet toplamları
+
+**Birincil anahtar:** `MANDT`, `LEDNR`, `OBJNR`, `GJAHR`, `WRTTP`, `VERSN`, `KSTAR`, `HRKFT`, `VRGNG`, `PAROB`, `USPOB`, `BEKNZ`, `TWAER`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `LEDNR` | CHAR | 2 | Defter |
+| `OBJNR` | CHAR | 22 | Nesne numarası (durum ve maliyet kayıtlarına bağlar) |
+| `GJAHR` | NUMC | 4 | Mali yıl |
+| `WRTTP` | CHAR | 2 | Değer türü (04: Fiili, 11: İstatistiksel fiili) |
+| `VERSN` | CHAR | 3 | Sürüm |
+| `KSTAR` | CHAR | 10 | Masraf çeşidi |
+| `HRKFT` | CHAR | 14 | Maliyet kökeni |
+| `VRGNG` | CHAR | 4 | İşlem (iş hareketi) |
+| `PAROB` | CHAR | 22 | Karşı nesne |
+| `USPOB` | CHAR | 22 | Kaynak nesne |
+| `BEKNZ` | CHAR | 1 | Borç/alacak göstergesi |
+| `TWAER` | CUKY | 5 | İşlem para birimi |
+| `MEINH` | UNIT | 3 | Alternatif ölçü birimi |
+| `WTGABG` | CURR | 15,2 | Hesaplaştırılan tutar (işlem para birimi) |
+| `WOGABG` | CURR | 15,2 | Hesaplaştırılan tutar (nesne para birimi) |
+| `WKGABG` | CURR | 15,2 | Hesaplaştırılan tutar (kontrol alanı para birimi) |
+
+## COKR
+
+İstatistiki göstergelerin kontrol verisi
+
+**Birincil anahtar:** `MANDT`, `LEDNR`, `OBJNR`, `GJAHR`, `WRTTP`, `VERSN`, `STAGR`, `HRKFT`, `VRGNG`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `LEDNR` | CHAR | 2 | Defter |
+| `OBJNR` | CHAR | 22 | Nesne numarası (durum ve maliyet kayıtlarına bağlar) |
+| `GJAHR` | NUMC | 4 | Mali yıl |
+| `WRTTP` | CHAR | 2 | Değer türü (04: Fiili, 11: İstatistiksel fiili) |
+| `VERSN` | CHAR | 3 | Sürüm |
+| `STAGR` | CHAR | 6 | İstatistiksel gösterge |
+| `HRKFT` | CHAR | 14 | Maliyet kökeni |
+| `VRGNG` | CHAR | 4 | İşlem (iş hareketi) |
+| `KALNR` | NUMC | 12 | Maliyet tahmini numarası |
+| `VARIANTE` | CHAR | 10 | Lojistik bilgi sistemi karakteristikleri |
+
+## COFIP
+
+Mutabakat defteri plan kalemleri
+
+**Birincil anahtar:** `RCLNT`, `GL_SIRID`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `RCLNT` | CLNT | 3 | Üst birim (client) |
+| `GL_SIRID` | CHAR | 18 | Kaydın iç numarası |
+| `RLDNR` | CHAR | 2 | Defter |
+| `RRCTY` | CHAR | 1 | Kayıt türü (0: Fiili) |
+| `RVERS` | CHAR | 3 | Sürüm (001: Fiili) |
+| `RYEAR` | NUMC | 4 | Defterin mali yılı |
+| `RTCUR` | CUKY | 5 | İşlem para birimi |
+| `RUNIT` | UNIT | 3 | Miktarın ölçü birimi |
+| `DRCRK` | CHAR | 1 | Borç/alacak göstergesi (S: Borç, H: Alacak) |
+| `RPMAX` | NUMC | 3 | Dönem bloğu (son dönem) |
+| `DOCCT` | CHAR | 1 | Belge türü (defter) |
+| `DOCNR` | CHAR | 10 | Defter belgesi numarası |
+| `DOCLN` | CHAR | 3 | Belge satırı |
+| `RBUKRS` | CHAR | 4 | Şirket kodu |
+| `RACCT` | CHAR | 10 | Ana hesap |
+| `RHRKFT` | CHAR | 4 | Menşe grubu |
+| `ROBART` | CHAR | 2 | Nesne türü |
+| `RSCOPE` | CHAR | 2 | Nesne sınıfı |
+| `RBUSA` | CHAR | 4 | İş alanı |
+| `RFAREA` | CHAR | 16 | Fonksiyonel alan |
+| `RFUND` | CHAR | 10 | Fon |
+| `RGRANT_NBR` | CHAR | 20 | Hibe |
+| `SBUSA` | CHAR | 4 | Karşı iş alanı |
+| `VRGNG` | CHAR | 4 | İşlem (iş hareketi) |
+| `KOKRS` | CHAR | 4 | Kontrol alanı |
+| `OCLNT` | NUMC | 3 | Kaynak üst birim (client) |
+| `WRTTP` | CHAR | 2 | Değer türü (04: Fiili, 11: İstatistiksel fiili) |
+| `TSLVT` | CURR | 17,2 | Devreden bakiye (işlem para birimi) |
+| `TSL01` | CURR | 17,2 | 1. dönem toplamı (işlem para birimi) |
+| `HSLVT` | CURR | 17,2 | Devreden bakiye (şirket kodu para birimi) |
+| `HSL01` | CURR | 17,2 | 1. dönem toplamı (şirket kodu para birimi) |
+| `KSLVT` | CURR | 17,2 | Devreden bakiye (global para birimi) |
+| `KSL01` | CURR | 17,2 | 1. dönem toplamı (global para birimi) |
+| `MSLVT` | QUAN | 15,3 | Devreden miktar |
+| `MSL01` | QUAN | 15,3 | Dönem 1 toplam miktar |
+| `SGTXT` | CHAR | 50 | Kalem metni |
+| `AUTOM` | CHAR | 1 | Otomatik kayıt satırı (X) |
+| `DOCTY` | CHAR | 2 | Belge türü |
+| `ACTIV` | CHAR | 4 | Mutabakat defteri kayıt türü |
+| `BUDAT` | DATS | 8 | Kayıt tarihi |
+| `WSDAT` | DATS | 8 | Değerleme (kur) tarihi |
+| `REFDOCNR` | CHAR | 10 | Kaynak belge numarası |
+| `REFRYEAR` | NUMC | 4 | Referans belgenin mali yılı |
+| `REFDOCLN` | NUMC | 3 | Referans belgenin satırı |
+| `REFDOCCT` | CHAR | 1 | Referans belgenin türü |
+| `REFACTIV` | CHAR | 4 | Referans iş işlemi |
+| `CPUDT` | DATS | 8 | Sisteme giriş tarihi |
+| `CPUTM` | TIMS | 6 | Sisteme giriş saati |
+| `USNAM` | CHAR | 12 | Kullanıcı |
+| `AWTYP` | CHAR | 5 | Referans işlem (belgeyi oluşturan işlem türü) |
+| `AWORG` | CHAR | 10 | Referans organizasyon birimleri |
+| `LOGSYS` | CHAR | 10 | Mantıksal sistem |
+| `GRANT_NBR` | CHAR | 20 | Hibe |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `GRANT_NBR` | [`GMGR`](22-butce-fon.md#gmgr) | GRANT_NBR eşit |
+
+## AUAI
+
+Hesaplaşma tutarları, amortisman alanı bazında
+
+**Birincil anahtar:** `MANDT`, `BELNR`, `LFDNR`, `AFABE`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `BELNR` | CHAR | 10 | Belge numarası |
+| `LFDNR` | NUMC | 5 | Sıra numarası |
+| `AFABE` | NUMC | 2 | Amortisman alanı |
+| `ANBTR` | CURR | 13,2 | Hareket tutarı |
+
+## AUAT
+
+Hesaplaşma belgesi toplamları
+
+> Küme tablosudur: satırları fiziksel bir küme tablosunun içinde sıkıştırılmış durur. Doğrudan SQL ile okunamaz; ABAP Open SQL, SE16 veya RFC kullanın.
+
+**Birincil anahtar:** `MANDT`, `BELNR`, `PERIO`, `LFDNR`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `BELNR` | CHAR | 10 | Belge numarası |
+| `PERIO` | NUMC | 3 | Dönem |
+| `LFDNR` | NUMC | 5 | Sıra numarası |
+| `VRGNG` | CHAR | 4 | İşlem (iş hareketi) |
+| `PERBZ` | CHAR | 3 | Kapatma türü (dönemsel, tam gibi) |
+| `PLFNR` | NUMC | 4 | Birincil tayinin sıra numarası |
+| `SLFNR` | NUMC | 4 | İkincil tayinin sıra numarası |
+| `KSTAR` | CHAR | 10 | Masraf çeşidi |
+| `TWAER` | CUKY | 5 | İşlem para birimi |
+| `MEINH` | UNIT | 3 | Alternatif ölçü birimi |
+| `KLFNR` | NUMC | 5 | Anahtarın sıra numarası |
+| `BELTP` | NUMC | 1 | Borç türü |
+| `WTGBTR` | CURR | 15,2 | İşlem para biriminde tutar |
+| `WOGBTR` | CURR | 15,2 | Nesne para biriminde tutar |
+| `WKGBTR` | CURR | 15,2 | Kontrol alanı para biriminde tutar |
+| `WKFBTR` | CURR | 15,2 | Kontrol alanı para biriminde sabit tutar |
+| `PAGBTR` | CURR | 15,2 | Toplam fiyat farkı |
+| `PAFBTR` | CURR | 15,2 | Sabit fiyat farkı |
+| `MEGBTR` | QUAN | 15,3 | Toplam miktar |
+| `MEFBTR` | QUAN | 15,3 | Sabit miktar |
+
+## AUAY
+
+Hesaplaşma belgesi toplam anahtarları
+
+> Küme tablosudur: satırları fiziksel bir küme tablosunun içinde sıkıştırılmış durur. Doğrudan SQL ile okunamaz; ABAP Open SQL, SE16 veya RFC kullanın.
+
+**Birincil anahtar:** `MANDT`, `BELNR`, `LFDNR`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `BELNR` | CHAR | 10 | Belge numarası |
+| `LFDNR` | NUMC | 5 | Sıra numarası |
+| `DATEI` | CHAR | 10 | Anahtarın hangi yapıya göre çözüleceği |
+| `KEY01` | CHAR | 120 | Dağıtım anahtarının içeriği, bölüm 1 |

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>RBCO tablosu: Satıcı faturası hesap tayini | SAP R/3 (ECC)</title>
-<meta name="description" content="SAP R/3 (ECC) RBCO tablosu: Satıcı faturası hesap tayini. 9 alanın Türkçe açıklaması ve tipi: MANDT, BELNR, GJAHR, BUZEI, COBL_NR, KOSTL.">
+<meta name="description" content="SAP R/3 (ECC) RBCO tablosu: Satıcı faturası hesap tayini. 65 alanın Türkçe açıklaması ve tipi: MANDT, BELNR, GJAHR, BUZEI, COBL_NR, KOSTL.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/RBCO.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -27,6 +27,62 @@
 <tr><td><code>AUFNR</code></td><td>Sipariş numarası (iç, üretim veya bakım)</td><td>CHAR (12)</td></tr>
 <tr><td><code>WRBTR</code></td><td>Belge para biriminde tutar (işaretsiz)</td><td>CURR (13,2)</td></tr>
 <tr><td><code>MENGE</code></td><td>Miktar</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ABPER</code></td><td>Hesaplaşma dönemi</td><td>NUMC (6)</td></tr>
+<tr><td><code>ANLN1</code></td><td>Ana varlık numarası</td><td>CHAR (12)</td></tr>
+<tr><td><code>ANLN2</code></td><td>Varlık alt numarası</td><td>CHAR (4)</td></tr>
+<tr><td><code>APLZL</code></td><td>Operasyon sayacı</td><td>NUMC (8)</td></tr>
+<tr><td><code>AUFPL</code></td><td>Siparişteki operasyon planı numarası</td><td>NUMC (10)</td></tr>
+<tr><td><code>BNKAN_FW</code></td><td>Plansız teslimat masrafı payı (belge para birimi)</td><td>CURR (13,2)</td></tr>
+<tr><td><code>BPMNG</code></td><td>Sipariş fiyat biriminde miktar</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>BUDGET_PD</code></td><td>Bütçe dönemi</td><td>CHAR (10)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Şirket kodu</td><td>CHAR (4)</td></tr>
+<tr><td><code>BZDAT</code></td><td>Varlık değer tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>DABRZ</code></td><td>Mutabakat referans tarihi (alıcı)</td><td>DATS (8)</td></tr>
+<tr><td><code>ERLKZ</code></td><td>Kalem tamamlandı (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>FIKRS</code></td><td>Mali yönetim alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>FIPOS</code></td><td>Bütçe kalemi (taahhüt kalemi)</td><td>CHAR (14)</td></tr>
+<tr><td><code>FISTL</code></td><td>Mali merkez</td><td>CHAR (16)</td></tr>
+<tr><td><code>FKBER</code></td><td>Fonksiyonel alan</td><td>CHAR (16)</td></tr>
+<tr><td><code>FWBAS</code></td><td>Matrah (belge para birimi)</td><td>CURR (13,2)</td></tr>
+<tr><td><code>GEBER</code></td><td>Fon</td><td>CHAR (10)</td></tr>
+<tr><td><code>GRANT_NBR</code></td><td>Hibe</td><td>CHAR (20)</td></tr>
+<tr><td><code>GSBER</code></td><td>İş alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>HWBAS</code></td><td>Matrah (şirket kodu para birimi)</td><td>CURR (13,2)</td></tr>
+<tr><td><code>IMKEY</code></td><td>Gayrimenkul nesnesinin iç anahtarı</td><td>CHAR (8)</td></tr>
+<tr><td><code>KBLNR</code></td><td>Fon ayırma (taahhüt) belgesi numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>KBLPOS</code></td><td>Fon ayırma belgesinin kalemi</td><td>NUMC (3)</td></tr>
+<tr><td><code>KOART</code></td><td>Hesap türü (D: Müşteri, K: Satıcı, S: Ana hesap, A: Duran varlık, M: Malzeme)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Kontrol alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>KSTRG</code></td><td>Maliyet nesnesi</td><td>CHAR (12)</td></tr>
+<tr><td><code>LEDAT</code></td><td>Teslimatın oluşturulacağı tarih</td><td>DATS (8)</td></tr>
+<tr><td><code>LSTAR</code></td><td>Faaliyet türü</td><td>CHAR (6)</td></tr>
+<tr><td><code>MEASURE</code></td><td>Fonlanan program</td><td>CHAR (24)</td></tr>
+<tr><td><code>MEINS</code></td><td>Temel ölçü birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>MWART</code></td><td>Vergi türü (A: Satış vergisi, V: Alış vergisi)</td><td>CHAR (1)</td></tr>
+<tr><td><code>MWSKZ</code></td><td>Vergi göstergesi (KDV kodu)</td><td>CHAR (2)</td></tr>
+<tr><td><code>NPLNR</code></td><td>Ağ planı numarası</td><td>CHAR (12)</td></tr>
+<tr><td><code>PAOBJNR</code></td><td>Kârlılık segmenti numarası</td><td>NUMC (10)</td></tr>
+<tr><td><code>PARGB</code></td><td>Karşı iş alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>PARKED_QTY</code></td><td>Ön kayıtlı faturadaki miktar</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>PERNR</code></td><td>Personel numarası</td><td>NUMC (8)</td></tr>
+<tr><td><code>PRCTR</code></td><td>Kâr merkezi</td><td>CHAR (10)</td></tr>
+<tr><td><code>PRZNR</code></td><td>İş süreci (faaliyet tabanlı maliyetleme)</td><td>CHAR (12)</td></tr>
+<tr><td><code>PS_PSP_PNR</code></td><td>PYP öğesi (iç numara)</td><td>NUMC (8)</td></tr>
+<tr><td><code>SAKNR</code></td><td>Ana hesap numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>SGTXT</code></td><td>Kalem metni</td><td>CHAR (50)</td></tr>
+<tr><td><code>SHKZG</code></td><td>Borç/alacak göstergesi (S: Borç, H: Alacak)</td><td>CHAR (1)</td></tr>
+<tr><td><code>SPGRS</code></td><td>Blokaj nedeni: kalem tutarı</td><td>CHAR (1)</td></tr>
+<tr><td><code>TXJCD</code></td><td>Vergi yetki alanı kodu</td><td>CHAR (15)</td></tr>
+<tr><td><code>VBELN</code></td><td>Satış ve dağıtım belge numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>VBELP</code></td><td>Satış belgesi kalemi</td><td>NUMC (6)</td></tr>
+<tr><td><code>VORNR</code></td><td>Operasyon numarası</td><td>CHAR (4)</td></tr>
+<tr><td><code>VPTNR</code></td><td>Karşı ortak (ortak girişim)</td><td>CHAR (10)</td></tr>
+<tr><td><code>WERKS</code></td><td>Üretim yeri</td><td>CHAR (4)</td></tr>
+<tr><td><code>XNEGP</code></td><td>Eksi kayıt (borç veya alacağı azaltır, X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>XSKRL</code></td><td>İskontoya tabi değil (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>XUNPL</code></td><td>Fatura kontrolünde plansız hesap tayini (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZEKKN</code></td><td>Hesap tayini sıra numarası</td><td>NUMC (2)</td></tr>
+<tr><td><code>ZUONR</code></td><td>Tayin (eşleştirme) alanı</td><td>CHAR (18)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

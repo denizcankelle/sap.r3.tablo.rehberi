@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>T881 tablosu: Defterler (klasik ve yeni genel muhasebe) | SAP R/3 (ECC)</title>
-<meta name="description" content="SAP R/3 (ECC) T881 tablosu: Defterler (klasik ve yeni genel muhasebe). 4 alanın Türkçe açıklaması ve tipi: MANDT, RLDNR, TAB, XLEADING.">
+<meta name="description" content="SAP R/3 (ECC) T881 tablosu: Defterler (klasik ve yeni genel muhasebe). 36 alanın Türkçe açıklaması ve tipi: MANDT, RLDNR, TAB, XLEADING, APPL, ATQNT.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/T881.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -22,6 +22,38 @@
 <tr><td><code>RLDNR</code></td><td>Defter</td><td>CHAR (2)</td></tr>
 <tr><td><code>TAB</code></td><td>Defterin toplam tablosu</td><td>CHAR (30)</td></tr>
 <tr><td><code>XLEADING</code></td><td>Öndeki defter (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>APPL</code></td><td>Uygulama alanı</td><td>CHAR (3)</td></tr>
+<tr><td><code>ATQNT</code></td><td>Ek miktar saklanır (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>AVG_ROLLUP</code></td><td>Ortalama bakiye defteri (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>CLASS</code></td><td>Kullanıcı grubu</td><td>CHAR (4)</td></tr>
+<tr><td><code>CURT1</code></td><td>Yerel para biriminin türü</td><td>CHAR (2)</td></tr>
+<tr><td><code>CURT2</code></td><td>İkinci yerel para birimi türü</td><td>CHAR (2)</td></tr>
+<tr><td><code>CURT3</code></td><td>Üçüncü yerel para birimi türü</td><td>CHAR (2)</td></tr>
+<tr><td><code>DEPLD</code></td><td>Bağlı ek defter</td><td>CHAR (2)</td></tr>
+<tr><td><code>FIX</code></td><td>Standart defter (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>GCOMPRESS</code></td><td>Belge özetleme (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>GCURR</code></td><td>Defterin para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>GLFLEX</code></td><td>Yeni genel muhasebedeki defter türü</td><td>CHAR (1)</td></tr>
+<tr><td><code>GZLEDGER</code></td><td>Defter üretken (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KLDNR</code></td><td>Aktarma defteri</td><td>CHAR (2)</td></tr>
+<tr><td><code>LCCUR</code></td><td>İkinci para birimi saklanır (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>LCTYP</code></td><td>Konsolidasyon defteri türü</td><td>CHAR (1)</td></tr>
+<tr><td><code>LOGSYS</code></td><td>Mantıksal sistem</td><td>CHAR (10)</td></tr>
+<tr><td><code>OCCUR</code></td><td>Dördüncü para birimi yönetilir (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ORIENT_LEDGER</code></td><td>Hesap yönetiminde esas defter</td><td>CHAR (2)</td></tr>
+<tr><td><code>POST</code></td><td>Deftere doğrudan kayda izin var (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>QUANT</code></td><td>Miktar saklanır (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>RCCUR</code></td><td>Üçüncü para birimi saklanır (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ROLLUP</code></td><td>Özet deftere aktarıma izin var (X)</td><td>CHAR (8)</td></tr>
+<tr><td><code>SHKZ</code></td><td>Borç ve alacak ayrı tutulur (X)</td><td>CHAR (10)</td></tr>
+<tr><td><code>SPLITMETHD</code></td><td>Belge bölme yöntemi</td><td>CHAR (1)</td></tr>
+<tr><td><code>SUBAPPL</code></td><td>Alt uygulama</td><td>-</td></tr>
+<tr><td><code>TRCUR</code></td><td>İşlem para birimi saklanır (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>TYP</code></td><td>Kapasite kategorisinin türü</td><td>CHAR (1)</td></tr>
+<tr><td><code>V2POST</code></td><td>Gecikmeli güncelleme (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>VALUTYP</code></td><td>Değerleme görünümü (yasal, grup, kâr merkezi)</td><td>NUMC (1)</td></tr>
+<tr><td><code>VORTRAG</code></td><td>Bakiye devri yapılır (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>XCASH_LEDGER</code></td><td>Nakit esaslı defter (X)</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="GLT0.html"><code>GLT0</code></a>, <a href="T881T.html"><code>T881T</code></a></p>

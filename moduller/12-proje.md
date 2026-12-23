@@ -1,13 +1,13 @@
 # Proje ve Yatırım Yönetimi Modülü
 
-[← Ana sayfa](../README.md) · 29 tablo
+[← Ana sayfa](../README.md) · 34 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`PROJ`](#proj) | Proje tanımı | 16 |
-| [`PRPS`](#prps) | PYP öğeleri (iş dağılım ağacı) | 16 |
-| [`BPGE`](#bpge) | Proje bütçesi (genel toplam) | 15 |
-| [`RPSCO`](#rpsco) | Proje maliyet ve bütçe özetleri | 16 |
+| [`PROJ`](#proj) | Proje tanımı | 29 |
+| [`PRPS`](#prps) | PYP öğeleri (iş dağılım ağacı) | 79 |
+| [`BPGE`](#bpge) | Proje bütçesi (genel toplam) | 18 |
+| [`RPSCO`](#rpsco) | Proje maliyet ve bütçe özetleri | 17 |
 | [`AFAB`](#afab) | Proje ağlarında faaliyetler arası ilişkiler | 12 |
 | [`MLST`](#mlst) | Kilometre taşları | 10 |
 | [`PRHI`](#prhi) | PYP öğesi hiyerarşisi | 7 |
@@ -18,21 +18,26 @@
 | [`BPBK`](#bpbk) | Bütçe belgesi başlığı | 9 |
 | [`BPEG`](#bpeg) | Bütçe belgesi: toplam kalemler | 9 |
 | [`BPEJ`](#bpej) | Bütçe belgesi: yıllık kalemler | 10 |
-| [`BPJA`](#bpja) | Nesnenin yıllık bütçe ve plan değerleri | 16 |
+| [`BPJA`](#bpja) | Nesnenin yıllık bütçe ve plan değerleri | 20 |
 | [`PRST`](#prst) | PYP öğesinin ürün ağacı bağlantısı | 11 |
 | [`PRTE`](#prte) | PYP öğesinin tarihleri | 9 |
 | [`TCJ1`](#tcj1) | Proje türleri | 2 |
-| [`IMAK`](#imak) | Yatırım talepleri | 19 |
-| [`IMAV`](#imav) | Yatırım talebi varyantları | 14 |
-| [`IMPR`](#impr) | Yatırım programı kalemleri | 18 |
-| [`IMTP`](#imtp) | Yatırım programları | 8 |
+| [`IMAK`](#imak) | Yatırım talepleri | 38 |
+| [`IMAV`](#imav) | Yatırım talebi varyantları | 16 |
+| [`IMPR`](#impr) | Yatırım programı kalemleri | 30 |
+| [`IMTP`](#imtp) | Yatırım programları | 9 |
 | [`IMZO`](#imzo) | Yatırım programı kalemi ile kontrol nesnesinin bağlantısı | 8 |
-| [`BPDK`](#bpdk) | Bütçe giriş belgesi başlığı | 12 |
-| [`BPDG`](#bpdg) | Bütçe giriş belgesi: toplam tutarlar | 11 |
-| [`BPDJ`](#bpdj) | Bütçe giriş belgesi: yıllık tutarlar | 13 |
+| [`BPDK`](#bpdk) | Bütçe giriş belgesi başlığı | 15 |
+| [`BPDG`](#bpdg) | Bütçe giriş belgesi: toplam tutarlar | 13 |
+| [`BPDJ`](#bpdj) | Bütçe giriş belgesi: yıllık tutarlar | 15 |
 | [`BPHI`](#bphi) | Bütçe hiyerarşisinin kontrol verileri | 9 |
-| [`BPVK`](#bpvk) | Park edilmiş bütçe belgesi başlığı | 9 |
-| [`COFP`](#cofp) | Proje nakit yönetimi kalemleri | 20 |
+| [`BPVK`](#bpvk) | Park edilmiş bütçe belgesi başlığı | 10 |
+| [`COFP`](#cofp) | Proje nakit yönetimi kalemleri | 42 |
+| [`IMAKT`](#imakt) | Yatırım talebi metinleri | 5 |
+| [`IMAKA`](#imaka) | Yatırım talebindeki varlıklar | 7 |
+| [`IMAKZ`](#imakz) | Yatırım tedbirinin siparişe veya PYP öğesine atanması | 4 |
+| [`IMAVZ`](#imavz) | Yatırım talebi varyantlarının sürüm ataması | 5 |
+| [`GRPGA`](#grpga) | PYP öğelerinin gruplama öğesine atanması | 4 |
 
 ## PROJ
 
@@ -60,6 +65,19 @@ Proje tanımı
 | `LOEVM` | CHAR | 1 | Silme işareti |
 | `ERDAT` | DATS | 8 | Oluşturulma tarihi |
 | `ERNAM` | CHAR | 12 | Kaydı oluşturan kullanıcı |
+| `AEDAT` | DATS | 8 | Son değişiklik tarihi |
+| `AENAM` | CHAR | 12 | Son değiştiren kullanıcı |
+| `ASTNA` | CHAR | 25 | Proje durum özeti |
+| `ASTNR` | NUMC | 8 | Sipariş durumu |
+| `BPROF` | CHAR | 6 | Bütçe profili |
+| `FUNC_AREA` | CHAR | 16 | Fonksiyonel alan |
+| `KOSTL` | CHAR | 10 | Masraf yeri |
+| `SPART` | CHAR | 2 | Bölüm (sektör) |
+| `VERNA` | CHAR | 25 | Sorumlunun adı |
+| `VGSBR` | CHAR | 4 | Projenin iş alanı |
+| `VKORG` | CHAR | 4 | Satış organizasyonu |
+| `VTWEG` | CHAR | 2 | Dağıtım kanalı |
+| `XSTAT` | CHAR | 1 | Projede istatistiki öğeler (X) |
 
 **İlişkiler**
 
@@ -94,6 +112,69 @@ PYP öğeleri (iş dağılım ağacı)
 | `BELKZ` | CHAR | 1 | Hesap tayin öğesi |
 | `FAKKZ` | CHAR | 1 | Fatura öğesi |
 | `LOEVM` | CHAR | 1 | Silme işareti |
+| `ABGSL` | CHAR | 6 | Sonuç analizi anahtarı |
+| `ABUKR` | CHAR | 4 | Talep eden şirket kodu |
+| `AEDAT` | DATS | 8 | Son değişiklik tarihi |
+| `AENAM` | CHAR | 12 | Son değiştiren kullanıcı |
+| `AENNR` | CHAR | 12 | Değişiklik numarası |
+| `AKOKR` | CHAR | 4 | Talep eden masraf yerinin kontrol alanı |
+| `AKSTL` | CHAR | 10 | Talep eden masraf yeri |
+| `ASTNA` | CHAR | 25 | Proje durum özeti |
+| `ASTNR` | NUMC | 8 | Sipariş durumu |
+| `EQUNR` | CHAR | 18 | Ekipman numarası |
+| `ERDAT` | DATS | 8 | Oluşturulma tarihi |
+| `ERNAM` | CHAR | 12 | Kaydı oluşturan kullanıcı |
+| `EVGEW` | DEC | 8 | Tamamlanma yüzdesi ağırlığı |
+| `FABKL` | CHAR | 2 | Fabrika takvimi |
+| `FKOKR` | CHAR | 4 | Sorumlu masraf yerinin kontrol alanı |
+| `FPLNR` | CHAR | 10 | Fatura planı numarası |
+| `FUNC_AREA` | CHAR | 16 | Fonksiyonel alan |
+| `GRPKZ` | CHAR | 1 | Proje stoku gruplama göstergesi |
+| `IMPRF` | CHAR | 6 | Yatırım profili |
+| `ISIZE` | CHAR | 2 | Ölçek |
+| `IUMKZ` | CHAR | 5 | Tümleşik planlama göstergesi |
+| `IZWEK` | CHAR | 2 | Yatırım nedeni |
+| `JIBCL` | CHAR | 3 | Ortak girişim nesne sınıfı |
+| `JIBSA` | CHAR | 5 | Ortak girişim alt sınıfı |
+| `KALNR` | NUMC | 12 | Maliyet tahmini numarası |
+| `KALSM` | CHAR | 6 | Fiyatlandırma şeması |
+| `KAPPL` | CHAR | 2 | Uygulama (V: Satış, M: Satınalma) |
+| `KLVAR` | CHAR | 4 | Maliyetleme varyantı |
+| `KOSTL` | CHAR | 10 | Masraf yeri |
+| `KTRG` | CHAR | 12 | Dağıtım kümesi |
+| `KVEWE` | CHAR | 1 | Koşul tablosu kullanımı (A: Fiyatlandırma) |
+| `KZBWS` | CHAR | 1 | Özel stok değerleme göstergesi |
+| `LOGSYSTEM` | CHAR | 10 | Mantıksal sistem |
+| `MATNR` | CHAR | 18 | Malzeme numarası |
+| `NPFAZ` | CHAR | 1 | Özet (birikimli) gösterge |
+| `OTYPE` | CHAR | 2 | Nesne türü (O: Organizasyon birimi, S: Pozisyon, C: İş, P: Kişi) |
+| `PGPRF` | CHAR | 6 | Planlama profili |
+| `PGSBR` | CHAR | 4 | PYP öğesinin iş alanı |
+| `PLINT` | CHAR | 1 | Tümleşik planlama etkin (X) |
+| `POSKI` | CHAR | 16 | PYP öğesinin kısa tanımı |
+| `PRART` | CHAR | 2 | Proje türü |
+| `PSPRI` | CHAR | 1 | Öncelik |
+| `RFIPPNT` | CHAR | 20 | Ara nokta referansı |
+| `SCOPE` | CHAR | 2 | Nesne sınıfı (OCOST: Genel gider, PRODT: Üretim, INVST: Yatırım) |
+| `SLWID` | CHAR | 7 | Kullanıcı alanları anahtarı |
+| `SORT1` | CHAR | 20 | Arama terimi 1 |
+| `SORT2` | CHAR | 20 | Toplu basımda ikinci sıralama ölçütü |
+| `SORT3` | - |  | Toplu basımda üçüncü sıralama ölçütü |
+| `SPSNR` | NUMC | 8 | Standart PYP öğesi |
+| `STORT` | CHAR | 10 | Varlığın yeri |
+| `SUBPR` | CHAR | 12 | Alt proje göstergesi |
+| `TADAT` | DATS | 8 | Teknik tamamlama tarihi |
+| `TPLNR` | CHAR | 30 | Teknik birim |
+| `TRMEQ` | CHAR | 1 | Aktivite tarihleri öğeye taşınır göstergesi |
+| `TXJCD` | CHAR | 15 | Vergi yetki alanı kodu |
+| `USR00` | CHAR | 20 | Kullanıcı alanı: metin 1 |
+| `VERNA` | CHAR | 25 | Sorumlunun adı |
+| `VERNR` | NUMC | 8 | Proje sorumlusu numarası |
+| `VLPKZ` | CHAR | 1 | Şablon göstergesi |
+| `VLPSP` | NUMC | 8 | Şablon alınan PYP öğesi |
+| `XSTAT` | CHAR | 1 | Projede istatistiki öğeler (X) |
+| `ZSCHM` | CHAR | 7 | Faiz hesaplama profili |
+| `ZUORD` | CHAR | 20 | Tayin alanı |
 
 **İlişkiler**
 
@@ -128,6 +209,9 @@ Proje bütçesi (genel toplam)
 | `WTGES` | CURR | 15,2 | Toplam (işlem para birimi) |
 | `WLGES` | CURR | 15,2 | Toplam (defter para birimi) |
 | `WTGEV` | CURR | 15,2 | Dağıtılan toplam (işlem para birimi) |
+| `KALNR` | NUMC | 12 | Maliyet tahmini numarası |
+| `KLVAR` | CHAR | 4 | Maliyetleme varyantı |
+| `BELTP` | NUMC | 1 | Borç türü |
 
 **İlişkiler**
 
@@ -161,6 +245,7 @@ Proje maliyet ve bütçe özetleri
 | `BELTP` | CHAR | 1 | Borç türü |
 | `WLP00` | CURR | 15,2 | Dönem değeri (devir) |
 | `WLP01` | CURR | 15,2 | 1. dönem değeri (12. döneme kadar WLP02...WLP12) |
+| `WTP00` | CURR | 15,2 | Dönem 0 tutarı (işlem para birimi) |
 
 **İlişkiler**
 
@@ -416,6 +501,10 @@ Nesnenin yıllık bütçe ve plan değerleri
 | `FAREA` | CHAR | 16 | Fonksiyonel alan |
 | `WTJHR` | CURR | 15,2 | Yıllık tutar (işlem para birimi) |
 | `WLJHR` | CURR | 15,2 | Yıllık tutar (defter para birimi) |
+| `WTJHV` | CURR | 15,2 | Dağıtılan yıllık değer (işlem para birimi) |
+| `KALNR` | NUMC | 12 | Maliyet tahmini numarası |
+| `KLVAR` | CHAR | 4 | Maliyetleme varyantı |
+| `BELTP` | NUMC | 1 | Borç türü |
 
 ## PRST
 
@@ -508,6 +597,25 @@ Yatırım talepleri
 | `VPRCTR` | CHAR | 10 | Sorumlu kâr merkezi |
 | `PSPNR` | NUMC | 8 | Proje tanımının iç numarası |
 | `GJAHR` | NUMC | 4 | Mali yıl |
+| `AENAM` | CHAR | 12 | Son değiştiren kullanıcı |
+| `AEDAT` | DATS | 8 | Son değişiklik tarihi |
+| `ARCOMP` | CHAR | 6 | Talep eden şirket |
+| `VRCOMP` | CHAR | 6 | Sorumlu şirket |
+| `FKBER` | CHAR | 16 | Fonksiyonel alan |
+| `VGSBER` | CHAR | 4 | Sorumlu iş alanı |
+| `XEXTRN` | CHAR | 1 | Resmi makamlarca zorunlu tutulan yatırım (X) |
+| `AUART` | CHAR | 4 | Sipariş veya belge türü |
+| `PROFIDPROJ` | CHAR | 7 | Proje profili |
+| `VBUND` | CHAR | 6 | Ticari ortak şirket |
+| `GDATU` | DATS | 8 | Planlanan onay tarihi |
+| `STORT` | CHAR | 10 | Varlığın yeri |
+| `PRART` | CHAR | 4 | Proje türü |
+| `LOGSYSTEM` | CHAR | 10 | Mantıksal sistem |
+| `LAND1` | CHAR | 3 | Ülke anahtarı |
+| `XWFLOW` | CHAR | 1 | İş akışı başlatıldı (X) |
+| `SCOPE` | CHAR | 2 | Nesne sınıfı (OCOST: Genel gider, PRODT: Üretim, INVST: Yatırım) |
+| `USR00` | CHAR | 20 | Kullanıcı alanı: metin 1 |
+| `STRATFLG` | CHAR | 1 | Stratejik yatırım talebi (X) |
 
 **İlişkiler**
 
@@ -540,6 +648,8 @@ Yatırım talebi varyantları
 | `AMORT` | DEC | 7,3 | Geri ödeme süresi |
 | `KLVAR` | CHAR | 4 | Maliyetleme varyantı |
 | `KALNR` | NUMC | 12 | Maliyet tahmini numarası |
+| `AEDAT` | DATS | 8 | Son değişiklik tarihi |
+| `AENAM` | CHAR | 12 | Son değiştiren kullanıcı |
 
 ## IMPR
 
@@ -569,6 +679,18 @@ Yatırım programı kalemleri
 | `WERKS` | CHAR | 4 | Üretim yeri |
 | `PRCTR` | CHAR | 10 | Kâr merkezi |
 | `PARNR` | NUMC | 8 | Üst program kalemi |
+| `IZWEK` | CHAR | 2 | Yatırım nedeni |
+| `VERNA` | CHAR | 25 | Sorumlunun adı |
+| `AENAM` | CHAR | 12 | Son değiştiren kullanıcı |
+| `AEDAT` | DATS | 8 | Son değişiklik tarihi |
+| `GSBER` | CHAR | 4 | İş alanı |
+| `BEBER` | CHAR | 3 | Tesis bölümü |
+| `TPLNR` | CHAR | 30 | Teknik birim |
+| `LEFNR` | NUMC | 8 | Hiyerarşide soldaki kardeş konum |
+| `RCOMP` | CHAR | 6 | Bağlı olduğu şirket (T880) |
+| `LAND1` | CHAR | 3 | Ülke anahtarı |
+| `OWAERS` | CUKY | 5 | Nesne para birimi |
+| `USR00` | CHAR | 20 | Kullanıcı alanı: metin 1 |
 
 **İlişkiler**
 
@@ -597,6 +719,7 @@ Yatırım programları
 | `PERIV` | CHAR | 2 | Mali yıl varyantı |
 | `WAERS` | CUKY | 5 | Para birimi |
 | `PRART` | CHAR | 4 | Program türü |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 
 ## IMZO
 
@@ -639,6 +762,9 @@ Bütçe giriş belgesi başlığı
 | `AWTYP` | CHAR | 5 | Referans işlem (belgeyi oluşturan işlem türü) |
 | `AWREF` | CHAR | 10 | Kaynak belge numarası |
 | `AWORG` | CHAR | 10 | Referans organizasyon birimleri |
+| `VADAT` | DATS | 8 | Planlama veya bütçe valör tarihi |
+| `REASON` | CHAR | 2 | Ret nedeni |
+| `AWSYS` | CHAR | 10 | Kaynak mantıksal sistem |
 
 ## BPDG
 
@@ -661,6 +787,8 @@ Bütçe giriş belgesi: toplam tutarlar
 | `SUBVO` | CHAR | 4 | Bütçe alt türü |
 | `WTGES` | CURR | 15,2 | Toplam tutar (işlem para birimi) |
 | `WLGES` | CURR | 15,2 | Toplam tutar (defter para birimi) |
+| `KURST` | CHAR | 4 | Kur türü (M: Ortalama) |
+| `BELTP` | NUMC | 1 | Borç türü |
 
 ## BPDJ
 
@@ -685,6 +813,8 @@ Bütçe giriş belgesi: yıllık tutarlar
 | `GNJHR` | NUMC | 4 | Nakit etkisinin yılı |
 | `WTJHR` | CURR | 15,2 | Yıllık tutar (işlem para birimi) |
 | `WLJHR` | CURR | 15,2 | Yıllık tutar (defter para birimi) |
+| `KURST` | CHAR | 4 | Kur türü (M: Ortalama) |
+| `BELTP` | NUMC | 1 | Borç türü |
 
 ## BPHI
 
@@ -725,6 +855,7 @@ Park edilmiş bütçe belgesi başlığı
 | `VERANT` | CHAR | 20 | Sorumlu kişi |
 | `BSTAT` | CHAR | 1 | Belge durumu |
 | `TCODE` | CHAR | 20 | İşlem kodu |
+| `VADAT` | DATS | 8 | İşlem tarihi |
 
 ## COFP
 
@@ -756,6 +887,28 @@ Proje nakit yönetimi kalemleri
 | `EBELP` | NUMC | 5 | Satınalma belge kalemi |
 | `LIFNR` | CHAR | 10 | Satıcı numarası |
 | `KUNNR` | CHAR | 10 | Müşteri numarası |
+| `ZEKKN` | NUMC | 2 | Hesap tayini sıra numarası |
+| `STUNR` | NUMC | 3 | Şemadaki adım numarası |
+| `GSBER` | CHAR | 4 | İş alanı |
+| `BUKRS` | CHAR | 4 | Şirket kodu |
+| `EINDT` | DATS | 8 | Teslim tarihi |
+| `SGTXT` | CHAR | 50 | Kalem metni |
+| `GEBER` | CHAR | 10 | Fon |
+| `KURSF` | DEC | 9,5 | Döviz kuru |
+| `KUFIX` | CHAR | 1 | Kur sabit (X) |
+| `GBETR` | CURR | 13,2 | Kur riskinden korunan tutar |
+| `KURSR` | DEC | 9,5 | Korunan kur |
+| `KZKRS` | DEC | 9,5 | Grup para birimi kuru |
+| `KBLNR` | CHAR | 10 | Fon ayırma (taahhüt) belgesi numarası |
+| `KBLPOS` | NUMC | 3 | Fon ayırma belgesinin kalemi |
+| `ZAEHK` | NUMC | 2 | Koşul sayacı |
+| `MWSKZ` | CHAR | 2 | Vergi göstergesi (KDV kodu) |
+| `LEDNR` | CHAR | 4 | Defter |
+| `BELTP` | NUMC | 1 | Borç türü |
+| `VERSN` | CHAR | 3 | Sürüm |
+| `OWAER` | CUKY | 5 | Nesne para birimi |
+| `CPUDT` | DATS | 8 | Sisteme giriş tarihi |
+| `CPUTM` | TIMS | 6 | Sisteme giriş saati |
 
 **İlişkiler**
 
@@ -764,3 +917,103 @@ Proje nakit yönetimi kalemleri
 | `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN eşit |
 | `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR eşit |
 | `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR eşit |
+
+## IMAKT
+
+Yatırım talebi metinleri
+
+**Birincil anahtar:** `MANDT`, `SPRAS`, `POSNR`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `POSNR` | CHAR | 12 | Kalem numarası |
+| `TXT50` | CHAR | 50 | Hesap uzun adı |
+| `MCOA` | CHAR | 50 | Arama terimi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `POSNR` | [`IMAK`](#imak) | POSNR eşit |
+
+## IMAKA
+
+Yatırım talebindeki varlıklar
+
+**Birincil anahtar:** `MANDT`, `POSNR`, `LFDNR`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `POSNR` | CHAR | 12 | Kalem numarası |
+| `LFDNR` | NUMC | 3 | Sıra numarası |
+| `BUKRS` | CHAR | 4 | Şirket kodu |
+| `ANLN1` | CHAR | 12 | Ana varlık numarası |
+| `ANLN2` | CHAR | 4 | Varlık alt numarası |
+| `EQUNR` | CHAR | 18 | Ekipman numarası |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `ANLN1` | [`ANLA`](04-duran-varlik.md#anla) | ANLN1 eşit |
+| `EQUNR` | [`EQUI`](11-bakim.md#equi) | EQUNR eşit |
+
+## IMAKZ
+
+Yatırım tedbirinin siparişe veya PYP öğesine atanması
+
+**Birincil anahtar:** `MANDT`, `POSNR`, `OBJNR`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `POSNR` | CHAR | 12 | Kalem numarası |
+| `OBJNR` | CHAR | 22 | Nesne numarası (durum ve maliyet kayıtlarına bağlar) |
+| `XVORP` | CHAR | 1 | Ön proje veya emir (X) |
+
+## IMAVZ
+
+Yatırım talebi varyantlarının sürüm ataması
+
+**Birincil anahtar:** `MANDT`, `GJAHR`, `POSNR`, `VERSI`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `GJAHR` | NUMC | 4 | Mali yıl |
+| `POSNR` | CHAR | 12 | Kalem numarası |
+| `VERSI` | CHAR | 3 | Plan sürümü; fiili kayıtta boş |
+| `VARNT` | CHAR | 4 | Varyant numarası |
+
+## GRPGA
+
+PYP öğelerinin gruplama öğesine atanması
+
+**Birincil anahtar:** `MANDT`, `GRPNR`, `PSPNR`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `GRPNR` | NUMC | 8 | Gruplama PYP öğesi |
+| `PSPNR` | NUMC | 8 | PYP öğesi (iç numara) |
+| `GRUNI` | CHAR | 1 | Tek gruplama öğesine atanır göstergesi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `PSPNR` | [`PRPS`](#prps) | PSPNR eşit |
