@@ -1,0 +1,12 @@
+{
+  "tur": "sap",
+  "program": "SAP R/3 (ECC)",
+  "ad": "SAP R/3 (ECC) Tablo Rehberi",
+  "site": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/",
+  "depo": "https://github.com/denizcankelle/sap.r3.tablo.rehberi",
+  "renk": [
+    "#9b1c3a",
+    "#f29bb0"
+  ],
+  "uyari": "* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve R/3, SAP SE'nin markalarıdır."
+}

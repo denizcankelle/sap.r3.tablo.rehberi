@@ -1,0 +1,19 @@
+-- Depo yeri bazında güncel stok
+-- Kaynak: MARD. Yalnızca kendi stokunuz gelir; satıcı konsinyesi, müşteri siparişi ve proje stoku ayrı tablolardadır (MKOL, MSKA, MSPR).
+-- Miktarlar temel ölçü birimindedir. YOLDAKI yalnızca depo yerleri arasındaki nakildir.
+WITH P AS (
+    SELECT MANDT, '1000' AS WERKS
+    FROM SAPSR3.T000 WHERE MANDT = '100'
+)
+SELECT d.MATNR AS MALZEME, t.MAKTX AS TANIM, d.WERKS AS URETIM_YERI, w.NAME1 AS URETIM_YERI_ADI,
+       d.LGORT AS DEPO_YERI, l.LGOBE AS DEPO_YERI_ADI,
+       d.LABST AS SERBEST, d.INSME AS KALITE, d.SPEME AS BLOKE, d.EINME AS KISITLI, d.RETME AS IADE, d.UMLME AS YOLDAKI,
+       d.LABST + d.INSME + d.SPEME + d.EINME + d.RETME + d.UMLME AS TOPLAM, m.MEINS AS BIRIM
+FROM SAPSR3.MARD d
+JOIN P ON P.MANDT = d.MANDT AND P.WERKS = d.WERKS
+JOIN SAPSR3.MARA m ON m.MANDT = d.MANDT AND m.MATNR = d.MATNR
+LEFT JOIN SAPSR3.MAKT t ON t.MANDT = d.MANDT AND t.MATNR = d.MATNR AND t.SPRAS = 'T'
+LEFT JOIN SAPSR3.T001W w ON w.MANDT = d.MANDT AND w.WERKS = d.WERKS
+LEFT JOIN SAPSR3.T001L l ON l.MANDT = d.MANDT AND l.WERKS = d.WERKS AND l.LGORT = d.LGORT
+WHERE d.LABST <> 0 OR d.INSME <> 0 OR d.SPEME <> 0 OR d.EINME <> 0 OR d.RETME <> 0 OR d.UMLME <> 0
+ORDER BY d.MATNR, d.LGORT;

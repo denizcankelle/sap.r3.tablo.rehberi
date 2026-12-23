@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VBUK tablosu: Satış, teslimat ve fatura belgelerinin başlık durumu | SAP R/3 (ECC)</title>
+<meta name="description" content="SAP R/3 (ECC) VBUK tablosu: Satış, teslimat ve fatura belgelerinin başlık durumu. 38 alanın Türkçe açıklaması ve tipi: MANDT, VBELN, GBSTK, LFSTK, FKSTK, WBSTK.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/VBUK.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP R/3 (ECC) Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VBUK", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/VBUK.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP R/3 (ECC) Tablo Rehberi</a> / <a href="../tablolar.html#m5">Satış, Sevkiyat ve Fatura</a></nav>
+<h1><code>VBUK</code> tablosu</h1>
+<p>Satış, teslimat ve fatura belgelerinin başlık durumu. SAP R/3 (ECC) veritabanında, Satış, Sevkiyat ve Fatura modülünde yer alır.</p>
+<p class="not">Satış siparişi, teslimat ve faturanın başlık durumları tek tablodadır; <code>VBELN</code> ile üçüne de bağlanır.</p>
+<p class="not">S/4HANA&#x27;da kaldırıldı. Aynı alanlar <code>VBAK</code>, <code>LIKP</code> ve <code>VBRK</code> başlıklarındadır.</p>
+<p>Birincil anahtar: <code>MANDT, VBELN</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>VBELN</code></td><td>Satış ve dağıtım belge numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>GBSTK</code></td><td>Genel durum (A: İşlenmedi, B: Kısmen işlendi, C: Tamamlandı)</td><td>CHAR (1)</td></tr>
+<tr><td><code>LFSTK</code></td><td>Teslimat durumu (A: İşlenmedi, B: Kısmen işlendi, C: Tamamlandı)</td><td>CHAR (1)</td></tr>
+<tr><td><code>FKSTK</code></td><td>Fatura durumu</td><td>CHAR (1)</td></tr>
+<tr><td><code>WBSTK</code></td><td>Mal hareketi durumu (A: İşlenmedi, B: Kısmen işlendi, C: Tamamlandı)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ABSTK</code></td><td>Ret durumu (A: Ret yok, B: Kısmen reddedildi, C: Tamamı reddedildi)</td><td>CHAR (1)</td></tr>
+<tr><td><code>CMGST</code></td><td>Kredi kontrol durumu</td><td>CHAR (1)</td></tr>
+<tr><td><code>VBTYP</code></td><td>Satış belgesi kategorisi</td><td>CHAR (1)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Son değişiklik tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>KOSTK</code></td><td>Toplama durumu</td><td>CHAR (1)</td></tr>
+<tr><td><code>LVSTK</code></td><td>Depo yönetimi (WM) işlem durumu</td><td>CHAR (1)</td></tr>
+<tr><td><code>LFGSK</code></td><td>Genel teslimat durumu</td><td>CHAR (1)</td></tr>
+<tr><td><code>FKSAK</code></td><td>Sipariş bazlı faturalama durumu</td><td>CHAR (1)</td></tr>
+<tr><td><code>FKIVK</code></td><td>Şirketler arası faturalama durumu</td><td>CHAR (1)</td></tr>
+<tr><td><code>BUCHK</code></td><td>Muhasebeye aktarım durumu</td><td>CHAR (1)</td></tr>
+<tr><td><code>RFSTK</code></td><td>Referans durumu</td><td>CHAR (1)</td></tr>
+<tr><td><code>RFGSK</code></td><td>Genel referans durumu</td><td>CHAR (1)</td></tr>
+<tr><td><code>BESTK</code></td><td>Teyit durumu</td><td>CHAR (1)</td></tr>
+<tr><td><code>RELIK</code></td><td>Fatura listesine alınma durumu</td><td>CHAR (1)</td></tr>
+<tr><td><code>PDSTK</code></td><td>Teslim teyidi (POD) durumu</td><td>CHAR (1)</td></tr>
+<tr><td><code>PKSTK</code></td><td>Paketleme durumu</td><td>CHAR (1)</td></tr>
+<tr><td><code>TRSTA</code></td><td>Nakliye planlama durumu</td><td>CHAR (1)</td></tr>
+<tr><td><code>SPSTG</code></td><td>Genel blokaj durumu</td><td>CHAR (1)</td></tr>
+<tr><td><code>MANEK</code></td><td>Kontrat elle tamamlandı (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>UVALL</code></td><td>Başlıktaki genel eksiklik durumu</td><td>CHAR (1)</td></tr>
+<tr><td><code>UVALS</code></td><td>Bütün kalemlerin eksiklik durumu</td><td>CHAR (1)</td></tr>
+<tr><td><code>UVFAK</code></td><td>Başlıkta faturalama verisi eksikliği</td><td>CHAR (1)</td></tr>
+<tr><td><code>UVVLK</code></td><td>Başlıkta teslimat verisi eksikliği</td><td>CHAR (1)</td></tr>
+<tr><td><code>UVPRS</code></td><td>Kalemlerde fiyat eksikliği</td><td>CHAR (1)</td></tr>
+<tr><td><code>UVK01</code></td><td>Kullanıcı durumu 1 (başlık)</td><td>CHAR (1)</td></tr>
+<tr><td><code>UVK02</code></td><td>Kullanıcı durumu 2 (başlık)</td><td>CHAR (1)</td></tr>
+<tr><td><code>UVK03</code></td><td>Kullanıcı durumu 3 (başlık)</td><td>CHAR (1)</td></tr>
+<tr><td><code>CMPSA</code></td><td>Kredi kontrolü: sabit limit sonucu</td><td>CHAR (1)</td></tr>
+<tr><td><code>CMPSB</code></td><td>Kredi kontrolü: dinamik limit sonucu</td><td>CHAR (1)</td></tr>
+<tr><td><code>CMPSC</code></td><td>Kredi kontrolü: en yüksek belge değeri sonucu</td><td>CHAR (1)</td></tr>
+<tr><td><code>RRSTA</code></td><td>Gelir tahakkuku durumu</td><td>CHAR (1)</td></tr>
+<tr><td><code>COSTA</code></td><td>Teyit durumu (dağıtılmış işlem)</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>VBELN</code></td><td><a href="VBUP.html"><code>VBUP</code></a></td><td>VBELN eşit</td></tr>
+<tr><td><code>VBELN</code></td><td><a href="VBAK.html"><code>VBAK</code></a></td><td>VBELN eşit (satış belgesi)</td></tr>
+<tr><td><code>VBELN</code></td><td><a href="LIKP.html"><code>LIKP</code></a></td><td>VBELN eşit (teslimat)</td></tr>
+<tr><td><code>VBELN</code></td><td><a href="VBRK.html"><code>VBRK</code></a></td><td>VBELN eşit (fatura)</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="VBAK.html"><code>VBAK</code></a>, <a href="VBUP.html"><code>VBUP</code></a>, <a href="LIKP.html"><code>LIKP</code></a>, <a href="VBRK.html"><code>VBRK</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/moduller/06-satis.md#vbuk">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve R/3, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>
