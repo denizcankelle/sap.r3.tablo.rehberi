@@ -56,7 +56,7 @@ Her tabloda anahtarlar ve kaynaklarda doğrulanabilen anlamlı alanlar bulunur. 
 - [Bütün tabloların listesi](https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablolar.html): her tablo için ayrı sayfa
 - [Hızlı başlangıç: en çok kullanılan tablolar ve kod listeleri](r3/tablolar.md)
 - [S/4HANA'ya geçiş: neyin yerini ne aldı?](r3/s4hana-gecis.md)
-- [Hazır raporlar](r3/raporlar/README.md): yaşlandırma, mizan, stok, malzeme hareketleri, açık siparişler, aylık satış, masraf yeri giderleri, duran varlıklar, bütçe kullanımı, kredi limiti, gönderilmeyen çıktılar, zaman çizelgesi, bordro kaydı, IDoc hataları
+- [Hazır raporlar](r3/raporlar/README.md): yaşlandırma, mizan, stok, malzeme hareketleri, açık siparişler, aylık satış, masraf yeri giderleri, duran varlıklar, bütçe kullanımı, kredi limiti, gönderilmeyen çıktılar, zaman çizelgesi, bordro kaydı, IDoc hataları, kârlılık, stok devir hızı, satınalma performansı, KDV kontrolü
 - [Türkiye'ye özel bilgiler](r3/turkiye.md): e-Fatura, KDV, tekdüzen hesap planı, çek ve kasa
 - [Tablo ilişki şeması](r3/iliski-semasi.md)
 - [Sık yapılan hatalar](r3/sik-yapilan-hatalar.md): küme tabloları, üst birim, dil, baştaki sıfırlar, boş alanlar
