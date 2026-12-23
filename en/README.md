@@ -57,6 +57,7 @@ Each table has its keys and the meaningful fields that could be verified in the 
 - [Quick start: most used tables and code lists](guide/tables.md)
 - [Moving to S/4HANA: what replaced what?](guide/s4hana-migration.md)
 - [Ready-made reports](reports/README.md): aging, trial balance, stock, material movements, open orders, monthly sales, cost center expenses, fixed assets, budget consumption, credit limit, unsent outputs, time sheet, payroll posting, IDoc errors, profitability, inventory turnover, purchasing performance, VAT check
+- How to: [SAP ECC: open purchase orders query (EKKO, EKPO, EKET)](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/sap-ecc-acik-satinalma-siparisleri.html), [SAP ECC: which table holds material stock? (MARD)](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/sap-ecc-malzeme-stoku.html), [SAP ECC: customer open items query (BSID)](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/sap-ecc-musteri-acik-kalemler.html)
 - [Information specific to Türkiye](guide/turkey.md): e-Fatura (e-invoice), VAT, the uniform chart of accounts, checks and cash
 - [Table relationships](guide/relations.md)
 - [Common mistakes](guide/common-mistakes.md): cluster tables, client, language, leading zeros, empty fields

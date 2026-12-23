@@ -57,6 +57,7 @@ Her tabloda anahtarlar ve kaynaklarda doğrulanabilen anlamlı alanlar bulunur. 
 - [Hızlı başlangıç: en çok kullanılan tablolar ve kod listeleri](r3/tablolar.md)
 - [S/4HANA'ya geçiş: neyin yerini ne aldı?](r3/s4hana-gecis.md)
 - [Hazır raporlar](r3/raporlar/README.md): yaşlandırma, mizan, stok, malzeme hareketleri, açık siparişler, aylık satış, masraf yeri giderleri, duran varlıklar, bütçe kullanımı, kredi limiti, gönderilmeyen çıktılar, zaman çizelgesi, bordro kaydı, IDoc hataları, kârlılık, stok devir hızı, satınalma performansı, KDV kontrolü
+- Nasıl yapılır? [SAP ECC açık satınalma siparişleri sorgusu (EKKO, EKPO, EKET)](https://denizcankelle.github.io/erp.tablo.rehberi/nasil/sap-ecc-acik-satinalma-siparisleri.html), [SAP ECC'de malzeme stoku hangi tabloda? (MARD)](https://denizcankelle.github.io/erp.tablo.rehberi/nasil/sap-ecc-malzeme-stoku.html), [SAP ECC müşteri açık kalemleri sorgusu (BSID)](https://denizcankelle.github.io/erp.tablo.rehberi/nasil/sap-ecc-musteri-acik-kalemler.html)
 - [Türkiye'ye özel bilgiler](r3/turkiye.md): e-Fatura, KDV, tekdüzen hesap planı, çek ve kasa
 - [Tablo ilişki şeması](r3/iliski-semasi.md)
 - [Sık yapılan hatalar](r3/sik-yapilan-hatalar.md): küme tabloları, üst birim, dil, baştaki sıfırlar, boş alanlar
