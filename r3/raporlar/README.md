@@ -21,6 +21,11 @@
 | [Duran varlık listesi](15-duran-varlik-listesi.sql) | İktisap değeri, birikmiş amortisman, net defter değeri |
 | [IDoc hataları](16-idoc-hatalari.sql) | Hatalı veya bekleyen entegrasyon mesajları |
 | [İzin bakiyesi](17-izin-bakiyesi.sql) | Çalışanların hak ettiği, kullandığı ve kalan izin |
+| [Bütçe kullanımı](18-butce-kullanimi.sql) | Mali merkez ve bütçe kalemi bazında talep, sipariş, fatura ve ödeme (FMIOI, FMIFIIT) |
+| [Kredi limiti kullanımı](19-kredi-limiti.sql) | Kredi hesabı bazında limit, risk ve kalan limit (KNKK) |
+| [Gönderilmeyen çıktılar](20-gonderilmeyen-ciktilar.sql) | İşlenmemiş veya hatalı fatura, sipariş ve teslimat çıktıları (NAST) |
+| [Zaman çizelgesi](21-zaman-cizelgesi.sql) | Çalışan, masraf yeri ve sipariş bazında saatler ve onay durumu (CATSDB) |
+| [Bordronun muhasebe kaydı](22-bordro-muhasebe-kaydi.sql) | Ücret türünün hangi hesaba ve masraf yerine aktarıldığı (PPOIX, PPDIT) |
 
 ## Çalıştırmadan önce
 
@@ -33,4 +38,4 @@
 - Tutarlar tablodaki haliyle gelir. JPY gibi ondalığı 2 olmayan para birimlerinde [TCURX düzeltmesi](../sik-yapilan-hatalar.md#6-tutarlarda-küsurat-tcurx) gerekir.
 - S/4HANA'da bu sorguların bir kısmı boş sonuç verir. Oradaki karşılıkları [S/4HANA rehberindedir](https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/sap/raporlar/README.md).
 - Sorgular yalnızca okuma yapar.
-- Sorgular gerçek bir SAP sisteminde değil, uydurma örnek veriyle DuckDB üzerinde sınandı; Oracle ve SQL Server için yalnızca söz dizimi denetlendi. Sonuçları SAP'nin kendi raporlarıyla karşılaştırmadan kullanmayın: yaşlandırma için `FBL5N` ve `FBL1N`, mizan için `S_ALR_87012277`, stok için `MB52`, stok değeri için `MB5L`, hareketler için `MB51`, siparişler için `VA05` ve `ME2N`, mal girişi/fatura farkı için `MB5S`, masraf yeri için `S_ALR_87013611`, varlıklar için `S_ALR_87011963`, IDoc için `WE05`, izinler için `PT_QTA10`.
+- Sorgular gerçek bir SAP sisteminde değil, uydurma örnek veriyle DuckDB üzerinde sınandı; Oracle ve SQL Server için yalnızca söz dizimi denetlendi. Sonuçları SAP'nin kendi raporlarıyla karşılaştırmadan kullanmayın: yaşlandırma için `FBL5N` ve `FBL1N`, mizan için `S_ALR_87012277`, stok için `MB52`, stok değeri için `MB5L`, hareketler için `MB51`, siparişler için `VA05` ve `ME2N`, mal girişi/fatura farkı için `MB5S`, masraf yeri için `S_ALR_87013611`, varlıklar için `S_ALR_87011963`, IDoc için `WE05`, izinler için `PT_QTA10`, kredi limiti için `FD32`, zaman çizelgesi için `CATS_DA`, bordro kaydı için `PCP0`.

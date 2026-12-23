@@ -1,17 +1,17 @@
 # Bakım ve Müşteri Hizmetleri Modülü
 
-[← Ana sayfa](../README.md) · 56 tablo
+[← Ana sayfa](../README.md) · 70 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`EQUI`](#equi) | Ekipman ana kaydı | 15 |
+| [`EQUI`](#equi) | Ekipman ana kaydı | 50 |
 | [`EQKT`](#eqkt) | Ekipman tanımları | 5 |
-| [`EQUZ`](#equz) | Ekipmanın zaman dilimleri | 10 |
-| [`ILOA`](#iloa) | Teknik nesnenin yeri ve hesap tayini | 9 |
-| [`IFLOT`](#iflot) | Teknik birimler | 10 |
+| [`EQUZ`](#equz) | Ekipmanın zaman dilimleri | 36 |
+| [`ILOA`](#iloa) | Teknik nesnenin yeri ve hesap tayini | 46 |
+| [`IFLOT`](#iflot) | Teknik birimler | 48 |
 | [`IFLOTX`](#iflotx) | Teknik birim tanımları | 4 |
-| [`AFIH`](#afih) | Bakım siparişi başlığı | 12 |
-| [`QMIH`](#qmih) | Bildirimin bakım verileri | 9 |
+| [`AFIH`](#afih) | Bakım siparişi başlığı | 13 |
+| [`QMIH`](#qmih) | Bildirimin bakım verileri | 10 |
 | [`MPLA`](#mpla) | Bakım planları | 8 |
 | [`MPOS`](#mpos) | Bakım planı kalemleri | 12 |
 | [`BGMK`](#bgmk) | Ana garanti başlığı | 10 |
@@ -58,8 +58,22 @@
 | [`T499S`](#t499s) | Üretim yerindeki yerleşimler | 5 |
 | [`TAPL`](#tapl) | Teknik birimin iş planlarına bağlantısı | 15 |
 | [`TPST`](#tpst) | Teknik birimin ürün ağacı bağlantısı | 10 |
-| [`HIKO`](#hiko) | Geçmiş bakım siparişi başlığı | 24 |
-| [`HIVG`](#hivg) | Geçmiş bakım siparişi operasyonu | 13 |
+| [`HIKO`](#hiko) | Geçmiş bakım siparişi başlığı | 52 |
+| [`HIVG`](#hivg) | Geçmiş bakım siparişi operasyonu | 55 |
+| [`SER04`](#ser04) | Kalite kontrol partisi seri numarası başlığı | 7 |
+| [`SER05`](#ser05) | Üretim siparişi seri numarası başlığı | 12 |
+| [`SER06`](#ser06) | Taşıma birimi seri numarası başlığı | 9 |
+| [`SER07`](#ser07) | Sayım belgesi seri numarası başlığı | 11 |
+| [`SER08`](#ser08) | Satınalma siparişi seri numarası başlığı | 14 |
+| [`SER09`](#ser09) | Satınalma talebi seri numarası başlığı | 12 |
+| [`SERI`](#seri) | Seri numaraları | 14 |
+| [`BGMS`](#bgms) | Garanti ana kaydı kalem metinleri | 6 |
+| [`BGMT`](#bgmt) | Garanti ana kaydı metinleri | 5 |
+| [`BGMZ`](#bgmz) | Garanti sayaçları | 10 |
+| [`IHSG`](#ihsg) | Bakım nesnesinin çalışma izinleri | 20 |
+| [`HIMA`](#hima) | Bakım siparişi geçmişi: malzemeler | 24 |
+| [`INET`](#inet) | Bakım nesneleri arasındaki bağlantılar (ağ) | 15 |
+| [`INETX`](#inetx) | Bakım nesnesi bağlantı adları | 5 |
 
 ## EQUI
 
@@ -86,6 +100,41 @@ Ekipman ana kaydı
 | `LVORM` | CHAR | 1 | Silme işareti (X: Silinecek) |
 | `ERDAT` | DATS | 8 | Oluşturulma tarihi |
 | `ERNAM` | CHAR | 12 | Kaydı oluşturan kullanıcı |
+| `AEDAT` | DATS | 8 | Son değişiklik tarihi |
+| `AENAM` | CHAR | 12 | Son değiştiren kullanıcı |
+| `ANSDT` | DATS | 8 | Alım tarihi |
+| `ANSWT` | CURR | 13,2 | Edinim değeri |
+| `AULDT` | DATS | 8 | Sahaya teslim tarihi |
+| `BAUJJ` | CHAR | 4 | Üretim yılı |
+| `BAUMM` | CHAR | 2 | Üretim ayı |
+| `BEGRU` | CHAR | 4 | Yetki grubu |
+| `BEGRUI` | CHAR | 1 | Yetki grubunun kaynağı (miras göstergesi) |
+| `BRGEW` | QUAN | 15,3 | Brüt ağırlık |
+| `BSTVP` | CHAR | 1 | Son stok hareketindeki stok türü |
+| `CHARGE` | CHAR | 10 | Parti numarası |
+| `CUOBJ` | NUMC | 18 | Sınıflandırma nesnesinin iç numarası |
+| `DATLWB` | DATS | 8 | Son mal hareketinin tarihi |
+| `ELIEF` | CHAR | 10 | Satıcı |
+| `EMATN` | CHAR | 18 | Üretici parça malzemesi (MPN) |
+| `EQASP` | LANG | 1 | Kısa metnin dili |
+| `EQLFN` | NUMC | 3 | Aynı gün içindeki sıra |
+| `EQSNR` | CHAR | 18 | Ekipmanın seri numarası sürümü |
+| `GEWEI` | UNIT | 3 | Ağırlık birimi |
+| `GROES` | CHAR | 32 | Boyut veya ölçüler (serbest metin) |
+| `GWLDT` | DATS | 8 | Müşteri garantisinin başlangıç tarihi |
+| `GWLDV` | DATS | 8 | Satıcı garantisinin başlangıcı |
+| `GWLEN` | DATS | 8 | Garanti bitişi |
+| `HANDLE` | CHAR | 22 | Taşıma biriminin iç kimliği |
+| `INVNR` | CHAR | 25 | Envanter numarası |
+| `KMATN` | CHAR | 18 | Konfigürasyon malzemesi |
+| `KRFKZ` | CHAR | 1 | Konfigürasyon göstergesi |
+| `KUNDE` | CHAR | 10 | Müşteri (muhatap) numarası |
+| `MGANR` | CHAR | 20 | Ana garanti numarası |
+| `REVLV` | CHAR | 2 | Malzeme revizyon düzeyi |
+| `SERGE` | CHAR | 30 | Üretici seri numarası |
+| `WAERS` | CUKY | 5 | Para birimi |
+| `WDBWT` | CURR | 13,2 | Yenileme değeri |
+| `WERK` | CHAR | 4 | Üretim yeri |
 
 **İlişkiler**
 
@@ -134,8 +183,34 @@ Ekipmanın zaman dilimleri
 | `ILOAN` | CHAR | 12 | Yerleşim ve hesap tayini kaydı |
 | `IWERK` | CHAR | 4 | Bakım planlama yeri |
 | `INGRP` | CHAR | 3 | Planlayıcı grubu |
-| `GEWRK` | NUMC | 8 | Sorumlu iş yeri (iç numara) * |
+| `GEWRK` | NUMC | 8 | Sorumlu iş yeri (iç numara) |
 | `HEQUI` | CHAR | 18 | Üst ekipman |
+| `AEDAT` | DATS | 8 | Son değişiklik tarihi |
+| `AENAM` | CHAR | 12 | Son değiştiren kullanıcı |
+| `BLDAT` | DATS | 8 | Belge tarihi |
+| `EQUZN` | NUMC | 3 | Aynı gündeki kullanım kaydı sırası |
+| `ERDAT` | DATS | 8 | Oluşturulma tarihi |
+| `ERNAM` | CHAR | 12 | Kaydı oluşturan kullanıcı |
+| `FUNCID` | CHAR | 40 | İşlev kimliği |
+| `GEWRKI` | CHAR | 1 | Ana iş yerinin kaynağı (miras göstergesi) |
+| `HEQNR` | CHAR | 4 | Üst ekipmandaki yer sırası |
+| `IBLNR` | CHAR | 10 | Sayım belgesi numarası |
+| `INGRPI` | CHAR | 1 | Planlama grubunun kaynağı (miras göstergesi) |
+| `IWERKI` | CHAR | 1 | Planlama üretim yerinin kaynağı (miras göstergesi) |
+| `KUND1` | CHAR | 10 | Müşteri |
+| `KUND2` | CHAR | 10 | Son müşteri |
+| `KUND3` | CHAR | 10 | İşletmeci |
+| `LIZNR` | CHAR | 20 | Lisans numarası |
+| `LVORM` | CHAR | 1 | Silme işareti (X: Silinecek) |
+| `MAPAR` | CHAR | 30 | Üretici parça numarası |
+| `PM_OBJTY` | CHAR | 2 | İş yerinin nesne türü |
+| `RBNR` | CHAR | 9 | Katalog profili |
+| `RBNR_I` | CHAR | 1 | Katalog profilinin kaynağı (miras göstergesi) |
+| `SUBMT` | CHAR | 18 | Yapı tipi |
+| `TECHS` | CHAR | 12 | Standart varyant |
+| `TIDNR` | CHAR | 25 | Teknik kimlik numarası |
+| `TIDNRI` | CHAR | 1 | Teknik kimliğin kaynağı (miras göstergesi) |
+| `TIMBI` | TIMS | 6 | Kaydın bitiş saati |
 
 **İlişkiler**
 
@@ -163,6 +238,43 @@ Teknik nesnenin yeri ve hesap tayini
 | `BUKRS` | CHAR | 4 | Şirket kodu |
 | `KOKRS` | CHAR | 4 | Kontrol alanı |
 | `KOSTL` | CHAR | 10 | Masraf yeri |
+| `ABCKZI` | CHAR | 1 | ABC göstergesinin kaynağı (miras göstergesi) |
+| `ADRNR` | CHAR | 10 | Adres numarası |
+| `ADRNRI` | CHAR | 1 | Adresin kaynağı (miras göstergesi) |
+| `ANLNR` | CHAR | 12 | Şirket aracının varlık numarası |
+| `ANLNRI` | CHAR | 1 | Varlığın kaynağı (miras göstergesi) |
+| `ANLUN` | CHAR | 4 | Varlık alt numarası |
+| `AUFNR` | CHAR | 12 | Sipariş numarası (iç, üretim veya bakım) |
+| `AUFNRI` | CHAR | 1 | Hesaplaşma siparişinin kaynağı (miras göstergesi) |
+| `BEBER` | CHAR | 3 | Tesis bölümü |
+| `BEBERI` | CHAR | 1 | İşletme alanının kaynağı (miras göstergesi) |
+| `BUKRSI` | CHAR | 1 | Şirket kodunun kaynağı (miras göstergesi) |
+| `CR_OBJTY` | CHAR | 2 | İş yerinin nesne türü |
+| `DAUFN` | CHAR | 12 | Sürekli (daimi) sipariş |
+| `DAUFNI` | CHAR | 1 | Sürekli siparişin kaynağı (miras göstergesi) |
+| `EQFNR` | CHAR | 30 | Sıralama alanı |
+| `EQFNRI` | CHAR | 1 | Sıralama alanının kaynağı (miras göstergesi) |
+| `GSBER` | CHAR | 4 | İş alanı |
+| `GSBERI` | CHAR | 1 | İş alanının kaynağı (miras göstergesi) |
+| `KOKRSI` | CHAR | 1 | Kontrol alanının kaynağı (miras göstergesi) |
+| `KOSTLI` | CHAR | 1 | Masraf yerinin kaynağı (miras göstergesi) |
+| `MSGRP` | CHAR | 8 | Oda |
+| `MSGRPI` | CHAR | 1 | Odanın kaynağı (miras göstergesi) |
+| `OWNER` | CHAR | 1 | Adresin sahibi olan kullanım (X) |
+| `PPSID` | NUMC | 8 | Üretim iş yerinin nesne numarası |
+| `PPSIDI` | CHAR | 1 | Üretim iş yerinin kaynağı (miras göstergesi) |
+| `PROID` | NUMC | 8 | Bağlı PYP öğesi |
+| `PROIDI` | CHAR | 1 | PYP öğesinin kaynağı (miras göstergesi) |
+| `SPART` | CHAR | 2 | Bölüm (sektör) |
+| `SPARTI` | CHAR | 1 | Bölümün kaynağı (miras göstergesi) |
+| `SWERKI` | CHAR | 1 | Bakım üretim yerinin kaynağı (miras göstergesi) |
+| `TPLNRI` | CHAR | 1 | Fonksiyonel yerin kaynağı (miras göstergesi) |
+| `VKBUR` | CHAR | 4 | Satış bürosu |
+| `VKGRP` | CHAR | 3 | Satış grubu |
+| `VKORG` | CHAR | 4 | Satış organizasyonu |
+| `VKORGI` | CHAR | 1 | Satış organizasyonunun kaynağı (miras göstergesi) |
+| `VTWEG` | CHAR | 2 | Dağıtım kanalı |
+| `VTWEGI` | CHAR | 1 | Dağıtım kanalının kaynağı (miras göstergesi) |
 
 **İlişkiler**
 
@@ -186,11 +298,49 @@ Teknik birimler
 | `FLTYP` | CHAR | 1 | Teknik birim kategorisi |
 | `TPLMA` | CHAR | 30 | Üst teknik birim |
 | `ILOAN` | CHAR | 12 | Yerleşim ve hesap tayini kaydı |
-| `IWERK` | CHAR | 4 | Bakım planlama yeri * |
+| `IWERK` | CHAR | 4 | Bakım planlama yeri |
 | `OBJNR` | CHAR | 22 | Nesne numarası (durum ve maliyet kayıtlarına bağlar) |
 | `IEQUI` | CHAR | 1 | Ekipman takılabilir |
-| `LVORM` | CHAR | 1 | Silme işareti (X: Silinecek) * |
+| `LVORM` | CHAR | 1 | Silme işareti (X: Silinecek) |
 | `AEDAT` | DATS | 8 | Son değişiklik tarihi |
+| `AENAM` | CHAR | 12 | Son değiştiren kullanıcı |
+| `ANSDT` | DATS | 8 | Alım tarihi |
+| `ANSWT` | CURR | 13,2 | Edinim değeri |
+| `BAUJJ` | CHAR | 4 | Üretim yılı |
+| `BAUMM` | CHAR | 2 | Üretim ayı |
+| `BEGRU` | CHAR | 4 | Yetki grubu |
+| `BRGEW` | QUAN | 15,3 | Brüt ağırlık |
+| `DATAB` | DATS | 8 | Geçerlilik başlangıcı |
+| `EINZL` | CHAR | 1 | Aynı anda yalnızca bir ekipman takılabilir (X) |
+| `EINZLI` | CHAR | 1 | Tekli takma göstergesinin kaynağı (miras göstergesi) |
+| `EMATN` | CHAR | 18 | Üretici parça malzemesi (MPN) |
+| `EQART` | CHAR | 10 | Nesne türü |
+| `ERDAT` | DATS | 8 | Oluşturulma tarihi |
+| `ERNAM` | CHAR | 12 | Kaydı oluşturan kullanıcı |
+| `GEWEI` | UNIT | 3 | Ağırlık birimi |
+| `GROES` | CHAR | 32 | Boyut veya ölçüler (serbest metin) |
+| `HANDLE` | CHAR | 22 | Taşıma biriminin iç kimliği |
+| `HERST` | CHAR | 30 | Üretici |
+| `IEQUII` | CHAR | 1 | Ekipman takma izninin kaynağı (miras göstergesi) |
+| `INGRP` | CHAR | 3 | Planlayıcı grubu |
+| `INGRPI` | CHAR | 1 | Planlama grubunun kaynağı (miras göstergesi) |
+| `INVNR` | CHAR | 25 | Envanter numarası |
+| `ISTYP` | CHAR | 1 | Fonksiyonel yer montaj türü |
+| `IWERKI` | CHAR | 1 | Planlama üretim yerinin kaynağı (miras göstergesi) |
+| `MAPAR` | CHAR | 30 | Üretici parça numarası |
+| `MAPARI` | CHAR | 1 | Parça numarasının kaynağı (miras göstergesi) |
+| `MLANG` | LANG | 1 | Asıl dil |
+| `PM_OBJTY` | CHAR | 2 | İş yerinin nesne türü |
+| `POSNR` | NUMC | 6 | Kalem numarası |
+| `RBNR` | CHAR | 9 | Katalog profili |
+| `RBNR_I` | CHAR | 1 | Katalog profilinin kaynağı (miras göstergesi) |
+| `SERGE` | CHAR | 30 | Üretici seri numarası |
+| `SUBMT` | CHAR | 18 | Yapı tipi |
+| `SUBMTI` | CHAR | 1 | Yapı malzemesinin kaynağı (miras göstergesi) |
+| `TPLKZ` | CHAR | 5 | Yapı göstergesi |
+| `TRPNR` | CHAR | 30 | Referans teknik birim |
+| `TYPBZ` | CHAR | 20 | Üretici modeli |
+| `WAERS` | CUKY | 5 | Para birimi |
 
 **İlişkiler**
 
@@ -241,7 +391,8 @@ Bakım siparişi başlığı
 | `BAUTL` | CHAR | 18 | Tesisat (montaj) grubu |
 | `QMNUM` | CHAR | 12 | Bildirim numarası |
 | `WARPL` | CHAR | 12 | Bakım planı numarası |
-| `ADDAT` | DATS | 8 | Referans tarih * |
+| `ADDAT` | DATS | 8 | Referans tarih |
+| `ARTPR` | CHAR | 2 | Öncelik türü |
 
 **İlişkiler**
 
@@ -269,6 +420,7 @@ Bildirimin bakım verileri
 | `AUSVN` | DATS | 8 | Arıza başlangıç tarihi |
 | `AUSBS` | DATS | 8 | Arıza bitiş tarihi |
 | `AUSZT` | FLTP | 16 | Duruş süresi (saniye) * |
+| `INGRP` | CHAR | 3 | Planlayıcı grubu |
 
 **İlişkiler**
 
@@ -289,10 +441,10 @@ Bakım planları
 |---|---|---|---|
 | `MANDT` | CLNT | 3 | Üst birim (client) |
 | `WARPL` | CHAR | 12 | Bakım planı numarası |
-| `MPTYP` | CHAR | 2 | Plan kategorisi (PM: Bakım siparişi, NO: Bildirim) * |
+| `MPTYP` | CHAR | 2 | Plan kategorisi (PM: Bakım siparişi, NO: Bildirim) |
 | `WPTXT` | CHAR | 40 | Plan tanımı |
 | `STADT` | DATS | 8 | Başlangıç tarihi |
-| `ABRHO` | DEC | 3 | Çağrı ufku veya planlama süresi * |
+| `ABRHO` | DEC | 3 | Çağrı ufku veya planlama süresi |
 | `OBJNR` | CHAR | 22 | Nesne numarası (durum ve maliyet kayıtlarına bağlar) |
 | `LVORM` | CHAR | 1 | Çağrıya kapalı |
 
@@ -1309,6 +1461,34 @@ Geçmiş bakım siparişi başlığı
 | `ILART` | CHAR | 3 | Bakım faaliyet türü |
 | `QMNUM` | CHAR | 12 | Bildirim numarası |
 | `HISDA` | DATS | 8 | Geçmişe aktarma tarihi |
+| `LTEXT` | CHAR | 1 | Uzun metin var (X) |
+| `LOEKZ` | CHAR | 1 | Silme göstergesi |
+| `MAUFNR` | CHAR | 12 | Üst sipariş |
+| `LEAD_AUFNR` | CHAR | 12 | Sipariş ağında en üstteki sipariş |
+| `PLVAR` | CHAR | 2 | Plan sürümü (geçerli plan çoğunlukla 01) |
+| `OBJNR` | CHAR | 22 | Nesne numarası (durum ve maliyet kayıtlarına bağlar) |
+| `VAPLZ` | CHAR | 8 | Ana iş yeri |
+| `GSBER` | CHAR | 4 | İş alanı |
+| `KOKRS` | CHAR | 4 | Kontrol alanı |
+| `WAERS` | CUKY | 5 | Para birimi |
+| `PSPEL` | NUMC | 8 | Bağlı PYP öğesi (iç numara) |
+| `PLNTY` | CHAR | 1 | İş planı türü |
+| `PLNNR` | CHAR | 8 | İş planı grubu |
+| `PLNAL` | CHAR | 2 | Grup sayacı |
+| `ZAEHL` | NUMC | 8 | Sayaç |
+| `ERNAM` | CHAR | 12 | Kaydı oluşturan kullanıcı |
+| `ERDAT` | DATS | 8 | Oluşturulma tarihi |
+| `AENAM` | CHAR | 12 | Son değiştiren kullanıcı |
+| `AEDAT` | DATS | 8 | Son değişiklik tarihi |
+| `ANLZU` | CHAR | 1 | Bakımda sistemin durumu (çalışır, duruşta) |
+| `PM_OBJTY` | CHAR | 2 | İş yerinin nesne türü |
+| `KUNUM` | CHAR | 10 | Müşteri numarası |
+| `ABNUM` | INT4 | 10 | Bakım planı çağrı numarası |
+| `WAPOS` | CHAR | 16 | Bakım kalemi |
+| `OBKNR` | INT4 | 10 | Nesne listesi numarası |
+| `REVNR` | CHAR | 8 | Revizyon numarası |
+| `USER4` | CURR | 11,2 | Tahmini toplam maliyet |
+| `SERIALNR` | CHAR | 18 | Seri numarası |
 
 **İlişkiler**
 
@@ -1342,6 +1522,48 @@ Geçmiş bakım siparişi operasyonu
 | `ARBEI` | QUAN | 7,1 | İş yükü |
 | `ARBEH` | UNIT | 3 | İş yükünün birimi |
 | `ISMNW` | QUAN | 13,3 | Fiili iş |
+| `PLNTY` | CHAR | 1 | İş planı türü |
+| `PLNNR` | CHAR | 8 | İş planı grubu |
+| `PLNKN` | NUMC | 8 | Operasyon düğümü |
+| `ZAEHL` | NUMC | 8 | Sayaç |
+| `ARBPL` | CHAR | 8 | İş yeri |
+| `KTSCH` | CHAR | 7 | Standart metin anahtarı |
+| `ANLZU` | CHAR | 1 | Bakımda sistemin durumu (çalışır, duruşta) |
+| `ISTRU` | CHAR | 18 | Bakım montaj grubu |
+| `OBJNR` | CHAR | 22 | Nesne numarası (durum ve maliyet kayıtlarına bağlar) |
+| `ANZZL` | INT1 | 3 | Gereken kapasite sayısı |
+| `ISMNE` | UNIT | 3 | İşin birimi |
+| `ISDD` | DATS | 8 | Gerçekleşen başlangıç |
+| `ISDZ` | TIMS | 6 | Operasyonun fiili başlangıç saati |
+| `IEDD` | DATS | 8 | Gerçekleşen bitiş |
+| `IEDZ` | TIMS | 6 | Operasyonun fiili bitiş saati |
+| `LOGRP` | CHAR | 3 | Ücret grubu |
+| `LOART` | CHAR | 4 | Ücret türü |
+| `LOANZ` | DEC | 3 | Basılacak ücret fişi sayısı |
+| `QUALF` | CHAR | 2 | Gereken nitelik |
+| `RUECK` | NUMC | 10 | Teyit numarası |
+| `RMZHL` | NUMC | 8 | Teyit sayacı |
+| `MGVRG` | QUAN | 13,3 | Operasyonun planlanan miktarı |
+| `MEINH` | UNIT | 3 | Alternatif ölçü birimi |
+| `PREIS` | CURR | 11,2 | Değerleme fiyatı |
+| `PEINH` | DEC | 5 | Fiyat birimi (fiyat kaç birim için) |
+| `WAERS` | CUKY | 5 | Para birimi |
+| `PLIFZ` | DEC | 3 | Planlanan teslim süresi (gün) |
+| `SAKTO` | CHAR | 10 | Ana hesap |
+| `MATKL` | CHAR | 9 | Mal grubu |
+| `EKORG` | CHAR | 4 | Satınalma organizasyonu |
+| `EKGRP` | CHAR | 3 | Satınalma grubu |
+| `ESOKZ` | CHAR | 1 | Bilgi kaydı kategorisi (0: Standart, 2: Konsinye, 3: Fason) |
+| `INFNR` | CHAR | 10 | Bilgi kaydı numarası |
+| `LIFNR` | CHAR | 10 | Satıcı numarası |
+| `SORTL` | CHAR | 10 | Arama terimi |
+| `PERNR` | NUMC | 8 | Personel numarası |
+| `OTYPE` | CHAR | 2 | Nesne türü (O: Organizasyon birimi, S: Pozisyon, C: İş, P: Kişi) |
+| `SLWID` | CHAR | 7 | Kullanıcı alanları anahtarı |
+| `USR00` | CHAR | 20 | Kullanıcı alanı: metin 1 |
+| `AUFKT` | DEC | 3 | Bakım operasyonunun yapılma katsayısı |
+| `TPLNR` | CHAR | 30 | Teknik birim |
+| `EQUNR` | CHAR | 18 | Ekipman numarası |
 
 **İlişkiler**
 
@@ -1349,3 +1571,364 @@ Geçmiş bakım siparişi operasyonu
 |---|---|---|
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+
+## SER04
+
+Kalite kontrol partisi seri numarası başlığı
+
+**Birincil anahtar:** `MANDT`, `OBKNR`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `OBKNR` | INT4 | 10 | Nesne listesi numarası |
+| `PRUEFLOS` | NUMC | 12 | Kontrol partisi numarası |
+| `DATUM` | DATS | 8 | Tarih |
+| `UZEIT` | TIMS | 6 | Saat |
+| `ANZSN` | INT4 | 10 | Seri numarası sayısı |
+| `VORGANG` | CHAR | 4 | Seri numarası işlemi |
+
+## SER05
+
+Üretim siparişi seri numarası başlığı
+
+**Birincil anahtar:** `MANDT`, `OBKNR`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `OBKNR` | INT4 | 10 | Nesne listesi numarası |
+| `PPAUFNR` | CHAR | 12 | Üretim siparişi numarası |
+| `PPPOSNR` | NUMC | 4 | Üretim siparişi kalemi |
+| `DATUM` | DATS | 8 | Tarih |
+| `UZEIT` | TIMS | 6 | Saat |
+| `ANZSN` | INT4 | 10 | Seri numarası sayısı |
+| `VORGANG` | CHAR | 4 | Seri numarası işlemi |
+| `PPAUTYP` | NUMC | 2 | Emir kategorisi |
+| `PPAUFART` | CHAR | 4 | Emir türü |
+| `PPWERK` | CHAR | 4 | Üretim yeri |
+| `PMRSORD` | CHAR | 1 | Onarım siparişi göstergesi |
+
+## SER06
+
+Taşıma birimi seri numarası başlığı
+
+**Birincil anahtar:** `MANDT`, `OBKNR`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `OBKNR` | INT4 | 10 | Nesne listesi numarası |
+| `VENUM` | CHAR | 10 | Taşıma biriminin iç numarası |
+| `VEPOS` | NUMC | 6 | Taşıma birimi kalemi |
+| `EXIDV` | CHAR | 20 | Taşıma birimi numarası (etiketteki SSCC olabilir) |
+| `DATUM` | DATS | 8 | Tarih |
+| `UZEIT` | TIMS | 6 | Saat |
+| `ANZSN` | INT4 | 10 | Seri numarası sayısı |
+| `VORGANG` | CHAR | 4 | Seri numarası işlemi |
+
+## SER07
+
+Sayım belgesi seri numarası başlığı
+
+**Birincil anahtar:** `MANDT`, `OBKNR`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `OBKNR` | INT4 | 10 | Nesne listesi numarası |
+| `IBLNR` | CHAR | 10 | Sayım belgesi numarası |
+| `ZEILI` | NUMC | 3 | Sayım belgesi kalemi |
+| `MJAHR` | NUMC | 4 | Malzeme belgesi yılı |
+| `WERK` | CHAR | 4 | Üretim yeri |
+| `LAGERORT` | CHAR | 4 | Depo yeri |
+| `CHARGE` | CHAR | 10 | Parti numarası |
+| `BSTAR` | CHAR | 1 | Stok türü |
+| `ANZSN` | INT4 | 10 | Seri numarası sayısı |
+| `DATUM` | DATS | 8 | Tarih |
+
+## SER08
+
+Satınalma siparişi seri numarası başlığı
+
+**Birincil anahtar:** `MANDT`, `OBKNR`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `OBKNR` | INT4 | 10 | Nesne listesi numarası |
+| `EBELN` | CHAR | 10 | Satınalma belge numarası |
+| `EBELP` | NUMC | 5 | Satınalma belge kalemi |
+| `ETENR` | NUMC | 4 | Termin satırı numarası |
+| `BSTYP` | CHAR | 1 | Belge kategorisi |
+| `BSART` | CHAR | 4 | Belge türü |
+| `PSTYP` | CHAR | 1 | Kalem kategorisi |
+| `SERRU` | CHAR | 1 | Fason türü |
+| `WERK` | CHAR | 4 | Üretim yeri |
+| `ANZSN` | INT4 | 10 | Seri numarası sayısı |
+| `DATUM` | DATS | 8 | Tarih |
+| `LOEKZ` | CHAR | 1 | Silme göstergesi |
+| `STAPO` | CHAR | 1 | Kalem istatistiki (X) |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN eşit |
+
+## SER09
+
+Satınalma talebi seri numarası başlığı
+
+**Birincil anahtar:** `MANDT`, `OBKNR`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `OBKNR` | INT4 | 10 | Nesne listesi numarası |
+| `BANFN` | CHAR | 10 | Satınalma talebi numarası |
+| `BNFPO` | NUMC | 5 | Satınalma talebi kalemi |
+| `ETENR` | NUMC | 4 | Termin satırı numarası |
+| `BSTYP` | CHAR | 1 | Belge kategorisi |
+| `BSART` | CHAR | 4 | Belge türü |
+| `PSTYP` | CHAR | 1 | Kalem kategorisi |
+| `WERK` | CHAR | 4 | Üretim yeri |
+| `LOEKZ` | CHAR | 1 | Silme göstergesi |
+| `ANZSN` | INT4 | 10 | Seri numarası sayısı |
+| `DATUM` | DATS | 8 | Tarih |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `BANFN` | [`EBAN`](07-satinalma.md#eban) | BANFN eşit |
+
+## SERI
+
+Seri numaraları
+
+**Birincil anahtar:** `MANDT`, `MATNR`, `SERNR`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `MATNR` | CHAR | 18 | Malzeme numarası |
+| `SERNR` | CHAR | 18 | Seri numarası |
+| `ERNAM` | CHAR | 12 | Kaydı oluşturan kullanıcı |
+| `ERDAT` | DATS | 8 | Oluşturulma tarihi |
+| `AENAM` | CHAR | 12 | Son değiştiren kullanıcı |
+| `AEDAT` | DATS | 8 | Son değişiklik tarihi |
+| `EQUNR` | CHAR | 18 | Ekipman numarası |
+| `STATUS` | CHAR | 1 | Seri numarası yönetiminin durumu |
+| `WERK` | CHAR | 4 | Üretim yeri |
+| `LAGER` | CHAR | 4 | Depo yeri |
+| `CHARGE` | CHAR | 10 | Parti numarası |
+| `KUNDE` | CHAR | 10 | Müşteri (muhatap) numarası |
+| `BLART` | CHAR | 2 | Belge türü |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `EQUNR` | [`EQUI`](#equi) | EQUNR eşit |
+
+## BGMS
+
+Garanti ana kaydı kalem metinleri
+
+**Birincil anahtar:** `MANDT`, `MGANR`, `POSNM`, `SPRAS`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `MGANR` | CHAR | 20 | Ana garanti numarası |
+| `POSNM` | NUMC | 6 | Garanti kalemi |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `POSTX` | CHAR | 40 | Garanti kaleminin metni |
+| `KZLTX` | CHAR | 1 | Uzun metin var (X) |
+
+## BGMT
+
+Garanti ana kaydı metinleri
+
+**Birincil anahtar:** `MANDT`, `MGANR`, `SPRAS`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `MGANR` | CHAR | 20 | Ana garanti numarası |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `GAKTX` | CHAR | 40 | Garanti metni |
+| `KZLTX` | CHAR | 1 | Uzun metin var (X) |
+
+## BGMZ
+
+Garanti sayaçları
+
+**Birincil anahtar:** `MANDT`, `MGANR`, `POSNM`, `GAZPS`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `MGANR` | CHAR | 20 | Ana garanti numarası |
+| `POSNM` | NUMC | 6 | Garanti kalemi |
+| `GAZPS` | NUMC | 6 | Garanti sayacı kalemi |
+| `GAZNA` | CHAR | 30 | Garanti sayacı |
+| `GAZAL` | NUMC | 10 | Garanti sayacının iç numarası |
+| `RANGF` | CHAR | 6 | Bankanın sırası |
+| `GAZWT` | FLTP | 16,16 | Sayacın sınır değeri |
+| `RECDU` | UNIT | 3 | Girilen değerin birimi |
+| `EXPON` | INT2 | 5 | Gösterimde 10 tabanlı üs |
+
+## IHSG
+
+Bakım nesnesinin çalışma izinleri
+
+**Birincil anahtar:** `MANDT`, `OBJNR`, `COUNTER`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `OBJNR` | CHAR | 22 | Nesne numarası (durum ve maliyet kayıtlarına bağlar) |
+| `COUNTER` | NUMC | 6 | Sayaç |
+| `ERDAT` | DATS | 8 | Oluşturulma tarihi |
+| `ERNAM` | CHAR | 12 | Kaydı oluşturan kullanıcı |
+| `AEDAT` | DATS | 8 | Son değişiklik tarihi |
+| `AENAM` | CHAR | 12 | Son değiştiren kullanıcı |
+| `PMSOG` | CHAR | 10 | Çalışma izni anahtarı |
+| `K_AF` | CHAR | 1 | Siparişin serbest bırakılmasını engeller (X) |
+| `K_AA` | CHAR | 1 | Siparişin tamamlanmasını engeller (X) |
+| `KZLTX` | CHAR | 1 | Uzun metin var (X) |
+| `EQUNR` | CHAR | 18 | Ekipman numarası |
+| `TPLNR` | CHAR | 30 | Teknik birim |
+| `AUFNR` | CHAR | 12 | Sipariş numarası (iç, üretim veya bakım) |
+| `VORNR` | CHAR | 4 | Operasyon numarası |
+| `CLASS` | CHAR | 18 | Sınıf numarası |
+| `LVORM` | CHAR | 1 | Silme işareti (X: Silinecek) |
+| `PLNTY` | CHAR | 1 | İş planı türü |
+| `PLNNR` | CHAR | 8 | İş planı grubu |
+| `PLNAL` | CHAR | 2 | Grup sayacı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `EQUNR` | [`EQUI`](#equi) | EQUNR eşit |
+| `TPLNR` | [`IFLOT`](#iflot) | TPLNR eşit |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
+
+## HIMA
+
+Bakım siparişi geçmişi: malzemeler
+
+**Birincil anahtar:** `MANDT`, `AUFNR`, `VORNR`, `RSPOS`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `AUFNR` | CHAR | 12 | Sipariş numarası (iç, üretim veya bakım) |
+| `VORNR` | CHAR | 4 | Operasyon numarası |
+| `RSPOS` | NUMC | 4 | Rezervasyon kalemi |
+| `MATNR` | CHAR | 18 | Malzeme numarası |
+| `POSNR` | CHAR | 4 | Kalem numarası |
+| `POSTP` | CHAR | 1 | Kalem kategorisi (L: Stok, N: Stok dışı, T: Metin) |
+| `POTX1` | CHAR | 40 | Kalem metni, satır 1 |
+| `WERKS` | CHAR | 4 | Üretim yeri |
+| `LGORT` | CHAR | 4 | Depo yeri |
+| `CHARG` | CHAR | 10 | Parti numarası |
+| `BDMNG` | QUAN | 13,3 | İhtiyaç miktarı |
+| `MEINS` | UNIT | 3 | Temel ölçü birimi |
+| `SHKZG` | CHAR | 1 | Borç/alacak göstergesi (S: Borç, H: Alacak) |
+| `ENMNG` | QUAN | 13,3 | Çekilen miktar |
+| `ENWRT` | CURR | 13,2 | Çekilen miktarın tutarı |
+| `WAERS` | CUKY | 5 | Para birimi |
+| `EKGRP` | CHAR | 3 | Satınalma grubu |
+| `LIFNR` | CHAR | 10 | Satıcı numarası |
+| `LIFZT` | DEC | 3 | Teslim süresi (gün) |
+| `MATKL` | CHAR | 9 | Mal grubu |
+| `GPREIS` | CURR | 15,2 | Bileşenin fiyatı (işlem para birimi) |
+| `PEINH` | DEC | 5 | Fiyat birimi (fiyat kaç birim için) |
+| `SAKNR` | CHAR | 10 | Ana hesap numarası |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
+| `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR eşit |
+| `SAKNR` | [`SKB1`](01-finans.md#skb1) | SAKNR eşit |
+
+## INET
+
+Bakım nesneleri arasındaki bağlantılar (ağ)
+
+**Birincil anahtar:** `MANDT`, `KANTE`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `KANTE` | CHAR | 18 | Bağlantı numarası |
+| `MLANG` | LANG | 1 | Asıl dil |
+| `NETID` | CHAR | 8 | Ağ kimliği |
+| `KANTYP` | CHAR | 1 | Bağlantı kategorisi |
+| `TPVON` | CHAR | 30 | Bağlantının başladığı fonksiyonel yer |
+| `EQVON` | CHAR | 18 | Bağlantının başladığı ekipman |
+| `STATUS` | CHAR | 22 | Durum nesnesi numarası |
+| `ERDAT` | DATS | 8 | Oluşturulma tarihi |
+| `ERNAM` | CHAR | 12 | Kaydı oluşturan kullanıcı |
+| `AEDAT` | DATS | 8 | Son değişiklik tarihi |
+| `AENAM` | CHAR | 12 | Son değiştiren kullanıcı |
+| `BEGRU` | CHAR | 4 | Yetki grubu |
+| `LVORM` | CHAR | 1 | Silme işareti (X: Silinecek) |
+| `MATNR` | CHAR | 18 | Malzeme numarası |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+
+## INETX
+
+Bakım nesnesi bağlantı adları
+
+**Birincil anahtar:** `MANDT`, `KANTE`, `SPRAS`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `KANTE` | CHAR | 18 | Bağlantı numarası |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `KANXT` | CHAR | 40 | Bağlantının adı |
+| `KZLTX` | CHAR | 1 | Uzun metin var (X) |

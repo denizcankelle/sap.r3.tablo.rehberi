@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>HRP1001 tablosu: Organizasyon nesneleri arasındaki ilişkiler | SAP R/3 (ECC)</title>
-<meta name="description" content="SAP R/3 (ECC) HRP1001 tablosu: Organizasyon nesneleri arasındaki ilişkiler. 14 alanın Türkçe açıklaması ve tipi: MANDT, OTYPE, OBJID, PLVAR, RSIGN, RELAT.">
+<meta name="description" content="SAP R/3 (ECC) HRP1001 tablosu: Organizasyon nesneleri arasındaki ilişkiler. 24 alanın Türkçe açıklaması ve tipi: MANDT, OTYPE, OBJID, PLVAR, RSIGN, RELAT.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/HRP1001.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -23,15 +23,25 @@
 <tr><td><code>OBJID</code></td><td>Nesne numarası</td><td>NUMC (8)</td></tr>
 <tr><td><code>PLVAR</code></td><td>Plan sürümü</td><td>CHAR (2)</td></tr>
 <tr><td><code>RSIGN</code></td><td>İlişki yönü (A veya B)</td><td>CHAR (1)</td></tr>
-<tr><td><code>RELAT</code></td><td>İlişki türü (002: Bağlı olma, 003: Ait olma, 008: Pozisyonun sahibi, 012: Yöneticilik) *</td><td>CHAR (3)</td></tr>
+<tr><td><code>RELAT</code></td><td>İlişki türü (002: Bağlı olma, 003: Ait olma, 008: Pozisyonun sahibi, 012: Yöneticilik)</td><td>CHAR (3)</td></tr>
 <tr><td><code>ISTAT</code></td><td>Planlama durumu</td><td>CHAR (1)</td></tr>
-<tr><td><code>PRIOX</code></td><td>Öncelik *</td><td>CHAR (2)</td></tr>
+<tr><td><code>PRIOX</code></td><td>Öncelik</td><td>CHAR (2)</td></tr>
 <tr><td><code>BEGDA</code></td><td>Geçerlilik başlangıcı</td><td>DATS (8)</td></tr>
 <tr><td><code>ENDDA</code></td><td>Geçerlilik bitişi (açık kayıtta 31.12.9999)</td><td>DATS (8)</td></tr>
-<tr><td><code>VARYF</code></td><td>Değişken alan *</td><td>CHAR (10)</td></tr>
-<tr><td><code>SEQNR</code></td><td>Aynı anahtarlı kayıt sıra numarası *</td><td>NUMC (3)</td></tr>
+<tr><td><code>VARYF</code></td><td>Değişken alan</td><td>CHAR (10)</td></tr>
+<tr><td><code>SEQNR</code></td><td>Aynı anahtarlı kayıt sıra numarası</td><td>NUMC (3)</td></tr>
 <tr><td><code>SCLAS</code></td><td>Bağlı nesnenin türü</td><td>CHAR (2)</td></tr>
 <tr><td><code>SOBID</code></td><td>Bağlı nesnenin numarası</td><td>CHAR (45)</td></tr>
+<tr><td><code>ADATANR</code></td><td>Ek ilişki verisinin tablo numarası</td><td>-</td></tr>
+<tr><td><code>AEDTM</code></td><td>Son değişiklik tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>HISTO</code></td><td>Geçmiş kaydı göstergesi</td><td>CHAR (1)</td></tr>
+<tr><td><code>INFTY</code></td><td>Bilgi tipi</td><td>CHAR (4)</td></tr>
+<tr><td><code>ITXNR</code></td><td>Bilgi tipinün metin modülü</td><td>NUMC (8)</td></tr>
+<tr><td><code>OTJID</code></td><td>Nesne türü ile kimliğinin birleşimi</td><td>CHAR (10)</td></tr>
+<tr><td><code>PROZT</code></td><td>İlişkinin ağırlık yüzdesi</td><td>DEC (5,2)</td></tr>
+<tr><td><code>REASN</code></td><td>Kayıt nedeni</td><td>CHAR (2)</td></tr>
+<tr><td><code>SUBTY</code></td><td>Alt tür</td><td>CHAR (4)</td></tr>
+<tr><td><code>UNAME</code></td><td>Son değiştiren kullanıcı</td><td>CHAR (12)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

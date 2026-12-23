@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MSLB tablosu: Satıcıdaki (fason) özel stok | SAP R/3 (ECC)</title>
-<meta name="description" content="SAP R/3 (ECC) MSLB tablosu: Satıcıdaki (fason) özel stok. 8 alanın Türkçe açıklaması ve tipi: MANDT, MATNR, WERKS, CHARG, SOBKZ, LIFNR.">
+<meta name="description" content="SAP R/3 (ECC) MSLB tablosu: Satıcıdaki (fason) özel stok. 25 alanın Türkçe açıklaması ve tipi: MANDT, MATNR, WERKS, CHARG, SOBKZ, LIFNR.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/MSLB.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -27,6 +27,23 @@
 <tr><td><code>LIFNR</code></td><td>Satıcı numarası</td><td>CHAR (10)</td></tr>
 <tr><td><code>LBLAB</code></td><td>Serbest kullanılabilir stok</td><td>QUAN (13,3)</td></tr>
 <tr><td><code>LBINS</code></td><td>Kalite kontrol stoku</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ERSDA</code></td><td>Oluşturulma tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>LBDLL</code></td><td>Son sayım tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>LBEIN</code></td><td>Kısıtlı kullanım stoku</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LBFLL</code></td><td>Serbest kullanım stoku için sayım göstergesi (sonraki yıl)</td><td>CHAR (1)</td></tr>
+<tr><td><code>LBFLQ</code></td><td>Kalite kontroldeki stok için sayım göstergesi (sonraki yıl)</td><td>CHAR (1)</td></tr>
+<tr><td><code>LBILL</code></td><td>Serbest kullanım stoku için sayım göstergesi (cari yıl)</td><td>CHAR (1)</td></tr>
+<tr><td><code>LBILQ</code></td><td>Kalite kontroldeki stok için sayım göstergesi (cari yıl)</td><td>CHAR (1)</td></tr>
+<tr><td><code>LBJIN</code></td><td>Cari sayım göstergesinin mali yılı</td><td>NUMC (4)</td></tr>
+<tr><td><code>LBSPR</code></td><td>Sayım nedeniyle bloke (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>LBUML</code></td><td>Üretim yerleri arası transferdeki stok</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LBVEI</code></td><td>Önceki dönemde kısıtlı kullanım stoku</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LBVIN</code></td><td>Önceki dönemde kalite kontroldeki stok</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LBVLA</code></td><td>Önceki dönemde serbest kullanım stoku</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LBVLL</code></td><td>Serbest kullanım stoku için sayım göstergesi (önceki dönem)</td><td>CHAR (1)</td></tr>
+<tr><td><code>LBVLQ</code></td><td>Kalite kontroldeki stok için sayım göstergesi (önceki dönem)</td><td>CHAR (1)</td></tr>
+<tr><td><code>LFGJA</code></td><td>Güncel dönemin mali yılı</td><td>NUMC (4)</td></tr>
+<tr><td><code>LFMON</code></td><td>Güncel dönem (kayıt dönemi)</td><td>NUMC (2)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

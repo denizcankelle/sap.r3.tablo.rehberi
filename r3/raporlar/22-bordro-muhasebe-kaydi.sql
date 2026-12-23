@@ -1,0 +1,24 @@
+-- Bordrodan muhasebeye aktarılan tutarlar: ücret türünün hangi hesaba ve masraf yerine gittiği
+-- Kaynak: PEVST (çalıştırma), PPOIX (personel kalemleri), PPDIX (bağ), PPDIT (belge kalemi), PPDHD (belge başlığı)
+-- Yalnızca benzetim olmayan çalıştırmalar gelir. TERS_KAYIT_BELGESI doluysa belge ters kayıtla ilişkilidir.
+-- Kişi bazında tutar göstermez, ama yine de ücret bilgisidir: yetkisi olmayan kişilerle paylaşmayın.
+WITH P AS (
+    SELECT MANDT, '1000' AS SIRKET, '20260101' AS BASLANGIC, '20260131' AS BITIS
+    FROM SAPSR3.T000 WHERE MANDT = '100'
+)
+SELECT e.RUNID AS CALISTIRMA, h.BUDAT AS KAYIT_TARIHI, d.DOCNUM AS BORDRO_BELGESI,
+       i.LGART AS UCRET_TURU, d.HKONT AS HESAP, d.KOSTL AS MASRAF_YERI,
+       COUNT(DISTINCT i.PERNR) AS PERSONEL_SAYISI, SUM(i.BETRG) AS TUTAR, i.WAERS AS PARA_BIRIMI,
+       h.REVDOC AS TERS_KAYIT_BELGESI
+FROM SAPSR3.PEVST e
+JOIN P ON P.MANDT = e.MANDT
+JOIN SAPSR3.PPOIX i ON i.MANDT = e.MANDT AND i.RUNID = e.RUNID AND i.ACTSIGN = 'A'
+JOIN SAPSR3.PPDIX x ON x.CLIENT = i.MANDT AND x.EVTYP = e.TYPE AND x.RUNID = i.RUNID AND x.LINUM = i.TSLIN
+JOIN SAPSR3.PPDIT d ON d.CLIENT = x.CLIENT AND d.DOCNUM = x.DOCNUM AND d.DOCLIN = x.DOCLIN
+JOIN SAPSR3.PPDHD h ON h.CLIENT = d.CLIENT AND h.DOCNUM = d.DOCNUM
+WHERE e.TYPE = 'PP'
+  AND e.SIMU = ' '
+  AND d.BUKRS = P.SIRKET
+  AND h.BUDAT BETWEEN P.BASLANGIC AND P.BITIS
+GROUP BY e.RUNID, h.BUDAT, d.DOCNUM, i.LGART, d.HKONT, d.KOSTL, i.WAERS, h.REVDOC
+ORDER BY CALISTIRMA, BORDRO_BELGESI, UCRET_TURU, HESAP, MASRAF_YERI;

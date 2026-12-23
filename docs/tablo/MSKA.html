@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MSKA tablosu: Müşteri siparişi stoku | SAP R/3 (ECC)</title>
-<meta name="description" content="SAP R/3 (ECC) MSKA tablosu: Müşteri siparişi stoku. 19 alanın Türkçe açıklaması ve tipi: MANDT, MATNR, WERKS, LGORT, CHARG, SOBKZ.">
+<meta name="description" content="SAP R/3 (ECC) MSKA tablosu: Müşteri siparişi stoku. 31 alanın Türkçe açıklaması ve tipi: MANDT, MATNR, WERKS, LGORT, CHARG, SOBKZ.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/MSKA.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -33,11 +33,23 @@
 <tr><td><code>LFGJA</code></td><td>Stok verisinin mali yılı</td><td>NUMC (4)</td></tr>
 <tr><td><code>LFMON</code></td><td>Stok verisinin dönemi</td><td>NUMC (2)</td></tr>
 <tr><td><code>ERSDA</code></td><td>Oluşturulma tarihi</td><td>DATS (8)</td></tr>
-<tr><td><code>KAEIN</code></td><td>Kısıtlı kullanım stoku</td><td>-</td></tr>
-<tr><td><code>KASPR</code></td><td>Sayım blokajı</td><td>-</td></tr>
+<tr><td><code>KAEIN</code></td><td>Kısıtlı kullanım stoku</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>KASPR</code></td><td>Sayım blokajı</td><td>CHAR (1)</td></tr>
 <tr><td><code>KAVLA</code></td><td>Önceki dönem: serbest stok</td><td>QUAN (13,3)</td></tr>
 <tr><td><code>KAVIN</code></td><td>Önceki dönem: kalite stoku</td><td>QUAN (13,3)</td></tr>
 <tr><td><code>KAVSP</code></td><td>Önceki dönem: bloke stok</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>KADLL</code></td><td>Son sayım tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>KAFLL</code></td><td>Serbest kullanım stoku için sayım göstergesi (sonraki yıl)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAFLQ</code></td><td>Kalite kontroldeki stok için sayım göstergesi (sonraki yıl)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAFLS</code></td><td>Bloke stok için sayım göstergesi (sonraki yıl)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAILL</code></td><td>Serbest kullanım stoku için sayım göstergesi (cari yıl)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAILQ</code></td><td>Kalite kontroldeki stok için sayım göstergesi (cari yıl)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAILS</code></td><td>Bloke stok için sayım göstergesi (cari yıl)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAJIN</code></td><td>Cari sayım göstergesinin mali yılı</td><td>NUMC (4)</td></tr>
+<tr><td><code>KAVEI</code></td><td>Önceki dönemde kısıtlı kullanım stoku</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>KAVLL</code></td><td>Serbest kullanım stoku için sayım göstergesi (önceki dönem)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAVLQ</code></td><td>Kalite kontroldeki stok için sayım göstergesi (önceki dönem)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAVLS</code></td><td>Bloke stok için sayım göstergesi (önceki dönem)</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

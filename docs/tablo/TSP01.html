@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TSP01 tablosu: Yazdırma (spool) talepleri | SAP R/3 (ECC)</title>
-<meta name="description" content="SAP R/3 (ECC) TSP01 tablosu: Yazdırma (spool) talepleri. 7 alanın Türkçe açıklaması ve tipi: RQIDENT, RQCLIENT, RQOWNER, RQCRETIME, RQ0NAME, RQ1NAME.">
+<meta name="description" content="SAP R/3 (ECC) TSP01 tablosu: Yazdırma (spool) talepleri. 10 alanın Türkçe açıklaması ve tipi: RQIDENT, RQCLIENT, RQOWNER, RQCRETIME, RQ0NAME, RQ1NAME.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/TSP01.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -18,13 +18,16 @@
 <p>Birincil anahtar: <code>RQIDENT</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
-<tr><td><code>RQIDENT</code></td><td>Yazdırma talebi numarası *</td><td>CHAR (10)</td></tr>
-<tr><td><code>RQCLIENT</code></td><td>Üst birim (client) *</td><td>-</td></tr>
-<tr><td><code>RQOWNER</code></td><td>Talebin sahibi *</td><td>-</td></tr>
-<tr><td><code>RQCRETIME</code></td><td>Oluşturulma zamanı *</td><td>-</td></tr>
-<tr><td><code>RQ0NAME</code></td><td>Talep adı 1 *</td><td>-</td></tr>
-<tr><td><code>RQ1NAME</code></td><td>Talep adı 2 *</td><td>-</td></tr>
-<tr><td><code>RQ2NAME</code></td><td>Talep adı 3 *</td><td>-</td></tr>
+<tr><td><code>RQIDENT</code></td><td>Yazdırma talebi numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>RQCLIENT</code></td><td>Üst birim (client)</td><td>CHAR (3)</td></tr>
+<tr><td><code>RQOWNER</code></td><td>Talebin sahibi</td><td>CHAR (12)</td></tr>
+<tr><td><code>RQCRETIME</code></td><td>Oluşturulma zamanı</td><td>CHAR (16)</td></tr>
+<tr><td><code>RQ0NAME</code></td><td>Talep adı 1</td><td>CHAR (6)</td></tr>
+<tr><td><code>RQ1NAME</code></td><td>Talep adı 2</td><td>CHAR (4)</td></tr>
+<tr><td><code>RQ2NAME</code></td><td>Talep adı 3</td><td>CHAR (12)</td></tr>
+<tr><td><code>RQTITLE</code></td><td>Talebin başlığı</td><td>CHAR (68)</td></tr>
+<tr><td><code>RQDEST</code></td><td>Yazıcı</td><td>CHAR (4)</td></tr>
+<tr><td><code>RQCOPIES</code></td><td>Kopya sayısı</td><td>NUMC (3)</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/moduller/20-sistem.md#tsp01">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

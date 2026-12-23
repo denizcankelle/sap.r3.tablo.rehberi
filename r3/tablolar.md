@@ -16,17 +16,27 @@
 | Müşteri açık ve kapalı kalemleri | [`BSID`](../moduller/02-musteri-satici.md#bsid), [`BSAD`](../moduller/02-musteri-satici.md#bsad) |
 | Satıcı açık ve kapalı kalemleri | [`BSIK`](../moduller/02-musteri-satici.md#bsik), [`BSAK`](../moduller/02-musteri-satici.md#bsak) |
 | Müşteri ve satıcı aylık bakiyeleri | [`KNC1`](../moduller/02-musteri-satici.md#knc1), [`LFC1`](../moduller/02-musteri-satici.md#lfc1) |
-| Kredi limiti | [`KNKK`](../moduller/02-musteri-satici.md#knkk) |
+| Kredi limiti | müşteri [`KNKK`](../moduller/02-musteri-satici.md#knkk), bütün kredi alanları için toplam limit [`KNKA`](../moduller/02-musteri-satici.md#knka) |
 | Masraf yeri giderleri | toplam [`COSP`](../moduller/03-kontrol.md#cosp) ve [`COSS`](../moduller/03-kontrol.md#coss), kalem [`COEP`](../moduller/03-kontrol.md#coep), başlıkla birlikte [`COVP`](../moduller/03-kontrol.md#covp) |
 | Kâr merkezi (klasik) | [`GLPCA`](../moduller/03-kontrol.md#glpca), [`GLPCT`](../moduller/03-kontrol.md#glpct) |
 | Kârlılık analizi | [`CE1XXXX`](../moduller/03-kontrol.md#ce1xxxx), [`CE4XXXX`](../moduller/03-kontrol.md#ce4xxxx) |
 | Duran varlık | [`ANLA`](../moduller/04-duran-varlik.md#anla), [`ANLC`](../moduller/04-duran-varlik.md#anlc), hareketler [`ANEK`](../moduller/04-duran-varlik.md#anek) ve [`ANEP`](../moduller/04-duran-varlik.md#anep) |
+| Hazine işlemleri (döviz, vadeli mevduat, türev) | [`VTBFHA`](../moduller/21-hazine.md#vtbfha), hareketleri [`VTBFHAZU`](../moduller/21-hazine.md#vtbfhazu), tutar ve tarihleri [`VTBFHAPO`](../moduller/21-hazine.md#vtbfhapo) |
+| Menkul kıymet ve krediler | menkul kıymet [`VWPANLA`](../moduller/21-hazine.md#vwpanla), kredi sözleşmesi [`VDARL`](../moduller/21-hazine.md#vdarl) |
+| Nakit tahmini | müşteri ve satıcı [`FDSR`](../moduller/05-banka-odeme.md#fdsr), elle girilen [`FDES`](../moduller/05-banka-odeme.md#fdes) |
+| Bütçe ve fon yönetimi | taahhüt [`FMIOI`](../moduller/22-butce-fon.md#fmioi), gerçekleşme [`FMIFIIT`](../moduller/22-butce-fon.md#fmifiit), mali merkez [`FMFCTR`](../moduller/22-butce-fon.md#fmfctr), bütçe kalemi [`FMCI`](../moduller/22-butce-fon.md#fmci) |
+| Gayrimenkul | bina [`VIBDBU`](../moduller/23-gayrimenkul.md#vibdbu), kiralama nesnesi [`VIBDRO`](../moduller/23-gayrimenkul.md#vibdro), sözleşme [`VICNCN`](../moduller/23-gayrimenkul.md#vicncn) |
+| Konsolidasyon | toplam [`ECMCT`](../moduller/24-konsolidasyon.md#ecmct), kalem [`ECMCA`](../moduller/24-konsolidasyon.md#ecmca), mali tablo kalemi [`TF100`](../moduller/24-konsolidasyon.md#tf100) |
 | Satış siparişi | [`VBAK`](../moduller/06-satis.md#vbak), [`VBAP`](../moduller/06-satis.md#vbap), [`VBEP`](../moduller/06-satis.md#vbep) |
 | Sipariş, teslimat ve fatura durumu | başlık [`VBUK`](../moduller/06-satis.md#vbuk), kalem [`VBUP`](../moduller/06-satis.md#vbup) |
 | Teslimat | [`LIKP`](../moduller/06-satis.md#likp), [`LIPS`](../moduller/06-satis.md#lips) |
 | Satış faturası | [`VBRK`](../moduller/06-satis.md#vbrk), [`VBRP`](../moduller/06-satis.md#vbrp) |
 | Belge akışı | [`VBFA`](../moduller/06-satis.md#vbfa) |
 | Belge fiyat koşulları | [`KONV`](../moduller/06-satis.md#konv) (küme tablosu), koşul kayıtları [`KONH`](../moduller/06-satis.md#konh) ve [`KONP`](../moduller/06-satis.md#konp) |
+| Koşul tabloları (fiyat anahtarları) | malzeme [`A304`](../moduller/06-satis.md#a304), müşteri ve malzeme [`A305`](../moduller/06-satis.md#a305), satıcı [`A017`](../moduller/07-satinalma.md#a017) ve [`A018`](../moduller/07-satinalma.md#a018) |
+| Bonus ve kampanya anlaşmaları | [`KONA`](../moduller/06-satis.md#kona) |
+| Faturalama planı ve servis sözleşmesi | plan [`FPLA`](../moduller/06-satis.md#fpla) ve [`FPLT`](../moduller/06-satis.md#fplt), sözleşme verisi [`VEDA`](../moduller/06-satis.md#veda) |
+| Belge çıktıları | [`NAST`](../moduller/06-satis.md#nast), program ve form ayarı [`TNAPR`](../moduller/20-sistem.md#tnapr) |
 | Satınalma talebi ve siparişi | [`EBAN`](../moduller/07-satinalma.md#eban), [`EKKO`](../moduller/07-satinalma.md#ekko), [`EKPO`](../moduller/07-satinalma.md#ekpo), [`EKET`](../moduller/07-satinalma.md#eket) |
 | Siparişe gelen mal ve faturalar | [`EKBE`](../moduller/07-satinalma.md#ekbe) |
 | Satıcı faturası | [`RBKP`](../moduller/07-satinalma.md#rbkp), [`RSEG`](../moduller/07-satinalma.md#rseg) |
@@ -36,21 +46,31 @@
 | Malzeme hareketleri | [`MKPF`](../moduller/08-malzeme-stok.md#mkpf), [`MSEG`](../moduller/08-malzeme-stok.md#mseg) |
 | Malzeme defteri | [`CKMLHD`](../moduller/18-maliyet-malzeme-defteri.md#ckmlhd), [`CKMLPP`](../moduller/18-maliyet-malzeme-defteri.md#ckmlpp), [`CKMLCR`](../moduller/18-maliyet-malzeme-defteri.md#ckmlcr) |
 | Depo yönetimi (WM) | [`LAGP`](../moduller/13-depo.md#lagp), [`LQUA`](../moduller/13-depo.md#lqua), [`LTAK`](../moduller/13-depo.md#ltak), [`LTAP`](../moduller/13-depo.md#ltap) |
+| Taşıma birimleri (HU) | başlık [`VEKP`](../moduller/13-depo.md#vekp), içerik [`VEPO`](../moduller/13-depo.md#vepo) |
+| Seri numaraları | nesne listesi [`OBJK`](../moduller/11-bakim.md#objk), teslimat bağı [`SER01`](../moduller/11-bakim.md#ser01) |
+| Dış ticaret ve gümrük | başlık [`EIKP`](../moduller/07-satinalma.md#eikp), kalem [`EIPO`](../moduller/07-satinalma.md#eipo), GTİP [`T604`](../moduller/25-dis-ticaret.md#t604) |
+| Sınıflandırma | sınıf [`KLAH`](../moduller/08-malzeme-stok.md#klah), karakteristik [`CABN`](../moduller/08-malzeme-stok.md#cabn), değer [`AUSP`](../moduller/08-malzeme-stok.md#ausp), atama [`KSSK`](../moduller/08-malzeme-stok.md#kssk) |
 | Üretim siparişi | [`AUFK`](../moduller/03-kontrol.md#aufk), [`AFKO`](../moduller/09-uretim.md#afko), [`AFPO`](../moduller/09-uretim.md#afpo) |
 | Ürün ağacı | [`MAST`](../moduller/09-uretim.md#mast), [`STKO`](../moduller/09-uretim.md#stko), [`STPO`](../moduller/09-uretim.md#stpo) |
+| Değişiklik numarası (mühendislik) | [`AENR`](../moduller/26-siniflandirma-degisiklik.md#aenr) |
 | Kalite kontrol | [`QALS`](../moduller/10-kalite.md#qals), [`QAVE`](../moduller/10-kalite.md#qave), bildirim [`QMEL`](../moduller/10-kalite.md#qmel) |
 | Ekipman ve bakım siparişi | [`EQUI`](../moduller/11-bakim.md#equi), [`IFLOT`](../moduller/11-bakim.md#iflot), [`AFIH`](../moduller/11-bakim.md#afih) |
 | Proje | [`PROJ`](../moduller/12-proje.md#proj), [`PRPS`](../moduller/12-proje.md#prps) |
 | Çalışan | [`PA0001`](../moduller/14-insan-kaynaklari.md#pa0001), [`PA0002`](../moduller/14-insan-kaynaklari.md#pa0002), izin hakları [`PA2006`](../moduller/14-insan-kaynaklari.md#pa2006) |
 | Organizasyon yapısı | [`HRP1000`](../moduller/14-insan-kaynaklari.md#hrp1000), [`HRP1001`](../moduller/14-insan-kaynaklari.md#hrp1001) |
+| Zaman çizelgesi | [`CATSDB`](../moduller/14-insan-kaynaklari.md#catsdb) |
+| Bordro ve muhasebeye aktarımı | sonuç kümesi [`PCL2`](../moduller/14-insan-kaynaklari.md#pcl2), ücret türü [`T512W`](../moduller/14-insan-kaynaklari.md#t512w) ve [`T512T`](../moduller/14-insan-kaynaklari.md#t512t), aktarım [`PPOIX`](../moduller/14-insan-kaynaklari.md#ppoix), [`PPDIX`](../moduller/14-insan-kaynaklari.md#ppdix) ve [`PPDIT`](../moduller/14-insan-kaynaklari.md#ppdit) |
 | Hazır istatistikler (LIS) | satış [`S001`](../moduller/19-lis.md#s001), satınalma [`S012`](../moduller/19-lis.md#s012), stok [`S031`](../moduller/19-lis.md#s031) |
 | Entegrasyon mesajları (IDoc) | [`EDIDC`](../moduller/17-yetki-ve-idoc.md#edidc), [`EDID4`](../moduller/17-yetki-ve-idoc.md#edid4), [`EDIDS`](../moduller/17-yetki-ve-idoc.md#edids) |
 | Değişiklik belgeleri | [`CDHDR`](../moduller/20-sistem.md#cdhdr), [`CDPOS`](../moduller/20-sistem.md#cdpos) (küme tablosu) |
 | Kullanıcı ve roller | [`USR02`](../moduller/15-genel.md#usr02), [`AGR_USERS`](../moduller/17-yetki-ve-idoc.md#agr_users), [`AGR_1251`](../moduller/17-yetki-ve-idoc.md#agr_1251) |
+| Yetki önerileri | işlem kodu başına [`USOBT_C`](../moduller/17-yetki-ve-idoc.md#usobt_c) ve [`USOBX_C`](../moduller/17-yetki-ve-idoc.md#usobx_c) |
 | Arka plan işleri | [`TBTCO`](../moduller/20-sistem.md#tbtco), [`TBTCP`](../moduller/20-sistem.md#tbtcp) |
 | Taşıma talepleri | [`E070`](../moduller/20-sistem.md#e070), [`E071`](../moduller/20-sistem.md#e071) |
 | İş akışı | [`SWWWIHEAD`](../moduller/20-sistem.md#swwwihead) |
 | Tablo ve alan listesi | [`DD02L`](../moduller/20-sistem.md#dd02l), [`DD03L`](../moduller/20-sistem.md#dd03l), kod anlamları [`DD07T`](../moduller/20-sistem.md#dd07t) |
+| Yabancı anahtar ve dizinler | [`DD08L`](../moduller/20-sistem.md#dd08l), dizin alanları [`DD17S`](../moduller/20-sistem.md#dd17s) |
+| Arşivlenen veriler | [`ADMI_RUN`](../moduller/20-sistem.md#admi_run), dosyalar [`ADMI_FILES`](../moduller/20-sistem.md#admi_files) |
 
 ## Saydam, havuz ve küme tabloları
 
@@ -197,6 +217,30 @@ Ayrıca `5` şirketler arası fatura, `6` şirketler arası alacak dekontu, `7` 
 | `04` | Fiili |
 | `11` | İstatistiksel fiili |
 | `41` | Bütçe |
+
+### `WRTTP`: fon yönetiminde değer türü
+
+`FMIOI` ve `FMIFIIT` tablolarında aynı alan başka kodlar taşır:
+
+| Kod | Anlamı | Kod | Anlamı |
+|---|---|---|---|
+| `50` | Satınalma talebi | `61` | Avans |
+| `51` | Satınalma siparişi | `65` | Fon taahhüdü |
+| `52` | Seyahat taahhüdü | `66` | Aktarım kaydı |
+| `54` | Fatura | `81` | Fon rezervasyonu |
+| `57` | Ödeme | `82` | Fon ön taahhüdü |
+| `58` | Avans talebi | `83` | Gelir tahmini |
+
+### `NAST.VSTAT` ve `CATSDB.STATUS`: çıktı ve zaman kaydı durumu
+
+| Çıktı | Anlamı | Zaman kaydı | Anlamı |
+|---|---|---|---|
+| `0` | İşlenmedi | `10` | Kaydedildi |
+| `1` | Başarılı | `20` | Onaya gönderildi |
+| `2` | Hatalı | `30` | Onaylandı |
+| | | `40` | Reddedildi |
+| | | `50` | Onaydan sonra değiştirildi |
+| | | `60` | İptal |
 
 ### `BLART`: muhasebe belge türü
 

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WBHD tablosu: Ticaret sözleşmesi ticari verileri | SAP R/3 (ECC)</title>
+<meta name="description" content="SAP R/3 (ECC) WBHD tablosu: Ticaret sözleşmesi ticari verileri. 32 alanın Türkçe açıklaması ve tipi: MANDT, TKONN, TPOSN, TPOSN_SUB, ELIFN, EKORG.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/WBHD.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP R/3 (ECC) Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "WBHD", "item": "https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/WBHD.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP R/3 (ECC) Tablo Rehberi</a> / <a href="../tablolar.html#m24">Dış Ticaret ve Gümrük</a></nav>
+<h1><code>WBHD</code> tablosu</h1>
+<p>Ticaret sözleşmesi ticari verileri. SAP R/3 (ECC) veritabanında, Dış Ticaret ve Gümrük modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, TKONN, TPOSN, TPOSN_SUB</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>TKONN</code></td><td>Ticaret sözleşmesi numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>TPOSN</code></td><td>Sözleşme kalemi</td><td>NUMC (6)</td></tr>
+<tr><td><code>TPOSN_SUB</code></td><td>Sözleşme alt kalemi</td><td>NUMC (6)</td></tr>
+<tr><td><code>ELIFN</code></td><td>Satıcının hesap numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>EKORG</code></td><td>Satınalma organizasyonu</td><td>CHAR (4)</td></tr>
+<tr><td><code>EKGRP</code></td><td>Satınalma grubu</td><td>CHAR (3)</td></tr>
+<tr><td><code>IHREZ</code></td><td>Karşı tarafın referansı</td><td>CHAR (12)</td></tr>
+<tr><td><code>EBDAT</code></td><td>Satınalma belgesi tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>EINDT</code></td><td>Teslim tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>ZTERM</code></td><td>Ödeme koşulu</td><td>CHAR (4)</td></tr>
+<tr><td><code>VALDT</code></td><td>Sabit valör tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>PRSDT_SD</code></td><td>Satış fiyatlandırma tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>Kaydı oluşturan kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Oluşturulma tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>ERZET</code></td><td>Oluşturulma saati</td><td>TIMS (6)</td></tr>
+<tr><td><code>IHRAN</code></td><td>Satıcının teklif tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>ZLSCH</code></td><td>Ödeme yöntemi</td><td>CHAR (1)</td></tr>
+<tr><td><code>LABNR</code></td><td>Satıcının sipariş teyit numarası</td><td>CHAR (20)</td></tr>
+<tr><td><code>KZAZU</code></td><td>Siparişler tek teslimatta birleştirilebilir (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>LCNUM</code></td><td>Finansal belge (akreditif) numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>ABSSC</code></td><td>Ödeme garantisi şeması</td><td>CHAR (6)</td></tr>
+<tr><td><code>AKPRZ</code></td><td>Amortisman yüzdesi (finansal belge)</td><td>DEC (5,2)</td></tr>
+<tr><td><code>KUFIX</code></td><td>Kur sabit (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>BSTYP</code></td><td>Belge kategorisi</td><td>CHAR (1)</td></tr>
+<tr><td><code>BSART</code></td><td>Belge türü</td><td>CHAR (4)</td></tr>
+<tr><td><code>VSART</code></td><td>Sigorta türü</td><td>CHAR (2)</td></tr>
+<tr><td><code>BSTKD_E</code></td><td>Teslim alanın sipariş numarası</td><td>CHAR (35)</td></tr>
+<tr><td><code>POSEX_E</code></td><td>Teslim alanın siparişindeki kalem numarası</td><td>CHAR (6)</td></tr>
+<tr><td><code>BSTKD</code></td><td>Müşterinin sipariş numarası</td><td>CHAR (35)</td></tr>
+<tr><td><code>BSTDK</code></td><td>Müşteri sipariş tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>BSTDK_E</code></td><td>Teslim alanın sipariş tarihi</td><td>DATS (8)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>EKORG</code></td><td><a href="T024E.html"><code>T024E</code></a></td><td>EKORG eşit</td></tr>
+<tr><td><code>TKONN</code></td><td><a href="WBHK.html"><code>WBHK</code></a></td><td>TKONN eşit</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/moduller/25-dis-ticaret.md#wbhd">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve R/3, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

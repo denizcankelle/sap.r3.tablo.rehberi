@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>FEBKO tablosu: Elektronik banka ekstresi başlığı | SAP R/3 (ECC)</title>
-<meta name="description" content="SAP R/3 (ECC) FEBKO tablosu: Elektronik banka ekstresi başlığı. 14 alanın Türkçe açıklaması ve tipi: MANDT, ANWND, ABSND, AZIDT, EMKEY, KUKEY.">
+<meta name="description" content="SAP R/3 (ECC) FEBKO tablosu: Elektronik banka ekstresi başlığı. 17 alanın Türkçe açıklaması ve tipi: MANDT, ANWND, ABSND, AZIDT, EMKEY, KUKEY.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/FEBKO.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -30,9 +30,12 @@
 <tr><td><code>HKTID</code></td><td>Kendi banka hesabımızın kısa anahtarı</td><td>CHAR (5)</td></tr>
 <tr><td><code>AZNUM</code></td><td>Ekstre numarası</td><td>NUMC (5)</td></tr>
 <tr><td><code>AZDAT</code></td><td>Ekstre tarihi</td><td>DATS (8)</td></tr>
-<tr><td><code>SSALD</code></td><td>Açılış bakiyesi *</td><td>CURR</td></tr>
+<tr><td><code>SSALD</code></td><td>Açılış bakiyesi *</td><td>CURR (15,2)</td></tr>
 <tr><td><code>ESALD</code></td><td>Kapanış bakiyesi *</td><td>CURR (13,2)</td></tr>
 <tr><td><code>WAERS</code></td><td>Hesap para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>ESBTR</code></td><td>Ekstrenin kapanış bakiyesi</td><td>CURR (17,2)</td></tr>
+<tr><td><code>HKONT</code></td><td>Ana hesap</td><td>CHAR (10)</td></tr>
+<tr><td><code>SSBTR</code></td><td>Ekstrenin açılış bakiyesi</td><td>CURR (17,2)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

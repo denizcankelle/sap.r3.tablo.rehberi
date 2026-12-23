@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ACCTIT tablosu: Muhasebe arayüzü kalemi | SAP R/3 (ECC)</title>
-<meta name="description" content="SAP R/3 (ECC) ACCTIT tablosu: Muhasebe arayüzü kalemi. 18 alanın Türkçe açıklaması ve tipi: MANDT, AWTYP, AWREF, AWORG, POSNR, BUKRS.">
+<meta name="description" content="SAP R/3 (ECC) ACCTIT tablosu: Muhasebe arayüzü kalemi. 60 alanın Türkçe açıklaması ve tipi: MANDT, AWTYP, AWREF, AWORG, POSNR, BUKRS.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/ACCTIT.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -36,6 +36,48 @@
 <tr><td><code>WERKS</code></td><td>Üretim yeri</td><td>CHAR (4)</td></tr>
 <tr><td><code>BUDAT</code></td><td>Kayıt tarihi</td><td>DATS (8)</td></tr>
 <tr><td><code>BLDAT</code></td><td>Belge tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>KSTAT</code></td><td>İstatistiksel koşul (X); tutara girmez</td><td>CHAR (1)</td></tr>
+<tr><td><code>WWERT</code></td><td>Kur çevrim tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>VALUT</code></td><td>Valör tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>MONAT</code></td><td>Kayıt dönemi</td><td>NUMC (2)</td></tr>
+<tr><td><code>BLART</code></td><td>Belge türü</td><td>CHAR (2)</td></tr>
+<tr><td><code>XBLNR</code></td><td>Referans belge numarası</td><td>CHAR (16)</td></tr>
+<tr><td><code>VORGN</code></td><td>Ana hesap işlem türü</td><td>CHAR (4)</td></tr>
+<tr><td><code>PRVRG</code></td><td>Durum kontrolünün işlemi</td><td>CHAR (4)</td></tr>
+<tr><td><code>UMSKZ</code></td><td>Özel defter-i kebir göstergesi; boşsa normal kayıt</td><td>CHAR (1)</td></tr>
+<tr><td><code>BSCHL</code></td><td>Kayıt anahtarı</td><td>CHAR (2)</td></tr>
+<tr><td><code>PSWSL</code></td><td>Ana hesapta güncellenen para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>PSWBT</code></td><td>Ana hesapta güncellenen tutar</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KOART</code></td><td>Hesap türü (D: Müşteri, K: Satıcı, S: Ana hesap, A: Duran varlık, M: Malzeme)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Müşteri numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Satıcı numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>SAKNR</code></td><td>Ana hesap numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>ALTKT</code></td><td>Grup hesap planındaki hesap numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>GVTYP</code></td><td>Gelir tablosu devir türü</td><td>CHAR (2)</td></tr>
+<tr><td><code>SGTXT</code></td><td>Kalem metni</td><td>CHAR (50)</td></tr>
+<tr><td><code>GSBER</code></td><td>İş alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Kontrol alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>PERNR</code></td><td>Personel numarası</td><td>NUMC (8)</td></tr>
+<tr><td><code>BPMNG</code></td><td>Sipariş fiyat biriminde miktar</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>BPRME</code></td><td>Sipariş fiyat birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>ANLN1</code></td><td>Ana varlık numarası</td><td>CHAR (12)</td></tr>
+<tr><td><code>ANLN2</code></td><td>Varlık alt numarası</td><td>CHAR (4)</td></tr>
+<tr><td><code>ANBWA</code></td><td>Varlık hareket türü</td><td>CHAR (3)</td></tr>
+<tr><td><code>RMVCT</code></td><td>Hareket türü (konsolidasyon)</td><td>CHAR (3)</td></tr>
+<tr><td><code>ABUKR</code></td><td>Mahsup yapılacak karşı şirket kodu</td><td>CHAR (4)</td></tr>
+<tr><td><code>AIBN1</code></td><td>Varlığın aktarıldığı orijinal varlık</td><td>CHAR (12)</td></tr>
+<tr><td><code>AIBN2</code></td><td>Varlığın aktarıldığı orijinal alt numara</td><td>CHAR (4)</td></tr>
+<tr><td><code>MENGE</code></td><td>Miktar</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>MEINS</code></td><td>Temel ölçü birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>BWART</code></td><td>Hareket türü</td><td>CHAR (3)</td></tr>
+<tr><td><code>PARGB</code></td><td>Karşı iş alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>BUZID</code></td><td>Kalem kimliği</td><td>CHAR (1)</td></tr>
+<tr><td><code>HRKFT</code></td><td>Maliyet kökeni</td><td>CHAR (4)</td></tr>
+<tr><td><code>HKMAT</code></td><td>Menşe malzemeyle izlenir (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>IMKEY</code></td><td>Gayrimenkul nesnesinin iç anahtarı</td><td>CHAR (8)</td></tr>
+<tr><td><code>KSTRG</code></td><td>Maliyet nesnesi</td><td>CHAR (12)</td></tr>
+<tr><td><code>PAOBJNR</code></td><td>Kârlılık segmenti numarası</td><td>NUMC (10)</td></tr>
+<tr><td><code>PPRCTR</code></td><td>Karşı kâr merkezi</td><td>CHAR (10)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

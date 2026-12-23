@@ -21,11 +21,11 @@
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>MANDANT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
 <tr><td><code>OBJECTCLAS</code></td><td>Nesne sınıfı (örneğin VERKBELEG: Satış belgesi, EINKBELEG: Satınalma belgesi, DEBI: Müşteri, KRED: Satıcı) *</td><td>CHAR (15)</td></tr>
-<tr><td><code>OBJECTID</code></td><td>Nesne anahtarı *</td><td>-</td></tr>
+<tr><td><code>OBJECTID</code></td><td>Nesne anahtarı *</td><td>CHAR (90)</td></tr>
 <tr><td><code>CHANGENR</code></td><td>Değişiklik belgesi numarası *</td><td>CHAR (10)</td></tr>
-<tr><td><code>PAGENO</code></td><td>Devam satırının sırası *</td><td>-</td></tr>
-<tr><td><code>TIMESTMP</code></td><td>Kaydın zaman damgası *</td><td>-</td></tr>
-<tr><td><code>PAGELG</code></td><td>Dolu veri uzunluğu *</td><td>-</td></tr>
+<tr><td><code>PAGENO</code></td><td>Devam satırının sırası *</td><td>INT2 (5)</td></tr>
+<tr><td><code>TIMESTMP</code></td><td>Kaydın zaman damgası *</td><td>DEC (16)</td></tr>
+<tr><td><code>PAGELG</code></td><td>Dolu veri uzunluğu *</td><td>INT2 (5)</td></tr>
 <tr><td><code>VARDATA</code></td><td>Sıkıştırılmış veri *</td><td>-</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>

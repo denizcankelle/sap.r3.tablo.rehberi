@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>VBFA tablosu: Satış belge akışı | SAP R/3 (ECC)</title>
-<meta name="description" content="SAP R/3 (ECC) VBFA tablosu: Satış belge akışı. 36 alanın Türkçe açıklaması ve tipi: MANDT, VBELV, POSNV, VBELN, POSNN, VBTYP_N.">
+<meta name="description" content="SAP R/3 (ECC) VBFA tablosu: Satış belge akışı. 38 alanın Türkçe açıklaması ve tipi: MANDT, VBELV, POSNV, VBELN, POSNN, VBTYP_N.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/VBFA.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -41,21 +41,23 @@
 <tr><td><code>VRKME</code></td><td>Satış birimi</td><td>UNIT (3)</td></tr>
 <tr><td><code>WAERS</code></td><td>Para birimi</td><td>CUKY (5)</td></tr>
 <tr><td><code>SOBKZ</code></td><td>Özel stok göstergesi</td><td>CHAR (1)</td></tr>
-<tr><td><code>BDART</code></td><td>İhtiyaç türü</td><td>-</td></tr>
+<tr><td><code>BDART</code></td><td>İhtiyaç türü</td><td>CHAR (1)</td></tr>
 <tr><td><code>PLART</code></td><td>Planlama türü</td><td>CHAR (1)</td></tr>
-<tr><td><code>TAQUI</code></td><td>Nakil siparişi teyit edildi (X)</td><td>-</td></tr>
+<tr><td><code>TAQUI</code></td><td>Nakil siparişi teyit edildi (X)</td><td>CHAR (1)</td></tr>
 <tr><td><code>LGNUM</code></td><td>Depo (ambar) numarası</td><td>CHAR (3)</td></tr>
 <tr><td><code>WBSTA</code></td><td>Mal hareketi durumu</td><td>CHAR (1)</td></tr>
 <tr><td><code>FKTYP</code></td><td>Faturalama kategorisi</td><td>CHAR (1)</td></tr>
 <tr><td><code>FPLNR</code></td><td>Faturalama planı numarası</td><td>CHAR (10)</td></tr>
 <tr><td><code>FPLTR</code></td><td>Faturalama planı kalemi</td><td>NUMC (6)</td></tr>
-<tr><td><code>BRGEW</code></td><td>Brüt ağırlık</td><td>-</td></tr>
-<tr><td><code>NTGEW</code></td><td>Net ağırlık</td><td>-</td></tr>
+<tr><td><code>BRGEW</code></td><td>Brüt ağırlık</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>NTGEW</code></td><td>Net ağırlık</td><td>QUAN (15,3)</td></tr>
 <tr><td><code>GEWEI</code></td><td>Ağırlık birimi</td><td>UNIT (3)</td></tr>
-<tr><td><code>VOLUM</code></td><td>Hacim</td><td>-</td></tr>
+<tr><td><code>VOLUM</code></td><td>Hacim</td><td>QUAN (15,3)</td></tr>
 <tr><td><code>VOLEH</code></td><td>Hacim birimi</td><td>UNIT (3)</td></tr>
-<tr><td><code>CMETH</code></td><td>Miktar hesaplama yöntemi</td><td>-</td></tr>
+<tr><td><code>CMETH</code></td><td>Miktar hesaplama yöntemi</td><td>CHAR (1)</td></tr>
 <tr><td><code>LOGSYS</code></td><td>Mantıksal sistem</td><td>CHAR (10)</td></tr>
+<tr><td><code>ABGES</code></td><td>Garanti altına alınan oran</td><td>DEC (5,2)</td></tr>
+<tr><td><code>KZBEF</code></td><td>Stok yönetimi etkin göstergesi</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

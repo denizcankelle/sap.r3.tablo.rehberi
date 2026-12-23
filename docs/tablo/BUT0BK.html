@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BUT0BK tablosu: İş ortağının banka hesapları | SAP R/3 (ECC)</title>
-<meta name="description" content="SAP R/3 (ECC) BUT0BK tablosu: İş ortağının banka hesapları. 7 alanın Türkçe açıklaması ve tipi: MANDT, PARTNER, BKVID, BANKS, BANKL, BANKN.">
+<meta name="description" content="SAP R/3 (ECC) BUT0BK tablosu: İş ortağının banka hesapları. 20 alanın Türkçe açıklaması ve tipi: MANDT, PARTNER, BKVID, BANKS, BANKL, BANKN.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/BUT0BK.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -25,6 +25,19 @@
 <tr><td><code>BANKL</code></td><td>Banka anahtarı</td><td>CHAR (15)</td></tr>
 <tr><td><code>BANKN</code></td><td>Banka hesap numarası</td><td>CHAR (18)</td></tr>
 <tr><td><code>KOINH</code></td><td>Hesap sahibi</td><td>CHAR (60)</td></tr>
+<tr><td><code>ACCNAME</code></td><td>Hesap adı</td><td>CHAR (12)</td></tr>
+<tr><td><code>ACCOUNT_ID</code></td><td>Hesap yönetimindeki hesap kimliği</td><td>-</td></tr>
+<tr><td><code>ACCOUNT_TYPE</code></td><td>Hesap türü</td><td>CHAR (1)</td></tr>
+<tr><td><code>BKEXT</code></td><td>Dış sistemdeki banka bilgisi kimliği</td><td>-</td></tr>
+<tr><td><code>BKONT</code></td><td>Banka kontrol anahtarı</td><td>CHAR (2)</td></tr>
+<tr><td><code>BKREF</code></td><td>Banka hesabı için referans metni</td><td>CHAR (20)</td></tr>
+<tr><td><code>BK_MOVE_DATE</code></td><td>Banka bilgisinin taşındığı tarih</td><td>DATS (8)</td></tr>
+<tr><td><code>BK_VALID_FROM</code></td><td>Geçerlilik başlangıcı</td><td>DATS (8)</td></tr>
+<tr><td><code>BK_VALID_TO</code></td><td>Geçerlilik bitişi</td><td>DATS (8)</td></tr>
+<tr><td><code>CHECK_DIGIT</code></td><td>Kontrol anahtarı</td><td>-</td></tr>
+<tr><td><code>IBAN</code></td><td>IBAN</td><td>CHAR (34)</td></tr>
+<tr><td><code>MOVE_BKVID</code></td><td>Yerine geçen banka bilgisi kimliği</td><td>-</td></tr>
+<tr><td><code>XEZER</code></td><td>Otomatik tahsilat yetkisi var (X)</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

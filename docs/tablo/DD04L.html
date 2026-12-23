@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DD04L tablosu: Veri öğeleri (data element) | SAP R/3 (ECC)</title>
-<meta name="description" content="SAP R/3 (ECC) DD04L tablosu: Veri öğeleri (data element). 14 alanın Türkçe açıklaması ve tipi: ROLLNAME, AS4LOCAL, AS4VERS, DOMNAME, MEMORYID, LOGFLAG.">
+<meta name="description" content="SAP R/3 (ECC) DD04L tablosu: Veri öğeleri (data element). 32 alanın Türkçe açıklaması ve tipi: ROLLNAME, AS4LOCAL, AS4VERS, DOMNAME, MEMORYID, LOGFLAG.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/DD04L.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -23,15 +23,33 @@
 <tr><td><code>AS4VERS</code></td><td>Sürüm</td><td>NUMC (4)</td></tr>
 <tr><td><code>DOMNAME</code></td><td>Etki alanı (domain) adı</td><td>CHAR (30)</td></tr>
 <tr><td><code>MEMORYID</code></td><td>Oturum parametresi (GET/SET)</td><td>CHAR (20)</td></tr>
-<tr><td><code>LOGFLAG</code></td><td>Değişiklik belgesine yazılır (X)</td><td>-</td></tr>
-<tr><td><code>SHLPNAME</code></td><td>Arama yardımı</td><td>-</td></tr>
-<tr><td><code>SHLPFIELD</code></td><td>Arama yardımının alanı</td><td>-</td></tr>
+<tr><td><code>LOGFLAG</code></td><td>Değişiklik belgesine yazılır (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>SHLPNAME</code></td><td>Arama yardımı</td><td>CHAR (30)</td></tr>
+<tr><td><code>SHLPFIELD</code></td><td>Arama yardımının alanı</td><td>CHAR (30)</td></tr>
 <tr><td><code>DATATYPE</code></td><td>Veri tipi (CHAR, DATS, CURR gibi)</td><td>CHAR (1)</td></tr>
-<tr><td><code>LENG</code></td><td>Uzunluk</td><td>-</td></tr>
+<tr><td><code>LENG</code></td><td>Uzunluk</td><td>NUMC (6)</td></tr>
 <tr><td><code>DECIMALS</code></td><td>Ondalık hane</td><td>NUMC (6)</td></tr>
-<tr><td><code>ENTITYTAB</code></td><td>Kontrol (değer) tablosu</td><td>-</td></tr>
+<tr><td><code>ENTITYTAB</code></td><td>Kontrol (değer) tablosu</td><td>CHAR (30)</td></tr>
 <tr><td><code>AS4USER</code></td><td>Son değiştiren kullanıcı</td><td>CHAR (12)</td></tr>
 <tr><td><code>AS4DATE</code></td><td>Son değişiklik tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>ACTFLAG</code></td><td>Etkinleştirme göstergesi</td><td>CHAR (1)</td></tr>
+<tr><td><code>APPLCLASS</code></td><td>Uygulama sınıfı</td><td>CHAR (4)</td></tr>
+<tr><td><code>AS4TIME</code></td><td>Son değişiklik saati</td><td>TIMS (6)</td></tr>
+<tr><td><code>AUTHCLASS</code></td><td>Etkinleştirme türü (kimin değiştirebileceği)</td><td>CHAR (1)</td></tr>
+<tr><td><code>CONVEXIT</code></td><td>Dönüşüm yordamı (örneğin ALPHA)</td><td>CHAR (5)</td></tr>
+<tr><td><code>DEFFDNAME</code></td><td>Önerilen bileşen adı</td><td>CHAR (30)</td></tr>
+<tr><td><code>DTELMASTER</code></td><td>Asıl dil</td><td>LANG (1)</td></tr>
+<tr><td><code>HEADLEN</code></td><td>Başlık metninin uzunluğu</td><td>NUMC (2)</td></tr>
+<tr><td><code>LOWERCASE</code></td><td>Küçük harfe izin var (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>NOHISTORY</code></td><td>Giriş geçmişi tutulmaz (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>OUTPUTLEN</code></td><td>Ekrandaki uzunluk</td><td>NUMC (6)</td></tr>
+<tr><td><code>REFKIND</code></td><td>Tür kategorisi (D: Alan (domain), R: Referans, boş: yerleşik tür)</td><td>CHAR (1)</td></tr>
+<tr><td><code>REFTYPE</code></td><td>Gösterilen nesnenin türü</td><td>CHAR (10)</td></tr>
+<tr><td><code>SCRLEN1</code></td><td>Kısa alan metninin uzunluğu</td><td>NUMC (2)</td></tr>
+<tr><td><code>SCRLEN2</code></td><td>Orta alan metninin uzunluğu</td><td>NUMC (2)</td></tr>
+<tr><td><code>SCRLEN3</code></td><td>Uzun alan metninin uzunluğu</td><td>NUMC (2)</td></tr>
+<tr><td><code>SIGNFLAG</code></td><td>Eksi değer alabilir (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>VALEXI</code></td><td>Sabit değerleri var (X)</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

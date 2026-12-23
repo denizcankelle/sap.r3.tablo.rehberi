@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TVPOD tablosu: Teslim teyidi (POD) fark kayıtları | SAP R/3 (ECC)</title>
-<meta name="description" content="SAP R/3 (ECC) TVPOD tablosu: Teslim teyidi (POD) fark kayıtları. 16 alanın Türkçe açıklaması ve tipi: MANDT, HANDLE_LIPS, GRUND, VBELN, POSNR, LFIMG_DIFF.">
+<meta name="description" content="SAP R/3 (ECC) TVPOD tablosu: Teslim teyidi (POD) fark kayıtları. 19 alanın Türkçe açıklaması ve tipi: MANDT, HANDLE_LIPS, GRUND, VBELN, POSNR, LFIMG_DIFF.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/TVPOD.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -20,7 +20,7 @@
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
 <tr><td><code>HANDLE_LIPS</code></td><td>Teslimat kaleminin iç kimliği</td><td>CHAR (22)</td></tr>
-<tr><td><code>GRUND</code></td><td>Hareket nedeni</td><td>CHAR (4)</td></tr>
+<tr><td><code>GRUND</code></td><td>Teslimat onayındaki farkın nedeni</td><td>CHAR (4)</td></tr>
 <tr><td><code>VBELN</code></td><td>Teslimat numarası</td><td>CHAR (10)</td></tr>
 <tr><td><code>POSNR</code></td><td>Kalem numarası</td><td>NUMC (6)</td></tr>
 <tr><td><code>LFIMG_DIFF</code></td><td>Fark miktarı (satış birimi)</td><td>QUAN (13,3)</td></tr>
@@ -34,6 +34,9 @@
 <tr><td><code>ARKTX</code></td><td>Kalem tanımı</td><td>CHAR (40)</td></tr>
 <tr><td><code>PODAT</code></td><td>Teslim teyidi tarihi</td><td>DATS (8)</td></tr>
 <tr><td><code>POTIM</code></td><td>Teslim teyidi saati</td><td>TIMS (6)</td></tr>
+<tr><td><code>UMVKZ</code></td><td>Satış biriminden temel birime çevrim payı</td><td>DEC (5)</td></tr>
+<tr><td><code>UMVKN</code></td><td>Satış biriminden temel birime çevrim paydası</td><td>DEC (5)</td></tr>
+<tr><td><code>KCMENG</code></td><td>Parti kalemlerinin kümülatif miktarı (stok birimi)</td><td>QUAN (15,3)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

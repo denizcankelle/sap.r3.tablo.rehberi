@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DD01L tablosu: Etki alanları (domain) | SAP R/3 (ECC)</title>
-<meta name="description" content="SAP R/3 (ECC) DD01L tablosu: Etki alanları (domain). 14 alanın Türkçe açıklaması ve tipi: DOMNAME, AS4LOCAL, AS4VERS, DATATYPE, LENG, OUTPUTLEN.">
+<meta name="description" content="SAP R/3 (ECC) DD01L tablosu: Etki alanları (domain). 23 alanın Türkçe açıklaması ve tipi: DOMNAME, AS4LOCAL, AS4VERS, DATATYPE, LENG, OUTPUTLEN.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/DD01L.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -22,16 +22,25 @@
 <tr><td><code>AS4LOCAL</code></td><td>Etkinlik durumu (A: Etkin)</td><td>CHAR (1)</td></tr>
 <tr><td><code>AS4VERS</code></td><td>Sürüm</td><td>NUMC (4)</td></tr>
 <tr><td><code>DATATYPE</code></td><td>Veri tipi (CHAR, DATS, CURR gibi)</td><td>CHAR (1)</td></tr>
-<tr><td><code>LENG</code></td><td>Uzunluk</td><td>-</td></tr>
+<tr><td><code>LENG</code></td><td>Uzunluk</td><td>NUMC (6)</td></tr>
 <tr><td><code>OUTPUTLEN</code></td><td>Ekrandaki uzunluk</td><td>NUMC (6)</td></tr>
 <tr><td><code>DECIMALS</code></td><td>Ondalık hane</td><td>NUMC (6)</td></tr>
-<tr><td><code>LOWERCASE</code></td><td>Küçük harfe izin var (X)</td><td>-</td></tr>
-<tr><td><code>SIGNFLAG</code></td><td>Eksi değer alabilir (X)</td><td>-</td></tr>
-<tr><td><code>VALEXI</code></td><td>Sabit değerleri var (X)</td><td>-</td></tr>
-<tr><td><code>ENTITYTAB</code></td><td>Kontrol (değer) tablosu</td><td>-</td></tr>
+<tr><td><code>LOWERCASE</code></td><td>Küçük harfe izin var (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>SIGNFLAG</code></td><td>Eksi değer alabilir (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>VALEXI</code></td><td>Sabit değerleri var (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ENTITYTAB</code></td><td>Kontrol (değer) tablosu</td><td>CHAR (30)</td></tr>
 <tr><td><code>CONVEXIT</code></td><td>Dönüşüm yordamı (örneğin ALPHA)</td><td>CHAR (5)</td></tr>
 <tr><td><code>AS4USER</code></td><td>Son değiştiren kullanıcı</td><td>CHAR (12)</td></tr>
 <tr><td><code>AS4DATE</code></td><td>Son değişiklik tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>ACTFLAG</code></td><td>Etkinleştirme göstergesi</td><td>CHAR (1)</td></tr>
+<tr><td><code>APPLCLASS</code></td><td>Uygulama sınıfı</td><td>CHAR (4)</td></tr>
+<tr><td><code>AS4TIME</code></td><td>Son değişiklik saati</td><td>TIMS (6)</td></tr>
+<tr><td><code>AUTHCLASS</code></td><td>Etkinleştirme türü (kimin değiştirebileceği)</td><td>CHAR (1)</td></tr>
+<tr><td><code>DOMMASTER</code></td><td>Asıl dil</td><td>LANG (1)</td></tr>
+<tr><td><code>LANGFLAG</code></td><td>Sabit değerler dile bağlı (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>MASK</code></td><td>Gösterim şablonu</td><td>CHAR (20)</td></tr>
+<tr><td><code>MASKLEN</code></td><td>Gösterim şablonunun uzunluğu</td><td>NUMC (2)</td></tr>
+<tr><td><code>OUTPUTSTYLE</code></td><td>Ondalık kayan noktalı sayının gösterim biçimi</td><td>NUMC (2)</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="DD04L.html"><code>DD04L</code></a></p>

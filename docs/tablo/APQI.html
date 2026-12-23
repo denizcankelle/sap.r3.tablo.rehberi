@@ -18,14 +18,14 @@
 <p>Birincil anahtar: <code>DATATYP, QID</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
-<tr><td><code>DATATYP</code></td><td>Kuyruk türü (BDC: Toplu giriş) *</td><td>CHAR (4)</td></tr>
-<tr><td><code>QID</code></td><td>Oturumun kuyruk kimliği *</td><td>-</td></tr>
+<tr><td><code>DATATYP</code></td><td>Kuyruk türü (BDC: Toplu giriş)</td><td>CHAR (4)</td></tr>
+<tr><td><code>QID</code></td><td>Oturumun kuyruk kimliği</td><td>CHAR (20)</td></tr>
 <tr><td><code>GROUPID</code></td><td>Oturum adı</td><td>CHAR (12)</td></tr>
-<tr><td><code>PROGID</code></td><td>Oturumu oluşturan program *</td><td>CHAR (20)</td></tr>
-<tr><td><code>QSTATE</code></td><td>Oturumun durumu (boş: Yeni, E: Hatalı, F: İşlendi) *</td><td>-</td></tr>
-<tr><td><code>CREDATE</code></td><td>Oluşturulma tarihi *</td><td>DATS (8)</td></tr>
-<tr><td><code>CRETIME</code></td><td>Oluşturulma saati *</td><td>-</td></tr>
-<tr><td><code>CREATOR</code></td><td>Oluşturan kullanıcı *</td><td>CHAR (12)</td></tr>
+<tr><td><code>PROGID</code></td><td>Oturumu oluşturan program</td><td>CHAR (20)</td></tr>
+<tr><td><code>QSTATE</code></td><td>Oturumun durumu (boş: Yeni, E: Hatalı, F: İşlendi)</td><td>CHAR (1)</td></tr>
+<tr><td><code>CREDATE</code></td><td>Oluşturulma tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>CRETIME</code></td><td>Oluşturulma saati</td><td>TIMS (6)</td></tr>
+<tr><td><code>CREATOR</code></td><td>Oluşturan kullanıcı</td><td>CHAR (12)</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/moduller/20-sistem.md#apqi">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

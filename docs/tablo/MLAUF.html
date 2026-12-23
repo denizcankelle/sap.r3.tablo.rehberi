@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MLAUF tablosu: Malzeme defteri: sipariş geçmişi kalemleri | SAP R/3 (ECC)</title>
-<meta name="description" content="SAP R/3 (ECC) MLAUF tablosu: Malzeme defteri: sipariş geçmişi kalemleri. 18 alanın Türkçe açıklaması ve tipi: MANDT, MLVNR, VGABE, GJAHR, BELNR, BUZEI.">
+<meta name="description" content="SAP R/3 (ECC) MLAUF tablosu: Malzeme defteri: sipariş geçmişi kalemleri. 24 alanın Türkçe açıklaması ve tipi: MANDT, MLVNR, VGABE, GJAHR, BELNR, BUZEI.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.r3.tablo.rehberi/tablo/MLAUF.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -36,6 +36,12 @@
 <tr><td><code>AUFNR</code></td><td>Sipariş numarası (iç, üretim veya bakım)</td><td>CHAR (12)</td></tr>
 <tr><td><code>POSNR</code></td><td>Kalem numarası</td><td>NUMC (4)</td></tr>
 <tr><td><code>WERKS</code></td><td>Üretim yeri</td><td>CHAR (4)</td></tr>
+<tr><td><code>SAPRL</code></td><td>Kaydı oluşturan SAP sürümü</td><td>CHAR (4)</td></tr>
+<tr><td><code>CPUDT</code></td><td>Sisteme giriş tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>CPUTM</code></td><td>Sisteme giriş saati</td><td>TIMS (6)</td></tr>
+<tr><td><code>XWOFF</code></td><td>Değer hesabı açık (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>BSTMG</code></td><td>Satınalma sipariş biriminde miktar</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>BSTME</code></td><td>Sipariş ölçü birimi</td><td>UNIT (3)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

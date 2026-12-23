@@ -28,7 +28,7 @@
 <tr><td><code>BELNR</code></td><td>Belge numarası</td><td>CHAR (10)</td></tr>
 <tr><td><code>POSNR</code></td><td>Kalem numarası</td><td>NUMC (6)</td></tr>
 <tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
-<tr><td><code>HZDAT</code></td><td>Kaydın oluşturulma tarihi</td><td>-</td></tr>
+<tr><td><code>HZDAT</code></td><td>Kaydın oluşturulma tarihi</td><td>DATS (8)</td></tr>
 <tr><td><code>USNAM</code></td><td>Kullanıcı</td><td>CHAR (12)</td></tr>
 <tr><td><code>GJAHR</code></td><td>Mali yıl</td><td>NUMC (4)</td></tr>
 <tr><td><code>PERDE</code></td><td>Dönem (yıl olmadan)</td><td>NUMC (3)</td></tr>
@@ -47,17 +47,17 @@
 <tr><td><code>SPART</code></td><td>Bölüm (sektör)</td><td>CHAR (2)</td></tr>
 <tr><td><code>PSPNR</code></td><td>PYP öğesi (iç numara)</td><td>NUMC (8)</td></tr>
 <tr><td><code>KSTRG</code></td><td>Maliyet nesnesi</td><td>CHAR (12)</td></tr>
-<tr><td><code>RBELN</code></td><td>Referans belge numarası</td><td>-</td></tr>
-<tr><td><code>RPOSN</code></td><td>Referans belge kalemi</td><td>-</td></tr>
-<tr><td><code>STO_BELNR</code></td><td>İptal edilen belge</td><td>-</td></tr>
-<tr><td><code>STO_POSNR</code></td><td>İptal edilen belge kalemi</td><td>-</td></tr>
+<tr><td><code>RBELN</code></td><td>Referans belge numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>RPOSN</code></td><td>Referans belge kalemi</td><td>CHAR (6)</td></tr>
+<tr><td><code>STO_BELNR</code></td><td>İptal edilen belge</td><td>CHAR (10)</td></tr>
+<tr><td><code>STO_POSNR</code></td><td>İptal edilen belge kalemi</td><td>CHAR (6)</td></tr>
 <tr><td><code>PRCTR</code></td><td>Kâr merkezi</td><td>CHAR (10)</td></tr>
 <tr><td><code>PPRCTR</code></td><td>Karşı kâr merkezi</td><td>CHAR (10)</td></tr>
 <tr><td><code>SKOST</code></td><td>Gönderen masraf yeri</td><td>CHAR (10)</td></tr>
 <tr><td><code>KSTAR</code></td><td>Masraf çeşidi</td><td>CHAR (10)</td></tr>
-<tr><td><code>FRWAE</code></td><td>Belge para birimi</td><td>-</td></tr>
+<tr><td><code>FRWAE</code></td><td>Belge para birimi</td><td>CUKY (5)</td></tr>
 <tr><td><code>KURSF</code></td><td>Döviz kuru</td><td>DEC (9,5)</td></tr>
-<tr><td><code>REC_WAERS</code></td><td>Kaydın para birimi</td><td>-</td></tr>
+<tr><td><code>REC_WAERS</code></td><td>Kaydın para birimi</td><td>CUKY (5)</td></tr>
 <tr><td><code>ABSMG</code></td><td>Satış miktarı</td><td>QUAN (15,3)</td></tr>
 <tr><td><code>ERLOS</code></td><td>Gelir</td><td>CURR (15,2)</td></tr>
 </tbody></table>

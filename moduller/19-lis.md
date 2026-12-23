@@ -9,34 +9,34 @@
 | [`S003`](#s003) | Satış istatistiği: satış organizasyonu | 23 |
 | [`S004`](#s004) | Satış istatistiği: malzeme | 20 |
 | [`S011`](#s011) | Satınalma istatistiği: satınalma grubu | 16 |
-| [`S013`](#s013) | Satıcı değerlendirme istatistiği | 14 |
+| [`S013`](#s013) | Satıcı değerlendirme istatistiği | 15 |
 | [`S031`](#s031) | Stok istatistiği: hareketler | 18 |
 | [`S032`](#s032) | Stok istatistiği: güncel stok | 16 |
 | [`S033`](#s033) | Stok istatistiği: tek tek hareketler | 19 |
 | [`S039`](#s039) | Stok istatistiği: stok ve ihtiyaç analizi | 26 |
 | [`S076`](#s076) | Satış ve operasyon planlama (SOP) değerleri | 14 |
-| [`S005`](#s005) | Satış istatistiği: sevkiyat yeri, rota ve nakliyeci | 18 |
-| [`S006`](#s006) | Satış istatistiği: satış temsilcisi | 26 |
-| [`S014`](#s014) | Satış faaliyeti istatistiği: belgeler | 18 |
-| [`S015`](#s015) | Satınalma primi (sonraki hesaplaşma) istatistiği | 21 |
-| [`S021`](#s021) | Üretim istatistiği: malzeme ve sipariş kalemi | 26 |
-| [`S022`](#s022) | Üretim istatistiği: iş yeri ve operasyon | 27 |
-| [`S023`](#s023) | Üretim istatistiği: malzeme toplamları | 16 |
-| [`S024`](#s024) | Üretim istatistiği: iş yeri toplamları | 16 |
-| [`S025`](#s025) | Üretim istatistiği: seri üretim | 18 |
-| [`S026`](#s026) | Üretim istatistiği: malzeme kullanımı | 16 |
-| [`S027`](#s027) | Üretim istatistiği: ürün maliyetleri | 19 |
-| [`S028`](#s028) | Üretim istatistiği: sayım noktaları | 20 |
-| [`S034`](#s034) | Stok istatistiği: parti hareketleri | 19 |
-| [`S035`](#s035) | Stok istatistiği: parti stokları | 12 |
-| [`S061`](#s061) | Bakım istatistiği: yerleşim ve planlama | 24 |
-| [`S065`](#s065) | Bakım istatistiği: nesneler | 19 |
-| [`S070`](#s070) | Bakım istatistiği: arızalar | 14 |
-| [`S090`](#s090) | Depo istatistiği: depoya giriş ve çıkışlar | 22 |
-| [`S094`](#s094) | Stok ve ihtiyaç istatistiği | 20 |
-| [`S097`](#s097) | Kalite bildirimi istatistiği: malzeme | 15 |
-| [`S098`](#s098) | Kalite bildirimi istatistiği: satıcı | 16 |
-| [`S099`](#s099) | Kalite bildirimi istatistiği: müşteri | 16 |
+| [`S005`](#s005) | Satış istatistiği: sevkiyat yeri, rota ve nakliyeci | 20 |
+| [`S006`](#s006) | Satış istatistiği: satış temsilcisi | 28 |
+| [`S014`](#s014) | Satış faaliyeti istatistiği: belgeler | 20 |
+| [`S015`](#s015) | Satınalma primi (sonraki hesaplaşma) istatistiği | 31 |
+| [`S021`](#s021) | Üretim istatistiği: malzeme ve sipariş kalemi | 31 |
+| [`S022`](#s022) | Üretim istatistiği: iş yeri ve operasyon | 58 |
+| [`S023`](#s023) | Üretim istatistiği: malzeme toplamları | 19 |
+| [`S024`](#s024) | Üretim istatistiği: iş yeri toplamları | 19 |
+| [`S025`](#s025) | Üretim istatistiği: seri üretim | 21 |
+| [`S026`](#s026) | Üretim istatistiği: malzeme kullanımı | 18 |
+| [`S027`](#s027) | Üretim istatistiği: ürün maliyetleri | 21 |
+| [`S028`](#s028) | Üretim istatistiği: sayım noktaları | 22 |
+| [`S034`](#s034) | Stok istatistiği: parti hareketleri | 21 |
+| [`S035`](#s035) | Stok istatistiği: parti stokları | 13 |
+| [`S061`](#s061) | Bakım istatistiği: yerleşim ve planlama | 28 |
+| [`S065`](#s065) | Bakım istatistiği: nesneler | 25 |
+| [`S070`](#s070) | Bakım istatistiği: arızalar | 16 |
+| [`S090`](#s090) | Depo istatistiği: depoya giriş ve çıkışlar | 24 |
+| [`S094`](#s094) | Stok ve ihtiyaç istatistiği | 24 |
+| [`S097`](#s097) | Kalite bildirimi istatistiği: malzeme | 17 |
+| [`S098`](#s098) | Kalite bildirimi istatistiği: satıcı | 18 |
+| [`S099`](#s099) | Kalite bildirimi istatistiği: müşteri | 18 |
 
 ## S001
 
@@ -265,6 +265,7 @@ Satıcı değerlendirme istatistiği
 | `ESOKZ` | CHAR | 1 | Bilgi kaydı kategorisi (0: Standart, 2: Konsinye, 3: Fason) |
 | `INFNR` | CHAR | 10 | Bilgi kaydı numarası |
 | `PERIV` | CHAR | 2 | Mali yıl varyantı |
+| `VWDAT` | NUMC | 10 | Yönetim verisinin iç numarası |
 
 **İlişkiler**
 
@@ -479,6 +480,8 @@ Satış istatistiği: sevkiyat yeri, rota ve nakliyeci
 | `VOLEH` | UNIT | 3 | Hacim birimi |
 | `ARBLA` | DEC | 5,2 | Sevkiyat iş yükü |
 | `RLNTGEW` | QUAN | 15,3 | İadelerin net ağırlığı |
+| `PERIV` | CHAR | 2 | Mali yıl varyantı |
+| `VWDAT` | NUMC | 10 | Yönetim verisinin iç numarası |
 
 ## S006
 
@@ -516,6 +519,8 @@ Satış istatistiği: satış temsilcisi
 | `GUMENGE` | QUAN | 15,3 | Alacak dekontu miktarı |
 | `ANZAUPOS` | DEC | 9 | Sipariş kalemi sayısı |
 | `ANZREPOS` | DEC | 9 | İade kalemi sayısı |
+| `PERIV` | CHAR | 2 | Mali yıl varyantı |
+| `VWDAT` | NUMC | 10 | Yönetim verisinin iç numarası |
 
 **İlişkiler**
 
@@ -553,6 +558,8 @@ Satış faaliyeti istatistiği: belgeler
 | `MAX_VALUE` | CURR | 17,2 | En yüksek belge tutarı |
 | `BEL_COUNT` | DEC | 9 | Belge sayısı |
 | `POSI_COUNT` | DEC | 9 | Kalem sayısı |
+| `PERIV` | CHAR | 2 | Mali yıl varyantı |
+| `VWDAT` | NUMC | 10 | Yönetim verisinin iç numarası |
 
 **İlişkiler**
 
@@ -592,6 +599,16 @@ Satınalma primi (sonraki hesaplaşma) istatistiği
 | `RUWRT` | CURR | 19,2 | Tahakkuktan düşülen tutar |
 | `MENGE` | QUAN | 13,3 | Miktar |
 | `BONBA` | CURR | 15,2 | Prim matrahı |
+| `PERIV` | CHAR | 2 | Mali yıl varyantı |
+| `VWDAT` | NUMC | 10 | Yönetim verisinin iç numarası |
+| `KMEIN` | UNIT | 3 | Koşulun ölçü birimi |
+| `GEWEI` | UNIT | 3 | Ağırlık birimi |
+| `VOLEH` | UNIT | 3 | Hacim birimi |
+| `PUNEI` | UNIT | 3 | Puan birimi |
+| `BRGEW` | QUAN | 15,3 | Brüt ağırlık |
+| `NTGEW` | QUAN | 15,3 | Net ağırlık |
+| `VOLUM` | QUAN | 15,3 | Hacim |
+| `ANZPU` | QUAN | 13,3 | Bonus puanı sayısı |
 
 **İlişkiler**
 
@@ -637,6 +654,11 @@ Satınalma primi (sonraki hesaplaşma) istatistiği
 | `WEMNG` | QUAN | 13,3 | Teslim alınan miktar |
 | `PSAMG` | QUAN | 13,3 | Planlanan fire miktarı |
 | `IAMNG` | QUAN | 13,3 | Mal girişinde beklenen fazla veya eksik miktar |
+| `PERIV` | CHAR | 2 | Mali yıl varyantı |
+| `VWDAT` | NUMC | 10 | Yönetim verisinin iç numarası |
+| `KEINH` | UNIT | 3 | Kapasite ihtiyacının birimi |
+| `FTRMP` | DATS | 8 | Planlanan serbest bırakma tarihi |
+| `PAMNG` | QUAN | 13,3 | Sabit fire miktarı |
 
 **İlişkiler**
 
@@ -683,6 +705,37 @@ Satınalma primi (sonraki hesaplaşma) istatistiği
 | `LMNGA` | QUAN | 13,3 | Teyit edilen iyi miktar |
 | `ASVRG` | QUAN | 13,3 | Operasyonun planlanan firesi |
 | `XMNGA` | QUAN | 13,3 | Teyit edilen fire miktarı |
+| `PERIV` | CHAR | 2 | Mali yıl varyantı |
+| `VWDAT` | NUMC | 10 | Yönetim verisinin iç numarası |
+| `LIGZE` | UNIT | 3 | Bekleme süresi birimi |
+| `WRTZE` | UNIT | 3 | Kuyruk süresi birimi |
+| `RSTZE` | UNIT | 3 | Hazırlık süresi birimi |
+| `BEAZE` | UNIT | 3 | İşleme süresi birimi |
+| `ARUZE` | UNIT | 3 | Söküm süresi birimi |
+| `TRAZE` | UNIT | 3 | Taşıma süresi birimi |
+| `KEINH` | UNIT | 3 | Kapasite ihtiyacının birimi |
+| `KALID` | CHAR | 2 | Fabrika takvimi |
+| `VERTL` | CHAR | 2 | Kapasite ihtiyacı dağıtım fonksiyonu |
+| `ERDAT` | DATS | 8 | Oluşturulma tarihi |
+| `FTRMP` | DATS | 8 | Planlanan serbest bırakma tarihi |
+| `FTRMS` | DATS | 8 | Planlanan serbest bırakma tarihi |
+| `FTRMI` | DATS | 8 | Gerçekleşen serbest bırakma tarihi |
+| `GSTRP` | DATS | 8 | Temel başlangıç tarihi |
+| `GSTRS` | DATS | 8 | Çizelgelenen başlangıç |
+| `GSTRI` | DATS | 8 | Gerçekleşen başlangıç |
+| `FSAVD` | DATS | 8 | En erken başlangıç |
+| `ISAVD` | DATS | 8 | Operasyonun fiili başlangıç tarihi |
+| `FSEDD` | DATS | 8 | En erken bitiş |
+| `IEAVD` | DATS | 8 | Operasyonun fiili bitiş tarihi |
+| `GLTRP` | DATS | 8 | Temel bitiş tarihi |
+| `GLTRS` | DATS | 8 | Çizelgelenen bitiş |
+| `GLTRI` | DATS | 8 | Fiili bitiş tarihi |
+| `GMNGA` | QUAN | 13,3 | Teyit edilen iyi miktar (temel birim) |
+| `LIEGZ` | QUAN | 7,1 | Bekleme süresi |
+| `WARTZ` | QUAN | 7,1 | Kuyruk süresi |
+| `RUEST` | QUAN | 7,1 | Hazırlık süresi |
+| `ABRUE` | QUAN | 7,1 | Söküm süresi |
+| `TRANZ` | QUAN | 7,1 | Çizelgelemede kullanılan taşıma süresi |
 
 **İlişkiler**
 
@@ -718,6 +771,9 @@ Satınalma primi (sonraki hesaplaşma) istatistiği
 | `WEMNG` | QUAN | 15,3 | Teslim alınan miktar |
 | `PSAMG` | QUAN | 15,3 | Planlanan fire miktarı |
 | `IAMNG` | QUAN | 15,3 | Fiili fire miktarı |
+| `PERIV` | CHAR | 2 | Mali yıl varyantı |
+| `VWDAT` | NUMC | 10 | Yönetim verisinin iç numarası |
+| `PAMNG` | QUAN | 15,3 | Sabit fire miktarı |
 
 **İlişkiler**
 
@@ -752,6 +808,9 @@ Satınalma primi (sonraki hesaplaşma) istatistiği
 | `ASVRG` | QUAN | 15,3 | Operasyonun planlanan firesi |
 | `XMNGA` | QUAN | 15,3 | Teyit edilen fire miktarı |
 | `KAPAZ` | DEC | 4 | Kullanılabilir kapasite |
+| `PERIV` | CHAR | 2 | Mali yıl varyantı |
+| `VWDAT` | NUMC | 10 | Yönetim verisinin iç numarası |
+| `GMNGA` | QUAN | 15,3 | Toplam teslim edilen parti miktarı |
 
 **İlişkiler**
 
@@ -787,6 +846,9 @@ Satınalma primi (sonraki hesaplaşma) istatistiği
 | `PGMNG` | QUAN | 15,3 | Planlanan sipariş miktarı |
 | `WEMNG` | QUAN | 15,3 | Teslim alınan miktar |
 | `IAMNG` | QUAN | 15,3 | Fiili fire miktarı |
+| `PERIV` | CHAR | 2 | Mali yıl varyantı |
+| `VWDAT` | NUMC | 10 | Yönetim verisinin iç numarası |
+| `PAMNG` | QUAN | 15,3 | Sabit fire miktarı |
 
 **İlişkiler**
 
@@ -822,6 +884,8 @@ Satınalma primi (sonraki hesaplaşma) istatistiği
 | `BDMNG` | QUAN | 15,3 | İhtiyaç miktarı |
 | `ENMNG` | QUAN | 15,3 | Çekilen miktar |
 | `ENWRT` | CURR | 19,2 | Çekilen miktarın tutarı |
+| `PERIV` | CHAR | 2 | Mali yıl varyantı |
+| `VWDAT` | NUMC | 10 | Yönetim verisinin iç numarası |
 
 **İlişkiler**
 
@@ -860,6 +924,8 @@ Satınalma primi (sonraki hesaplaşma) istatistiği
 | `PWERTN` | CURR | 19,2 | Planlanan maliyet |
 | `PWRTFX` | CURR | 19,2 | Planlanan maliyetin sabit kısmı |
 | `PWRTVR` | CURR | 19,2 | Planlanan maliyetin değişken kısmı |
+| `PERIV` | CHAR | 2 | Mali yıl varyantı |
+| `VWDAT` | NUMC | 10 | Yönetim verisinin iç numarası |
 
 **İlişkiler**
 
@@ -899,6 +965,8 @@ Satınalma primi (sonraki hesaplaşma) istatistiği
 | `LMNGA` | QUAN | 15,3 | Teyit edilen iyi miktar |
 | `ASVRG` | QUAN | 15,3 | Operasyonun planlanan firesi |
 | `XMNGA` | QUAN | 15,3 | Teyit edilen fire miktarı |
+| `PERIV` | CHAR | 2 | Mali yıl varyantı |
+| `VWDAT` | NUMC | 10 | Yönetim verisinin iç numarası |
 
 **İlişkiler**
 
@@ -936,6 +1004,8 @@ Stok istatistiği: parti hareketleri
 | `CWAGBB` | CURR | 15,2 | Değerlenmiş parti stokundan çıkış tutarı |
 | `CMGVBR` | QUAN | 15,3 | Partinin toplam tüketim miktarı |
 | `CWGVBR` | CURR | 15,2 | Partinin toplam tüketim tutarı |
+| `PERIV` | CHAR | 2 | Mali yıl varyantı |
+| `VWDAT` | NUMC | 10 | Yönetim verisinin iç numarası |
 
 **İlişkiler**
 
@@ -966,6 +1036,7 @@ Stok istatistiği: parti stokları
 | `CMBWBEST` | QUAN | 15,3 | Partinin değerlenmiş stok miktarı |
 | `CWBWBEST` | CURR | 15,2 | Partinin değerlenmiş stok tutarı |
 | `CMKOBEST` | QUAN | 15,3 | Partinin konsinye stok miktarı |
+| `VWDAT` | NUMC | 10 | Yönetim verisinin iç numarası |
 
 **İlişkiler**
 
@@ -1008,6 +1079,10 @@ Bakım istatistiği: yerleşim ve planlama
 | `IAKOSIST` | CURR | 15,2 | Fiili toplam maliyet |
 | `IADIENKOS` | CURR | 15,2 | Fiili hizmet maliyeti |
 | `IAERTRAG` | CURR | 15,2 | Fiili gelir |
+| `PERIV` | CHAR | 2 | Mali yıl varyantı |
+| `VWDAT` | NUMC | 10 | Yönetim verisinin iç numarası |
+| `SUNIT` | UNIT | 3 | Süre birimi |
+| `USER4` | CURR | 15,2 | Tahmini toplam maliyet |
 
 **İlişkiler**
 
@@ -1045,6 +1120,12 @@ Bakım istatistiği: nesneler
 | `IAABG` | DEC | 9 | Tamamlanan sipariş sayısı |
 | `IAKOSPLAN` | CURR | 15,2 | Planlanan toplam maliyet |
 | `IAKOSIST` | CURR | 15,2 | Fiili toplam maliyet |
+| `PERIV` | CHAR | 2 | Mali yıl varyantı |
+| `VWDAT` | NUMC | 10 | Yönetim verisinin iç numarası |
+| `STWAE` | CUKY | 5 | İstatistik para birimi |
+| `SUNIT` | UNIT | 3 | Süre birimi |
+| `IADIENKOS` | CURR | 15,2 | Fiili hizmet maliyeti |
+| `IAERTRAG` | CURR | 15,2 | Fiili gelir |
 
 ## S070
 
@@ -1070,6 +1151,8 @@ Bakım istatistiği: arızalar
 | `SMSAUS` | DEC | 9 | Arıza sayısı |
 | `SAUSZT` | QUAN | 13,3 | Toplam arıza süresi |
 | `SEQTBR` | QUAN | 13,3 | Arızalar arası süre |
+| `PERIV` | CHAR | 2 | Mali yıl varyantı |
+| `VWDAT` | NUMC | 10 | Yönetim verisinin iç numarası |
 
 **İlişkiler**
 
@@ -1110,6 +1193,8 @@ Depo istatistiği: depoya giriş ve çıkışlar
 | `TAEMG` | QUAN | 15,3 | Giriş miktarı |
 | `TAAPC` | DEC | 9 | Çıkış kalemi sayısı |
 | `TAEPC` | DEC | 9 | Giriş kalemi sayısı |
+| `PERIV` | CHAR | 2 | Mali yıl varyantı |
+| `VWDAT` | NUMC | 10 | Yönetim verisinin iç numarası |
 
 **İlişkiler**
 
@@ -1149,6 +1234,10 @@ Stok ve ihtiyaç istatistiği
 | `MABGA` | QUAN | 15,3 | Çıkış miktarı |
 | `WABGA` | CURR | 15,2 | Çıkış tutarı |
 | `EISBE` | QUAN | 15,3 | Emniyet stoku |
+| `PERIV` | CHAR | 2 | Mali yıl varyantı |
+| `VWDAT` | NUMC | 10 | Yönetim verisinin iç numarası |
+| `MNG02` | QUAN | 13,3 | İhtiyaç miktarı |
+| `MNG01` | QUAN | 13,3 | Planlı bağımsız ihtiyaç |
 
 **İlişkiler**
 
@@ -1182,6 +1271,8 @@ Kalite bildirimi istatistiği: malzeme
 | `ZHLMOFN` | INT4 | 10 | Açık bildirim sayısı |
 | `ZHLMMAB` | INT4 | 10 | Tamamlanan bildirim sayısı |
 | `SMRKMNG` | QUAN | 17,3 | Şikâyet edilen miktar |
+| `PERIV` | CHAR | 2 | Mali yıl varyantı |
+| `VWDAT` | NUMC | 10 | Yönetim verisinin iç numarası |
 
 **İlişkiler**
 
@@ -1215,6 +1306,8 @@ Kalite bildirimi istatistiği: satıcı
 | `ZHLMOFN` | INT4 | 10 | Açık bildirim sayısı |
 | `ZHLMMAB` | INT4 | 10 | Tamamlanan bildirim sayısı |
 | `SMRKMNG` | QUAN | 17,3 | Şikâyet edilen miktar |
+| `PERIV` | CHAR | 2 | Mali yıl varyantı |
+| `VWDAT` | NUMC | 10 | Yönetim verisinin iç numarası |
 
 **İlişkiler**
 
@@ -1248,6 +1341,8 @@ Kalite bildirimi istatistiği: müşteri
 | `ZHLMOFN` | INT4 | 10 | Açık bildirim sayısı |
 | `ZHLMMAB` | INT4 | 10 | Tamamlanan bildirim sayısı |
 | `SMRKMNG` | QUAN | 17,3 | Şikâyet edilen miktar |
+| `PERIV` | CHAR | 2 | Mali yıl varyantı |
+| `VWDAT` | NUMC | 10 | Yönetim verisinin iç numarası |
 
 **İlişkiler**
 
