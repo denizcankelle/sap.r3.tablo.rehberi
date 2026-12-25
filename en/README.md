@@ -64,7 +64,9 @@ Each table has its keys and the meaningful fields that could be verified in the 
 - [Checking against your own system](../dogrulama/README.md) (in Turkish)
 - [Versions and changes](CHANGELOG.md)
 
-Search and table equivalents across several ERP programs: [ERP Table Guide](https://denizcankelle.github.io/erp.tablo.rehberi/en/)
+Search and table equivalents across all programs: [ERP Table Guide](https://denizcankelle.github.io/erp.tablo.rehberi/en/)
+
+AI tools such as Claude can read table and field names straight from this guide: [AI connection (MCP)](https://github.com/denizcankelle/erp.tablo.rehberi/blob/main/mcp/README.md#english)
 
 ## Know this first: cluster and pool tables
 

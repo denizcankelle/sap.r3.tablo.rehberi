@@ -66,6 +66,8 @@ Her tabloda anahtarlar ve kaynaklarda doğrulanabilen anlamlı alanlar bulunur. 
 
 Bütün programlarda birden arama ve tablo karşılıkları: [ERP Tablo Rehberi](https://denizcankelle.github.io/erp.tablo.rehberi/)
 
+Claude gibi yapay zekâ araçları tablo ve alan adlarını doğrudan bu rehberden okuyabilir: [yapay zekâ bağlantısı (MCP)](https://github.com/denizcankelle/erp.tablo.rehberi/blob/main/mcp/README.md)
+
 ## Önce bunu bilin: küme ve havuz tabloları
 
 `BSEG`, `KONV`, `CDPOS` ve koşul tabloları (`A004` gibi) ECC'nin çalıştığı Oracle, SQL Server veya DB2'de bu adlarla bulunmaz. Satırları başka bir fiziksel tabloda sıkıştırılmış durur; ABAP okuyabilir, SQL okuyamaz. Rehberde bu tabloların başında uyarı vardır, hazır raporlar bunları kullanmaz. [Ayrıntı ve yerine kullanılabilecek tablolar](r3/sik-yapilan-hatalar.md)
