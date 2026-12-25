@@ -80,6 +80,8 @@ Sales statistics: customer
 | `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR is equal |
 | `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG is equal |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART is equal |
 
 ## S012
 
@@ -126,6 +128,9 @@ Purchasing statistics: general
 | `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL is equal |
+| `INFNR` | [`EINA`](07-satinalma.md#eina) | INFNR is equal |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## S003
 
@@ -168,6 +173,9 @@ Sales statistics: sales organization
 | `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG is equal |
 | `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG is equal |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART is equal |
+| `BZIRK` | [`T171`](06-satis.md#t171) | BZIRK is equal |
 
 ## S004
 
@@ -206,6 +214,7 @@ Sales statistics: material
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG is equal |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG is equal |
 
 ## S011
 
@@ -240,6 +249,7 @@ Purchasing statistics: purchasing group
 |---|---|---|
 | `EKORG` | [`T024E`](07-satinalma.md#t024e) | EKORG is equal |
 | `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR is equal |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP is equal |
 
 ## S013
 
@@ -275,6 +285,8 @@ Vendor evaluation statistics
 | `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `INFNR` | [`EINA`](07-satinalma.md#eina) | INFNR is equal |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV is equal |
 
 ## S031
 
@@ -311,6 +323,7 @@ Inventory statistics: movements
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | Both fields are equal |
 
 ## S032
 
@@ -345,6 +358,9 @@ Inventory statistics: current stock
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | Both fields are equal |
+| `MTART` | [`T134`](08-malzeme-stok.md#t134) | MTART is equal |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL is equal |
 
 ## S033
 
@@ -382,6 +398,7 @@ Inventory statistics: individual movements
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | Both fields are equal |
 
 ## S039
 
@@ -426,6 +443,12 @@ Inventory statistics: stock and requirements analysis
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | Both fields are equal |
+| `DISMM` | [`T438A`](09-uretim.md#t438a) | DISMM is equal |
+| `MTART` | [`T134`](08-malzeme-stok.md#t134) | MTART is equal |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART is equal |
 
 ## S076
 
@@ -451,6 +474,12 @@ Sales and operations planning (SOP) values
 | `VWDAT` | NUMC | 10 | Internal number of the administrative data |
 | `BASME` | UNIT | 3 | Base unit of measure |
 | `ABSAT` | FLTP | 16,16 | Sales quantity |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV is equal |
 
 ## S005
 
@@ -482,6 +511,14 @@ Sales statistics: shipping point, route and forwarding agent
 | `RLNTGEW` | QUAN | 15,3 | Net weight of returns |
 | `PERIV` | CHAR | 2 | Fiscal year variant |
 | `VWDAT` | NUMC | 10 | Internal number of the administrative data |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `VSTEL` | [`TVST`](06-satis.md#tvst) | VSTEL is equal |
+| `ROUTE` | [`TVRO`](16-nakliye.md#tvro) | ROUTE is equal |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV is equal |
 
 ## S006
 
@@ -529,6 +566,9 @@ Sales statistics: sales representative
 | `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG is equal |
 | `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG is equal |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART is equal |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV is equal |
 
 ## S014
 
@@ -567,6 +607,9 @@ Sales activity statistics: documents
 |---|---|---|
 | `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG is equal |
 | `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR is equal |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG is equal |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART is equal |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV is equal |
 
 ## S015
 
@@ -617,6 +660,10 @@ Purchasing rebate (subsequent settlement) statistics
 | `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `EKORG` | [`T024E`](07-satinalma.md#t024e) | EKORG is equal |
+| `KNUMA` | [`KONA`](06-satis.md#kona) | KNUMA is equal |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL is equal |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP is equal |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV is equal |
 
 ## S021
 
@@ -667,6 +714,7 @@ Production statistics: material and order item
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV is equal |
 
 ## S022
 
@@ -744,6 +792,10 @@ Production statistics: work center and operation
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
+| `KAPAR` | [`TC26`](09-uretim.md#tc26) | KAPAR is equal |
+| `PLNUM` | [`PLAF`](09-uretim.md#plaf) | PLNUM is equal |
+| `KAPID` | [`KAKO`](09-uretim.md#kako) | KAPID is equal |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV is equal |
 
 ## S023
 
@@ -781,6 +833,7 @@ Production statistics: material totals
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV is equal |
 
 ## S024
 
@@ -817,6 +870,7 @@ Production statistics: work center totals
 | Field | Table | Condition |
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV is equal |
 
 ## S025
 
@@ -857,6 +911,7 @@ Production statistics: repetitive manufacturing
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV is equal |
 
 ## S026
 
@@ -894,6 +949,7 @@ Production statistics: material usage
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV is equal |
 
 ## S027
 
@@ -934,6 +990,7 @@ Production statistics: product costs
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV is equal |
 
 ## S028
 
@@ -974,6 +1031,7 @@ Production statistics: reporting points
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV is equal |
 
 ## S034
 
@@ -1013,6 +1071,8 @@ Inventory statistics: batch movements
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | Both fields are equal |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV is equal |
 
 ## S035
 
@@ -1044,6 +1104,7 @@ Inventory statistics: batch stocks
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | Both fields are equal |
 
 ## S061
 
@@ -1090,6 +1151,8 @@ Maintenance statistics: location and planning
 |---|---|---|
 | `TPLNR` | [`IFLOT`](11-bakim.md#iflot) | TPLNR is equal |
 | `EQUNR` | [`EQUI`](11-bakim.md#equi) | EQUNR is equal |
+| `IWERK` | [`T399I`](11-bakim.md#t399i) | IWERK is equal |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV is equal |
 
 ## S065
 
@@ -1127,6 +1190,12 @@ Maintenance statistics: objects
 | `IADIENKOS` | CURR | 15,2 | Actual service costs |
 | `IAERTRAG` | CURR | 15,2 | Actual revenue |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV is equal |
+
 ## S070
 
 Maintenance statistics: breakdowns
@@ -1160,6 +1229,7 @@ Maintenance statistics: breakdowns
 |---|---|---|
 | `TPLNR` | [`IFLOT`](11-bakim.md#iflot) | TPLNR is equal |
 | `EQUNR` | [`EQUI`](11-bakim.md#equi) | EQUNR is equal |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV is equal |
 
 ## S090
 
@@ -1203,6 +1273,9 @@ Warehouse statistics: stock placements and removals
 | `LGNUM` | [`T300`](13-depo.md#t300) | LGNUM is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | Both fields are equal |
+| `LGNUM, LGTYP` | [`T301`](13-depo.md#t301) | Both fields are equal |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV is equal |
 
 ## S094
 
@@ -1245,6 +1318,8 @@ Stock and requirements statistics
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `DISMM` | [`T438A`](09-uretim.md#t438a) | DISMM is equal |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV is equal |
 
 ## S097
 
@@ -1279,6 +1354,8 @@ Quality notification statistics: material
 | Field | Table | Condition |
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `QMART` | [`TQ80`](10-kalite.md#tq80) | QMART is equal |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV is equal |
 
 ## S098
 
@@ -1314,6 +1391,8 @@ Quality notification statistics: vendor
 | Field | Table | Condition |
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `QMART` | [`TQ80`](10-kalite.md#tq80) | QMART is equal |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV is equal |
 
 ## S099
 
@@ -1349,3 +1428,5 @@ Quality notification statistics: customer
 | Field | Table | Condition |
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `QMART` | [`TQ80`](10-kalite.md#tq80) | QMART is equal |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV is equal |

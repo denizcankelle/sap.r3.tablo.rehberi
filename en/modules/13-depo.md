@@ -77,6 +77,13 @@ Transfer order header (WM)
 | `MJAHR` | NUMC | 4 | Material document year |
 | `TBNUM` | NUMC | 10 | Transfer requirement number |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LGNUM` | [`T300`](#t300) | LGNUM is equal |
+| `BWART` | [`T156`](08-malzeme-stok.md#t156) | BWART is equal |
+
 ## LTAP
 
 Transfer order item (WM)
@@ -112,6 +119,8 @@ Transfer order item (WM)
 | `LGNUM, TANUM` | [`LTAK`](#ltak) | Both fields are equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | Both fields are equal |
+| `LGNUM` | [`T300`](#t300) | LGNUM is equal |
 
 ## LQUA
 
@@ -148,6 +157,10 @@ Stock in the storage bin (quant, WM)
 | `LGNUM, LGTYP, LGPLA` | [`LAGP`](#lagp) | All three fields are equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | Both fields are equal |
+| `LGNUM, LGTYP` | [`T301`](#t301) | Both fields are equal |
+| `LGNUM` | [`T300`](#t300) | LGNUM is equal |
+| `SOBKZ` | [`T148`](08-malzeme-stok.md#t148) | SOBKZ is equal |
 
 ## LAGP
 
@@ -169,6 +182,13 @@ Storage bins (WM)
 | `SKZUA` | CHAR | 1 | Closed for withdrawals |
 | `SKZUE` | CHAR | 1 | Closed for stock placement |
 | `KZLER` | CHAR | 1 | Address is blank (X) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LGNUM, LGTYP` | [`T301`](#t301) | Both fields are equal |
+| `LGNUM` | [`T300`](#t300) | LGNUM is equal |
 
 ## LTBK
 
@@ -197,6 +217,7 @@ Transfer requirement header (WM)
 | `LGNUM, TBNUM` | [`LTBP`](#ltbp) | Both fields are equal |
 | `LGNUM, BWLVS` | [`T333`](#t333) | Both fields are equal |
 | `MBLNR, MJAHR` | [`MKPF`](08-malzeme-stok.md#mkpf) | Both fields are equal |
+| `LGNUM` | [`T300`](#t300) | LGNUM is equal |
 
 ## PACKKP
 
@@ -273,6 +294,8 @@ Storage units (pallets)
 |---|---|---|
 | `LGNUM, LGTYP, LGPLA` | [`LAGP`](#lagp) | All three fields are equal |
 | `LENUM` | [`LQUA`](#lqua) | LENUM is equal |
+| `LGNUM, LGTYP` | [`T301`](#t301) | Both fields are equal |
+| `LGNUM` | [`T300`](#t300) | LGNUM is equal |
 
 ## LTBP
 
@@ -302,6 +325,7 @@ Transfer requirement items (WM)
 | `LGNUM, TBNUM` | [`LTBK`](#ltbk) | Both fields are equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `LGNUM` | [`T300`](#t300) | LGNUM is equal |
 
 ## MLGN
 
@@ -330,6 +354,7 @@ Warehouse (WM) data of the material
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `MATNR, LGNUM` | [`MLGT`](#mlgt) | Both fields are equal |
+| `LGNUM` | [`T300`](#t300) | LGNUM is equal |
 
 ## MLGT
 
@@ -356,6 +381,8 @@ Storage type data of the material
 |---|---|---|
 | `MATNR, LGNUM` | [`MLGN`](#mlgn) | Both fields are equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `LGNUM, LGTYP` | [`T301`](#t301) | Both fields are equal |
+| `LGNUM` | [`T300`](#t300) | LGNUM is equal |
 
 ## PACKPO
 
@@ -408,6 +435,7 @@ WM warehouse number of the storage location
 |---|---|---|
 | `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | Both fields are equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `LGNUM` | [`T300`](#t300) | LGNUM is equal |
 
 ## T331
 
@@ -433,6 +461,13 @@ Storage type settings
 | `SPEIN` | CHAR | 1 | Closed for stock placement |
 | `SPAUS` | CHAR | 1 | Closed for picking |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LGNUM, LGTYP` | [`T301`](#t301) | Both fields are equal |
+| `LGNUM` | [`T300`](#t300) | LGNUM is equal |
+
 ## T333
 
 WM movement types
@@ -454,6 +489,12 @@ WM movement types
 | `BETYP` | CHAR | 1 | Source document type |
 | `SQUIT` | CHAR | 1 | Transfer order can be confirmed immediately |
 | `AUTTA` | CHAR | 1 | Transfer order is created automatically |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LGNUM` | [`T300`](#t300) | LGNUM is equal |
 
 ## VEPO
 
@@ -486,6 +527,7 @@ Handling unit contents
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `VBELN, POSNR` | [`LIPS`](06-satis.md#lips) | Both fields are equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | Both fields are equal |
 
 ## LINK
 
@@ -510,6 +552,7 @@ WM inventory document header
 | Field | Table | Condition |
 |---|---|---|
 | `LGNUM` | [`T300`](#t300) | LGNUM is equal |
+| `LGNUM, LGTYP` | [`T301`](#t301) | Both fields are equal |
 
 ## LINP
 
@@ -570,6 +613,7 @@ WM inventory document: counted quants
 | `LGNUM` | [`T300`](#t300) | LGNUM is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `LGNUM, LGTYP` | [`T301`](#t301) | Both fields are equal |
 
 ## LUBU
 
@@ -600,6 +644,7 @@ Posting change notices
 | Field | Table | Condition |
 |---|---|---|
 | `LGNUM` | [`T300`](#t300) | LGNUM is equal |
+| `BWART` | [`T156`](08-malzeme-stok.md#t156) | BWART is equal |
 
 ## T300
 
@@ -678,6 +723,7 @@ Storage type names
 | Field | Table | Condition |
 |---|---|---|
 | `LGNUM, LGTYP` | [`T301`](#t301) | All fields are equal |
+| `LGNUM` | [`T300`](#t300) | LGNUM is equal |
 
 ## T302
 
@@ -699,6 +745,7 @@ Storage sections
 | Field | Table | Condition |
 |---|---|---|
 | `LGNUM` | [`T300`](#t300) | LGNUM is equal |
+| `LGNUM, LGTYP` | [`T301`](#t301) | Both fields are equal |
 
 ## T302T
 
@@ -722,6 +769,8 @@ Storage section names
 | Field | Table | Condition |
 |---|---|---|
 | `LGNUM, LGTYP, LGBER` | [`T302`](#t302) | All fields are equal |
+| `LGNUM, LGTYP` | [`T301`](#t301) | Both fields are equal |
+| `LGNUM` | [`T300`](#t300) | LGNUM is equal |
 
 ## T303
 
@@ -764,6 +813,7 @@ Storage bin type names
 | Field | Table | Condition |
 |---|---|---|
 | `LGNUM, LPTYP` | [`T303`](#t303) | All fields are equal |
+| `LGNUM` | [`T300`](#t300) | LGNUM is equal |
 
 ## T307
 
@@ -807,6 +857,7 @@ Storage unit type names
 | Field | Table | Condition |
 |---|---|---|
 | `LGNUM, LETYP` | [`T307`](#t307) | All fields are equal |
+| `LGNUM` | [`T300`](#t300) | LGNUM is equal |
 
 ## T30A
 
@@ -829,6 +880,7 @@ Picking areas
 | Field | Table | Condition |
 |---|---|---|
 | `LGNUM` | [`T300`](#t300) | LGNUM is equal |
+| `LGNUM, LGTYP` | [`T301`](#t301) | Both fields are equal |
 
 ## T30AT
 
@@ -852,6 +904,8 @@ Picking area names
 | Field | Table | Condition |
 |---|---|---|
 | `LGNUM, LGTYP, KOBER` | [`T30A`](#t30a) | All fields are equal |
+| `LGNUM, LGTYP` | [`T301`](#t301) | Both fields are equal |
+| `LGNUM` | [`T300`](#t300) | LGNUM is equal |
 
 ## T333T
 
@@ -874,6 +928,7 @@ WM movement type names
 | Field | Table | Condition |
 |---|---|---|
 | `LGNUM, BWLVS` | [`T333`](#t333) | All fields are equal |
+| `LGNUM` | [`T300`](#t300) | LGNUM is equal |
 
 ## LTHU
 
@@ -902,6 +957,7 @@ Handling units linked to the transfer order
 | Field | Table | Condition |
 |---|---|---|
 | `LGNUM` | [`T300`](#t300) | LGNUM is equal |
+| `LGNUM, LGTYP` | [`T301`](#t301) | Both fields are equal |
 
 ## T334T
 
@@ -935,6 +991,7 @@ Storage type search sequence
 | Field | Table | Condition |
 |---|---|---|
 | `LGNUM` | [`T300`](#t300) | LGNUM is equal |
+| `SOBKZ` | [`T148`](08-malzeme-stok.md#t148) | SOBKZ is equal |
 
 ## T334B
 
@@ -964,6 +1021,7 @@ Storage section search sequence
 | Field | Table | Condition |
 |---|---|---|
 | `LGNUM` | [`T300`](#t300) | LGNUM is equal |
+| `LGNUM, LGTYP` | [`T301`](#t301) | Both fields are equal |
 
 ## T334P
 
@@ -1019,6 +1077,11 @@ WM: default values of the warehouse number
 | Field | Table | Condition |
 |---|---|---|
 | `LGNUM` | [`T300`](#t300) | LGNUM is equal |
+| `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR is equal |
+| `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG is equal |
+| `VSTEL` | [`TVST`](06-satis.md#tvst) | VSTEL is equal |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG is equal |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART is equal |
 
 ## HUMSEG
 
@@ -1042,6 +1105,12 @@ Handling unit item of the material document item
 | `MEINS` | UNIT | 3 | Base unit of measure |
 | `OBJECT` | CHAR | 2 | Object type |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `VENUM` | [`VEKP`](#vekp) | VENUM is equal |
+
 ## HURES
 
 Advance reservation of the handling unit item
@@ -1060,3 +1129,9 @@ Advance reservation of the handling unit item
 | `OBJKEY` | CHAR | 22 | Key of the object |
 | `OBJITM` | NUMC | 6 | Item of the object |
 | `TSTMP` | DEC | 15 | Time stamp (UTC) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `VENUM` | [`VEKP`](#vekp) | VENUM is equal |

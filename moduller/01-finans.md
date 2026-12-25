@@ -257,6 +257,11 @@ Muhasebe belgesi başlığı
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](#t001) | BUKRS eşit |
+| `BLART` | [`T003`](#t003) | BLART eşit |
+| `CCINS` | [`TVCIN`](06-satis.md#tvcin) | CCINS eşit |
+| `FIKRS` | [`FM01`](22-butce-fon.md#fm01) | FIKRS eşit |
+| `KURST` | [`TCURV`](15-genel.md#tcurv) | KURST eşit |
+| `RLDNR` | [`T881`](#t881) | RLDNR eşit |
 
 ## BSEG
 
@@ -595,6 +600,28 @@ Muhasebe belgesi kalemi
 | `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | İki alan da eşit |
+| `AUFPL, APLZL` | [`AFVC`](09-uretim.md#afvc) | İki alan da eşit |
+| `BUKRS, HBKID, HKTID` | [`T012K`](05-banka-odeme.md#t012k) | Üç alan da eşit |
+| `BUKRS, HBKID` | [`T012`](05-banka-odeme.md#t012) | İki alan da eşit |
+| `BUKRS, ANLN1, ANLN2` | [`ANLA`](04-duran-varlik.md#anla) | Üç alan da eşit |
+| `BSCHL` | [`TBSL`](#tbsl) | BSCHL eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `SEGMENT` | [`FAGL_SEGM`](#fagl_segm) | SEGMENT eşit |
+| `GSBER` | [`TGSB`](#tgsb) | GSBER eşit |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
+| `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN eşit |
+| `BWKEY` | [`T001K`](08-malzeme-stok.md#t001k) | BWKEY eşit |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR eşit |
+| `FKBER` | [`TFKB`](#tfkb) | FKBER eşit |
+| `GRANT_NBR` | [`GMGR`](22-butce-fon.md#gmgr) | GRANT_NBR eşit |
+| `HRKFT` | [`COKEY`](03-kontrol.md#cokey) | HRKFT eşit |
+| `KKBER` | [`T014`](02-musteri-satici.md#t014) | KKBER eşit |
+| `MANSP` | [`T040S`](05-banka-odeme.md#t040s) | MANSP eşit |
+| `MSCHL` | [`T040`](05-banka-odeme.md#t040) | MSCHL eşit |
+| `UZAWE` | [`T042F`](05-banka-odeme.md#t042f) | UZAWE eşit |
 
 ## BSIS
 
@@ -639,6 +666,9 @@ Ana hesapların açık kalemleri
 | `BUKRS`, `BELNR`, `GJAHR` | [`BKPF`](#bkpf) | Üç alan da eşit |
 | `BUKRS`, `BELNR`, `GJAHR`, `BUZEI` | [`BSEG`](#bseg) | Dört alan da eşit |
 | `BUKRS` | [`T001`](#t001) | BUKRS eşit |
+| `BLART` | [`T003`](#t003) | BLART eşit |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
 
 ## BSAS
 
@@ -683,6 +713,9 @@ Ana hesapların kapatılmış kalemleri
 | `BUKRS`, `BELNR`, `GJAHR` | [`BKPF`](#bkpf) | Üç alan da eşit |
 | `BUKRS`, `BELNR`, `GJAHR`, `BUZEI` | [`BSEG`](#bseg) | Dört alan da eşit |
 | `BUKRS` | [`T001`](#t001) | BUKRS eşit |
+| `BLART` | [`T003`](#t003) | BLART eşit |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
 
 ## GLT0
 
@@ -820,6 +853,16 @@ Yeni genel muhasebe: ana hesap dönem toplamları (mizan)
 | `SCNTR` | CHAR | 10 | Gönderen masraf yeri |
 | `TIMESTAMP` | DEC | 15 | Kaydın zaman damgası |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `RLDNR` | [`T881`](#t881) | RLDNR eşit |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `SEGMENT` | [`FAGL_SEGM`](#fagl_segm) | SEGMENT eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-idoc.md#tbdls) | LOGSYS eşit |
+
 ## FAGLFLEXA
 
 Yeni genel muhasebe: fiili kalemler
@@ -887,6 +930,11 @@ Yeni genel muhasebe: fiili kalemler
 |---|---|---|
 | `RBUKRS`, `BELNR`, `RYEAR` | [`BKPF`](#bkpf) | RBUKRS = BKPF.BUKRS, BELNR eşit, RYEAR = BKPF.GJAHR |
 | `SEGMENT` | [`FAGL_SEGM`](#fagl_segm) | SEGMENT eşit |
+| `RLDNR` | [`T881`](#t881) | RLDNR eşit |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
+| `BSCHL` | [`TBSL`](#tbsl) | BSCHL eşit |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-idoc.md#tbdls) | LOGSYS eşit |
 
 ## SKA1
 
@@ -917,6 +965,12 @@ Ana hesap kartı (hesap planı düzeyi)
 | `XSPEA` | CHAR | 1 | Hesap açmaya kapalı (X) |
 | `XSPEP` | CHAR | 1 | Planlamaya kapalı (X) |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KTOPL` | [`T004`](#t004) | KTOPL eşit |
+
 ## SKAT
 
 Ana hesap adları
@@ -939,6 +993,7 @@ Ana hesap adları
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `KTOPL`, `SAKNR` | [`SKA1`](#ska1) | İki alan da eşit |
+| `KTOPL` | [`T004`](#t004) | KTOPL eşit |
 
 ## SKB1
 
@@ -998,6 +1053,8 @@ Ana hesap kartı (şirket kodu düzeyi)
 |---|---|---|
 | `SAKNR` | [`SKA1`](#ska1) | SAKNR eşit, KTOPL şirketin hesap planı (T001) |
 | `BUKRS` | [`T001`](#t001) | BUKRS eşit |
+| `BUKRS, HBKID, HKTID` | [`T012K`](05-banka-odeme.md#t012k) | Üç alan da eşit |
+| `BUKRS, HBKID` | [`T012`](05-banka-odeme.md#t012) | İki alan da eşit |
 
 ## T001
 
@@ -1086,6 +1143,14 @@ Ana hesap kartı (şirket kodu düzeyi)
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `RCOMP` | [`T880`](#t880) | RCOMP eşit |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
+| `KTOPL` | [`T004`](#t004) | KTOPL eşit |
+| `PERIV` | [`T009`](#t009) | PERIV eşit |
+| `KKBER` | [`T014`](02-musteri-satici.md#t014) | KKBER eşit |
+| `FIKRS` | [`FM01`](22-butce-fon.md#fm01) | FIKRS eşit |
+| `FSTVA` | [`T004V`](#t004v) | FSTVA eşit |
+| `OPVAR` | [`T010O`](#t010o) | OPVAR eşit |
+| `UMKRS` | [`T007F`](#t007f) | UMKRS eşit |
 
 ## BSET
 
@@ -1306,6 +1371,12 @@ Mali yıl varyantının dönemleri
 | `POPER` | NUMC | 3 | Kayıt dönemi (3 hane) |
 | `RELJR` | CHAR | 2 | Mali yıl kayması (-1, 0, +1) |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `PERIV` | [`T009`](#t009) | PERIV eşit |
+
 ## BKDF
 
 Tekrarlanan muhasebe belgesi verileri
@@ -1388,6 +1459,7 @@ Park edilmiş muhasebe belgesi başlığı
 | `AUSBK`, `BELNR`, `GJAHR` | [`VBSEGK`](#vbsegk) | Üç alan da eşit |
 | `BUKRS`, `BELNR`, `GJAHR` | [`BKPF`](#bkpf) | Üç alan da eşit |
 | `BUKRS` | [`T001`](#t001) | BUKRS eşit |
+| `BLART` | [`T003`](#t003) | BLART eşit |
 
 ## BSEC
 
@@ -1435,6 +1507,7 @@ Tek seferlik müşteri/satıcı bilgileri
 | `BUKRS`, `BELNR`, `GJAHR` | [`BKPF`](#bkpf) | Üç alan da eşit |
 | `BUKRS`, `BELNR`, `GJAHR`, `BUZEI` | [`BSEG`](#bseg) | Dört alan da eşit |
 | `BUKRS` | [`T001`](#t001) | BUKRS eşit |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## FAGLBSAS
 
@@ -1475,6 +1548,9 @@ Yeni genel muhasebe: kapatılmış ana hesap kalemleri
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](#t001) | BUKRS eşit |
+| `BLART` | [`T003`](#t003) | BLART eşit |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
 
 ## FAGLBSIS
 
@@ -1515,6 +1591,9 @@ Yeni genel muhasebe: açık ana hesap kalemleri
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](#t001) | BUKRS eşit |
+| `BLART` | [`T003`](#t003) | BLART eşit |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
 
 ## FAGL_SEGM
 
@@ -1564,6 +1643,12 @@ Belge bölme bilgileri
 |---|---|---|
 | `BUKRS` | [`T001`](#t001) | BUKRS eşit |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `SEGMENT` | [`FAGL_SEGM`](#fagl_segm) | SEGMENT eşit |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
+| `GSBER` | [`TGSB`](#tgsb) | GSBER eşit |
+| `FKBER` | [`TFKB`](#tfkb) | FKBER eşit |
+| `BSCHL` | [`TBSL`](#tbsl) | BSCHL eşit |
 
 ## KBLP
 
@@ -1595,6 +1680,7 @@ Fon ayırma belgesi kalemleri
 |---|---|---|
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
 | `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR eşit |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
 
 ## T001B
 
@@ -1702,6 +1788,7 @@ Otomatik hesap belirleme
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `KTOPL` | [`T004`](#t004) | KTOPL eşit |
+| `BKLAS` | [`T025`](08-malzeme-stok.md#t025) | BKLAS eşit |
 
 ## T030H
 
@@ -1796,6 +1883,12 @@ Stopaj kodları ve oranları
 | `QSATZ` | DEC | 7,4 | Stopaj oranı |
 | `QPROZ` | DEC | 5,2 | Matrahın stopaja tabi yüzdesi |
 | `QSCOD` | CHAR | 4 | Resmî stopaj anahtarı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## T074U
 
@@ -1898,6 +1991,7 @@ Park edilmiş belgenin müşteri kalemleri
 | `AUSBK`, `BELNR`, `GJAHR` | [`VBKPF`](#vbkpf) | Üç alan da eşit |
 | `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR eşit |
 | `BUKRS` | [`T001`](#t001) | BUKRS eşit |
+| `BSCHL` | [`TBSL`](#tbsl) | BSCHL eşit |
 
 ## VBSEGK
 
@@ -1928,6 +2022,7 @@ Park edilmiş belgenin satıcı kalemleri
 | `AUSBK`, `BELNR`, `GJAHR` | [`VBKPF`](#vbkpf) | Üç alan da eşit |
 | `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR eşit |
 | `BUKRS` | [`T001`](#t001) | BUKRS eşit |
+| `BSCHL` | [`TBSL`](#tbsl) | BSCHL eşit |
 
 ## VBSEGS
 
@@ -1959,6 +2054,8 @@ Park edilmiş belgenin ana hesap kalemleri
 | `AUSBK`, `BELNR`, `GJAHR` | [`VBKPF`](#vbkpf) | Üç alan da eşit |
 | `BUKRS`, `SAKNR` | [`SKB1`](#skb1) | İki alan da eşit |
 | `BUKRS` | [`T001`](#t001) | BUKRS eşit |
+| `BSCHL` | [`TBSL`](#tbsl) | BSCHL eşit |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
 
 ## VBSET
 
@@ -2045,6 +2142,12 @@ Mali tablo sürümü adları
 | `VERSN` | CHAR | 4 | Mali tablo sürümü |
 | `VSTXT` | CHAR | 50 | Mali tablo sürümünün adı |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `VERSN` | [`T011`](#t011) | VERSN eşit |
+
 ## T059ZT
 
 Stopaj kodu adları
@@ -2067,6 +2170,7 @@ Stopaj kodu adları
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `LAND1`, `WITHT`, `WT_WITHCD` | [`T059Z`](#t059z) | Üç alan da eşit |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## T074T
 
@@ -2128,6 +2232,12 @@ Kayıt anahtarı adları
 | `BSCHL` | CHAR | 2 | Kayıt anahtarı |
 | `UMSKZ` | CHAR | 1 | Özel defter-i kebir göstergesi; boşsa normal kayıt |
 | `LTEXT` | CHAR | 20 | Uzun ad |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `BSCHL` | [`TBSL`](#tbsl) | BSCHL eşit |
 
 ## TFKBT
 
@@ -2232,6 +2342,7 @@ Muhasebe belgesinin ödeme kartı bilgileri
 |---|---|---|
 | `BUKRS` | [`T001`](#t001) | BUKRS eşit |
 | `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR eşit |
+| `CCINS` | [`TVCIN`](06-satis.md#tvcin) | CCINS eşit |
 
 ## BSE_CLR
 
@@ -2321,6 +2432,8 @@ Yeni genel muhasebe: plan kalemleri
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `RLDNR` | [`T881`](#t881) | RLDNR eşit |
+| `SEGMENT` | [`FAGL_SEGM`](#fagl_segm) | SEGMENT eşit |
 
 ## FAGL_SPLINFO_VAL
 
@@ -2364,6 +2477,12 @@ Ana hesap anahtar kelimeleri
 | `SAKNR` | CHAR | 10 | Ana hesap numarası |
 | `SCHLW` | CHAR | 30 | Arama kelimesi |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KTOPL` | [`T004`](#t004) | KTOPL eşit |
+
 ## T001A
 
 Şirket kodunun ek para birimleri
@@ -2386,6 +2505,7 @@ Ana hesap anahtar kelimeleri
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](#t001) | BUKRS eşit |
+| `KURST` | [`TCURV`](15-genel.md#tcurv) | KURST eşit |
 
 ## T001Z
 
@@ -2582,6 +2702,12 @@ Stopaj türleri
 | `WT_BASE` | CHAR | 1 | Matrahın hesaplanma biçimi |
 | `WT_ACCPT` | CHAR | 1 | Biriktirme türü |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
+
 ## T059U
 
 Stopaj türü adları
@@ -2603,6 +2729,7 @@ Stopaj türü adları
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `LAND1`, `WITHT` | [`T059P`](#t059p) | Alanların hepsi eşit |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## T074
 
@@ -2629,6 +2756,7 @@ Stopaj türü adları
 |---|---|---|
 | `KOART`, `UMSKZ` | [`T074U`](#t074u) | Alanların hepsi eşit |
 | `KTOPL`, `SKONT` | [`SKA1`](#ska1) | KTOPL eşit, SKONT = SKA1.SAKNR |
+| `KTOPL` | [`T004`](#t004) | KTOPL eşit |
 
 ## T881
 
@@ -2677,6 +2805,12 @@ Defterler (klasik ve yeni genel muhasebe)
 | `VORTRAG` | CHAR | 1 | Bakiye devri yapılır (X) |
 | `XCASH_LEDGER` | CHAR | 1 | Nakit esaslı defter (X) |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-idoc.md#tbdls) | LOGSYS eşit |
+
 ## T881T
 
 Defter adları
@@ -2720,6 +2854,9 @@ Defterin şirket kodlarına tayini
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](#t001) | BUKRS eşit |
+| `RLDNR` | [`T881`](#t881) | RLDNR eşit |
+| `PERIV` | [`T009`](#t009) | PERIV eşit |
+| `KTOPL` | [`T004`](#t004) | KTOPL eşit |
 
 ## TTXD
 
@@ -2741,6 +2878,12 @@ Vergi bölgesi kodunun yapısı
 | `LENG4` | NUMC | 2 | 4. düzeyin uzunluğu |
 | `XEXTN` | CHAR | 1 | Vergi dış sistemde hesaplanır (X) |
 | `RFCDEST` | CHAR | 32 | RFC hedefi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `RFCDEST` | [`RFCDES`](20-sistem.md#rfcdes) | RFCDEST eşit |
 
 ## TTXJ
 
@@ -2829,6 +2972,8 @@ Park edilmiş belgenin duran varlık kalemleri
 |---|---|---|
 | `AUSBK`, `BELNR`, `GJAHR` | [`VBKPF`](#vbkpf) | Alanların hepsi eşit |
 | `BUKRS`, `ANLN1`, `ANLN2` | [`ANLA`](04-duran-varlik.md#anla) | Alanların hepsi eşit |
+| `BUKRS` | [`T001`](#t001) | BUKRS eşit |
+| `BSCHL` | [`TBSL`](#tbsl) | BSCHL eşit |
 
 ## GLT3
 
@@ -2868,6 +3013,7 @@ Klasik konsolidasyon için hazırlanan dönem toplamları
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](#t001) | BUKRS eşit |
+| `RLDNR` | [`T881`](#t881) | RLDNR eşit |
 
 ## BSIP
 
@@ -2931,6 +3077,9 @@ Malzemeye göre muhasebe belgesi dizini
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `BWKEY` | [`T001K`](08-malzeme-stok.md#t001k) | BWKEY eşit |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR eşit |
+| `BLART` | [`T003`](#t003) | BLART eşit |
 
 ## BSIW
 
@@ -2980,6 +3129,9 @@ Kullanılan müşteri senetlerinin dizini
 |---|---|---|
 | `BUKRS` | [`T001`](#t001) | BUKRS eşit |
 | `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR eşit |
+| `BLART` | [`T003`](#t003) | BLART eşit |
+| `BSCHL` | [`TBSL`](#tbsl) | BSCHL eşit |
+| `GSBER` | [`TGSB`](#tgsb) | GSBER eşit |
 
 ## BSBW
 
@@ -3030,6 +3182,12 @@ Mali tablo sürümü: hesapların satırlara tayini
 | `XSOLL` | CHAR | 1 | Borç bakiyesi bu satıra yazılır (X) |
 | `XHABN` | CHAR | 1 | Alacak bakiyesi bu satıra yazılır (X) |
 | `XVERD` | CHAR | 1 | Satır türetme göstergesi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KTOPL` | [`T004`](#t004) | KTOPL eşit |
 
 ## FAGL_011PC
 
@@ -3171,6 +3329,15 @@ Muhasebe arayüzü kalemi
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `BUKRS, ANLN1, ANLN2` | [`ANLA`](04-duran-varlik.md#anla) | Üç alan da eşit |
+| `BLART` | [`T003`](#t003) | BLART eşit |
+| `BSCHL` | [`TBSL`](#tbsl) | BSCHL eşit |
+| `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR eşit |
+| `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR eşit |
+| `GSBER` | [`TGSB`](#tgsb) | GSBER eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
+| `BWART` | [`T156`](08-malzeme-stok.md#t156) | BWART eşit |
+| `HRKFT` | [`COKEY`](03-kontrol.md#cokey) | HRKFT eşit |
 
 ## ACCTCR
 
@@ -3275,6 +3442,7 @@ Muhasebe arayüzü para birimi tutarları
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](#t001) | BUKRS eşit |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## T001Q
 
@@ -3411,6 +3579,7 @@ Alan durum grubu adları
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](#t001) | BUKRS eşit |
+| `BUKRS, FSTAG` | [`T004F`](#t004f) | İki alan da eşit |
 
 ## T004M
 
@@ -3459,6 +3628,12 @@ Alan durum varyantı adları
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `FSTVA` | CHAR | 4 | Hesap alan durumu varyantı |
 | `FSTXT` | CHAR | 25 | Alan durum varyantının adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `FSTVA` | [`T004V`](#t004v) | FSTVA eşit |
 
 ## T007B
 
@@ -3535,6 +3710,12 @@ Vergi matrahı beyan grupları
 | `BASGRUNO` | NUMC | 2 | Matrah grubu numarası |
 | `OPERA` | CHAR | 1 | Hesaplama işlemi (toplama, çıkarma) |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
+
 ## T007L
 
 Vergi tutarı beyan grupları
@@ -3553,6 +3734,12 @@ Vergi tutarı beyan grupları
 | `SHKZG_UMSV` | CHAR | 1 | Borç veya alacak bakiyesi göstergesi |
 | `STEGRUNO` | NUMC | 2 | Vergi tutarı grubu numarası |
 | `OPERA` | CHAR | 1 | Hesaplama işlemi (toplama, çıkarma) |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## T009C
 
@@ -3573,6 +3760,12 @@ Mali dönem adları
 | `BDATJ` | NUMC | 4 | Kayıt yılı |
 | `KTEXT` | CHAR | 3 | Kısa ad |
 | `LTEXT` | CHAR | 20 | Uzun ad |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `PERIV` | [`T009`](#t009) | PERIV eşit |
 
 ## T030B
 
@@ -3613,6 +3806,12 @@ Otomatik kayıt hesapları: genel
 | `KONTH` | CHAR | 10 | Alacak kaydının ana hesabı |
 | `BEWAR` | CHAR | 3 | Hareket türü (konsolidasyon) |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KTOPL` | [`T004`](#t004) | KTOPL eşit |
+
 ## T030D
 
 Kur farkı hesapları
@@ -3639,6 +3838,12 @@ Kur farkı hesapları
 | `KHTRA` | CHAR | 10 | Çevrim kârı hesabı (grup) |
 | `LSBEW` | CHAR | 10 | Değerleme zararı hesabı |
 | `LHBEW` | CHAR | 10 | Değerleme kârı hesabı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KTOPL` | [`T004`](#t004) | KTOPL eşit |
 
 ## T030F
 
@@ -3684,6 +3889,12 @@ Hesap belirleme kuralları
 | `XBKLA` | CHAR | 1 | Hesap belirleme değerleme sınıfına bağlı (X) |
 | `XDIKO` | CHAR | 1 | Borç ve alacak hesapları ayrı (X) |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KTOPL` | [`T004`](#t004) | KTOPL eşit |
+
 ## T030S
 
 Vergi hesabı değişiklikleri
@@ -3702,6 +3913,12 @@ Vergi hesabı değişiklikleri
 | `CURTP` | CHAR | 2 | Değerleme alanı |
 | `KSOLL` | CHAR | 10 | Kur zararı hesabı |
 | `KHABN` | CHAR | 10 | Kur kârı hesabı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KTOPL` | [`T004`](#t004) | KTOPL eşit |
 
 ## T053
 
@@ -3801,6 +4018,12 @@ Stopaj vergi türleri (klasik)
 | `LAND1` | CHAR | 3 | Ülke anahtarı |
 | `QSREC` | CHAR | 2 | Alıcı türü |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
+
 ## T059B
 
 Stopaj vergi türü adları (klasik)
@@ -3818,6 +4041,13 @@ Stopaj vergi türü adları (klasik)
 | `LAND1` | CHAR | 3 | Ülke anahtarı |
 | `QSREC` | CHAR | 2 | Alıcı türü |
 | `RCTXT` | CHAR | 30 | Stopaj türünün adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LAND1, QSREC` | [`T059A`](#t059a) | İki alan da eşit |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## T059Q
 
@@ -3844,6 +4074,13 @@ Stopaj kodları (klasik)
 | `BLAND` | CHAR | 3 | Bölge / il kodu |
 | `FPRCD` | CHAR | 3 | İl vergi kodu |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LAND1, BLAND` | [`T005S`](15-genel.md#t005s) | İki alan da eşit |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
+
 ## T059K
 
 Genişletilmiş stopaj: hesap özellikleri
@@ -3859,6 +4096,12 @@ Genişletilmiş stopaj: hesap özellikleri
 | `WITHT` | CHAR | 2 | Stopaj türü |
 | `KTOSL` | CHAR | 3 | Hesap belirleme işlem anahtarı |
 | `WT_USE` | CHAR | 1 | Satırın kullanım amacı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## T059D
 
@@ -3876,6 +4119,13 @@ Stopaj muafiyet nedenleri
 | `WITHT` | CHAR | 2 | Stopaj türü |
 | `QSREC` | CHAR | 2 | Alıcı türü |
 | `RCTXT` | CHAR | 30 | Stopaj türünün adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LAND1, WITHT, QSREC` | [`T059C`](#t059c) | Üç alan da eşit |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## T059F
 
@@ -3900,6 +4150,12 @@ Stopaj hesaplama formülleri
 | `QMBAB` | CURR | 13,2 | Matrahtan düşülen tutar |
 | `QMBAR` | CURR | 13,2 | Düşülen tutarın azaltılmış hali |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
+
 ## T059C
 
 Genişletilmiş stopaj: satıcı kategorisi
@@ -3915,6 +4171,12 @@ Genişletilmiş stopaj: satıcı kategorisi
 | `WITHT` | CHAR | 2 | Stopaj türü |
 | `QSREC` | CHAR | 2 | Alıcı türü |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
+
 ## T059O
 
 Stopaj resmi anahtarları
@@ -3929,6 +4191,12 @@ Stopaj resmi anahtarları
 | `LAND1` | CHAR | 3 | Ülke anahtarı |
 | `WT_QSCOD` | CHAR | 4 | Resmi stopaj anahtarı |
 | `TEXT40` | CHAR | 40 | Tanım |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## GLSPC
 
@@ -4020,6 +4288,22 @@ Kâr merkezi muhasebesi kalemleri (genel yapı)
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
 | `ANLN1` | [`ANLA`](04-duran-varlik.md#anla) | ANLN1 eşit |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | İki alan da eşit |
+| `RLDNR` | [`T881`](#t881) | RLDNR eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
+| `GSBER` | [`TGSB`](#tgsb) | GSBER eşit |
+| `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `BWKEY` | [`T001K`](08-malzeme-stok.md#t001k) | BWKEY eşit |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR eşit |
+| `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR eşit |
+| `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR eşit |
+| `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN eşit |
+| `FKART` | [`TVFK`](06-satis.md#tvfk) | FKART eşit |
+| `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG eşit |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG eşit |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART eşit |
+| `VKGRP` | [`TVKGR`](06-satis.md#tvkgr) | VKGRP eşit |
+| `VKBUR` | [`TVBUR`](06-satis.md#tvbur) | VKBUR eşit |
 
 ## GLPPC
 
@@ -4109,6 +4393,17 @@ Kâr merkezi muhasebesi plan kalemleri
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
 | `ANLN1` | [`ANLA`](04-duran-varlik.md#anla) | ANLN1 eşit |
+| `RLDNR` | [`T881`](#t881) | RLDNR eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
+| `GSBER` | [`TGSB`](#tgsb) | GSBER eşit |
+| `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `BWKEY` | [`T001K`](08-malzeme-stok.md#t001k) | BWKEY eşit |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR eşit |
+| `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR eşit |
+| `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG eşit |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG eşit |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART eşit |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-idoc.md#tbdls) | LOGSYS eşit |
 
 ## GLT1
 
@@ -4160,6 +4455,8 @@ Yerel defter dönem toplamları (özel amaçlı defter)
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](#t001) | BUKRS eşit |
+| `RLDNR` | [`T881`](#t881) | RLDNR eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
 
 ## GLT2
 
@@ -4207,6 +4504,12 @@ Konsolidasyon hazırlık defteri toplamları
 | `ASLVT` | QUAN | 15,3 | Devreden ek miktar |
 | `ASL01` | QUAN | 15,3 | Dönem 1 ek miktar |
 | `AUNIT` | UNIT | 3 | Ek miktarın birimi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `RLDNR` | [`T881`](#t881) | RLDNR eşit |
 
 ## GLS1
 
@@ -4272,6 +4575,9 @@ Yerel defter fiili kalemleri (özel amaçlı defter)
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](#t001) | BUKRS eşit |
+| `RLDNR` | [`T881`](#t881) | RLDNR eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-idoc.md#tbdls) | LOGSYS eşit |
 
 ## GLP0
 
@@ -4325,6 +4631,8 @@ Klasik genel muhasebe plan kalemleri
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](#t001) | BUKRS eşit |
+| `RLDNR` | [`T881`](#t881) | RLDNR eşit |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-idoc.md#tbdls) | LOGSYS eşit |
 
 ## GLP1
 
@@ -4394,6 +4702,9 @@ Yerel defter plan kalemleri (özel amaçlı defter)
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](#t001) | BUKRS eşit |
+| `RLDNR` | [`T881`](#t881) | RLDNR eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-idoc.md#tbdls) | LOGSYS eşit |
 
 ## ACEOBJ
 
@@ -4460,6 +4771,7 @@ Müşteri açık kalemlerinin iş alanı ve kâr merkezine dağıtımı
 | `BUKRS` | [`T001`](#t001) | BUKRS eşit |
 | `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR eşit |
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `GSBER` | [`TGSB`](#tgsb) | GSBER eşit |
 
 ## BFOK_A
 
@@ -4503,6 +4815,7 @@ Satıcı açık kalemlerinin iş alanı ve kâr merkezine dağıtımı
 | `BUKRS` | [`T001`](#t001) | BUKRS eşit |
 | `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR eşit |
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `GSBER` | [`TGSB`](#tgsb) | GSBER eşit |
 
 ## BFIT_A
 
@@ -4543,6 +4856,7 @@ Bilanço düzeltmesinde ana hesap kalemleri
 |---|---|---|
 | `BUKRS` | [`T001`](#t001) | BUKRS eşit |
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `GSBER` | [`TGSB`](#tgsb) | GSBER eşit |
 
 ## BWPOS
 
@@ -4610,6 +4924,13 @@ Açık kalemlerin döviz değerlemesi
 | `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR eşit |
 | `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR eşit |
 | `BUKRS` | [`T001`](#t001) | BUKRS eşit |
+| `ZBUKR` | [`T042B`](05-banka-odeme.md#t042b) | ZBUKR eşit |
+| `GSBER` | [`TGSB`](#tgsb) | GSBER eşit |
+| `BLART` | [`T003`](#t003) | BLART eşit |
+| `BSCHL` | [`TBSL`](#tbsl) | BSCHL eşit |
+| `MSCHL` | [`T040`](05-banka-odeme.md#t040) | MSCHL eşit |
+| `MANSP` | [`T040S`](05-banka-odeme.md#t040s) | MANSP eşit |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## AGKO
 
@@ -4692,6 +5013,10 @@ Müşteri senetleri dizini
 | `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR eşit |
 | `SAKNR` | [`SKB1`](#skb1) | SAKNR eşit |
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `BSCHL` | [`TBSL`](#tbsl) | BSCHL eşit |
+| `BLART` | [`T003`](#t003) | BLART eşit |
+| `GSBER` | [`TGSB`](#tgsb) | GSBER eşit |
+| `KKBER` | [`T014`](02-musteri-satici.md#t014) | KKBER eşit |
 
 ## VBSEC
 
@@ -4741,6 +5066,12 @@ Müşteri senetleri dizini
 | `BKREF` | CHAR | 20 | Banka hesabı için referans metni |
 | `ANRED` | CHAR | 15 | Hitap (Bay, Bayan, Firma) |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
+
 ## T021T
 
 Kalem listesi yerleşim adları
@@ -4759,6 +5090,12 @@ Kalem listesi yerleşim adları
 | `VARNR` | CHAR | 3 | Kalem yerleşimi |
 | `VRBEZ` | CHAR | 35 | Yerleşimin adı |
 | `LTEXT` | CHAR | 132 | Sütun başlığı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LSTCL, VARNR` | [`T021Z`](#t021z) | İki alan da eşit |
 
 ## T021Z
 

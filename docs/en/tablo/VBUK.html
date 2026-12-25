@@ -17,6 +17,7 @@
 <nav><a href="../">SAP R/3 (ECC) Table Guide</a> / <a href="../tablolar.html#m5">Sales, Shipping and Billing</a></nav>
 <h1><code>VBUK</code> table</h1>
 <p>Header status of sales, delivery and billing documents. Part of the Sales, Shipping and Billing module in the SAP R/3 (ECC) database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 2</a></p>
 <p class="not">The header statuses of sales orders, deliveries and billing documents are in one table; <code>VBELN</code> links to all three.</p>
 <p class="not">Removed in S/4HANA. The same fields are in the headers <code>VBAK</code>, <code>LIKP</code> and <code>VBRK</code>.</p>
 <p>Primary key: <code>MANDT, VBELN</code></p>
@@ -68,6 +69,8 @@
 <tr><td><code>VBELN</code></td><td><a href="LIKP.html"><code>LIKP</code></a></td><td>VBELN is equal (delivery)</td></tr>
 <tr><td><code>VBELN</code></td><td><a href="VBRK.html"><code>VBRK</code></a></td><td>VBELN is equal (billing document)</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Open%20sales%20orders">Open sales orders</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/sap-ecc-acik-satis-siparisleri.html">SAP ECC: open sales orders SQL query (VBAK, VBAP, VBUP)</a></li></ul>
 <h2>Tables that refer to this table</h2>
 <p><a href="VBAK.html"><code>VBAK</code></a>, <a href="VBUP.html"><code>VBUP</code></a>, <a href="LIKP.html"><code>LIKP</code></a>, <a href="VBRK.html"><code>VBRK</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/en/modules/06-satis.md#vbuk">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>

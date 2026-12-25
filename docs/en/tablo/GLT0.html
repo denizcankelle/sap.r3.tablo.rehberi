@@ -17,6 +17,7 @@
 <nav><a href="../">SAP R/3 (ECC) Table Guide</a> / <a href="../tablolar.html#m0">Finance and General Ledger</a></nav>
 <h1><code>GLT0</code> table</h1>
 <p>Classic general ledger: G/L account period totals (trial balance). Part of the Finance and General Ledger module in the SAP R/3 (ECC) database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 1</a></p>
 <p class="not">The totals table of the classic general ledger. In R/3 4.x and in ECC systems that have not moved to the new general ledger, the trial balance comes from here.</p>
 <p class="not">Debit (<code>S</code>) and credit (<code>H</code>) are in separate rows. The key also contains the currency (<code>RTCUR</code>); for the company code currency, add up all rows. Amounts in the credit rows are negative *.</p>
 <p class="not">In S/4HANA it is not a table but a compatibility view with the same name.</p>
@@ -62,6 +63,8 @@
 <tr><td><code>RACCT</code></td><td><a href="SKA1.html"><code>SKA1</code></a></td><td>RACCT = SKA1.SAKNR, KTOPL is taken from the company code (T001)</td></tr>
 <tr><td><code>RLDNR</code></td><td><a href="T881.html"><code>T881</code></a></td><td>RLDNR is equal</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Trial%20balance%20classic%20general%20ledger">Trial balance, classic general ledger</a></li></ul>
 <p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/en/modules/01-finans.md#glt0">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and R/3 are trademarks of SAP SE.</p>

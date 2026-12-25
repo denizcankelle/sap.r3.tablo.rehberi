@@ -278,6 +278,12 @@ Geliştirme nesneleri dizini
 | `TCODE` | CHAR | 20 | İşlem kodu |
 | `TTEXT` | CHAR | 36 | İşlem kodu adı |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `TCODE` | [`TSTC`](#tstc) | TCODE eşit |
+
 ## TBTCO
 
 Arka plan işleri (job)
@@ -824,6 +830,7 @@ Sistem mesajları
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `TCODE` | [`TSTC`](#tstc) | TCODE eşit |
+| `OBJCT` | [`TOBJ`](17-yetki-ve-idoc.md#tobj) | OBJCT eşit |
 
 ## DOKHL
 

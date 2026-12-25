@@ -227,6 +227,12 @@ Organizational assignment (infotype 0001)
 | `PLANS` | [`HRP1000`](#hrp1000) | OBJID = PLANS and OTYPE = 'S' |
 | `WERKS` | [`T500P`](#t500p) | PERSA = WERKS |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
+| `ABKRS` | [`T549A`](#t549a) | ABKRS is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER is equal |
+| `GRANT_NBR` | [`GMGR`](22-butce-fon.md#gmgr) | GRANT_NBR is equal |
 
 ## PA0002
 
@@ -419,6 +425,12 @@ Addresses (infotype 0006)
 | `COM01` | CHAR | 4 | Communication type 1 |
 | `NUM01` | CHAR | 20 | Communication number 1 |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
+
 ## PA0007
 
 Planned working time (infotype 0007)
@@ -574,6 +586,12 @@ Personnel subareas
 | `MOFID` | CHAR | 2 | Public holiday calendar |
 | `MOSID` | NUMC | 2 | Shift grouping |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+
 ## T501T
 
 Employee group names
@@ -716,6 +734,10 @@ Time sheet records (CATS)
 | `PERNR` | [`PA0001`](#pa0001) | PERNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `GRANT_NBR` | [`GMGR`](22-butce-fon.md#gmgr) | GRANT_NBR is equal |
+| `KAPID` | [`KAKO`](09-uretim.md#kako) | KAPID is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-idoc.md#tbdls) | LOGSYS is equal |
 
 ## PA0009
 
@@ -1254,6 +1276,7 @@ Absences and leave (infotype 2001)
 | Field | Table | Condition |
 |---|---|---|
 | `PERNR` | [`PA0001`](#pa0001) | PERNR is equal |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-idoc.md#tbdls) | LOGSYS is equal |
 
 ## PA2002
 
@@ -1331,6 +1354,7 @@ Attendances (infotype 2002)
 | Field | Table | Condition |
 |---|---|---|
 | `PERNR` | [`PA0001`](#pa0001) | PERNR is equal |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-idoc.md#tbdls) | LOGSYS is equal |
 
 ## PA2006
 
@@ -1437,6 +1461,7 @@ Employee remuneration info (infotype 2010)
 | Field | Table | Condition |
 |---|---|---|
 | `PERNR` | [`PA0001`](#pa0001) | PERNR is equal |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-idoc.md#tbdls) | LOGSYS is equal |
 
 ## PCL2
 
@@ -1507,6 +1532,7 @@ Payroll status (infotype 0003)
 | Field | Table | Condition |
 |---|---|---|
 | `PERNR` | [`PA0001`](#pa0001) | PERNR is equal |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 
 ## PA0004
 
@@ -1761,6 +1787,10 @@ Travel privileges (infotype 0017)
 | `PERNR` | [`PA0001`](#pa0001) | PERNR is equal |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER is equal |
+| `GRANT_NBR` | [`GMGR`](22-butce-fon.md#gmgr) | GRANT_NBR is equal |
 
 ## PA0019
 
@@ -1839,6 +1869,7 @@ Previous employers (infotype 0023)
 | Field | Table | Condition |
 |---|---|---|
 | `PERNR` | [`PA0001`](#pa0001) | PERNR is equal |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## PA0024
 
@@ -2550,6 +2581,7 @@ Shift substitutions (infotype 2003)
 | Field | Table | Condition |
 |---|---|---|
 | `PERNR` | [`PA0001`](#pa0001) | PERNR is equal |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-idoc.md#tbdls) | LOGSYS is equal |
 
 ## PA2004
 
@@ -3035,6 +3067,9 @@ Account assignment of the organizational object (infotype 1008)
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
+| `PERSA` | [`T500P`](#t500p) | PERSA is equal |
 
 ## T510
 
@@ -3319,6 +3354,12 @@ Infotype subtype names
 | `INFTY` | CHAR | 4 | Infotype |
 | `SUBTY` | CHAR | 4 | Subtype |
 | `STEXT` | CHAR | 25 | Name of the subtype |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `INFTY, SUBTY` | [`T591A`](#t591a) | Both fields are equal |
 
 ## T582S
 
@@ -4157,6 +4198,8 @@ CATS: records to be transferred to controlling
 |---|---|---|
 | `PERNR` | [`PA0001`](#pa0001) | PERNR is equal |
 | `GRANT_NBR` | [`GMGR`](22-butce-fon.md#gmgr) | GRANT_NBR is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-idoc.md#tbdls) | LOGSYS is equal |
 
 ## CATSHR
 
@@ -4241,6 +4284,8 @@ CATS: records to be transferred to time management
 |---|---|---|
 | `PERNR` | [`PA0001`](#pa0001) | PERNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-idoc.md#tbdls) | LOGSYS is equal |
 
 ## CATSPS
 
@@ -4291,6 +4336,8 @@ CATS: records to be transferred to the project system
 |---|---|---|
 | `PERNR` | [`PA0001`](#pa0001) | PERNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `KAPID` | [`KAKO`](09-uretim.md#kako) | KAPID is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
 
 ## CATSPM
 
@@ -4341,6 +4388,8 @@ CATS: records to be transferred to maintenance
 |---|---|---|
 | `PERNR` | [`PA0001`](#pa0001) | PERNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `KAPID` | [`KAKO`](09-uretim.md#kako) | KAPID is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
 
 ## CATSMM
 
@@ -4433,6 +4482,7 @@ Payroll posting to accounting: document header
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `EVTYP, RUNID` | [`PEVST`](#pevst) | EVTYP = PEVST.TYPE, RUNID is equal |
+| `BLART` | [`T003`](01-finans.md#t003) | BLART is equal |
 
 ## PPDIT
 
@@ -4502,6 +4552,12 @@ Payroll posting to accounting: document item
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
 | `DOCNUM` | [`PPDHD`](#ppdhd) | DOCNUM is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `UZAWE` | [`T042F`](05-banka-odeme.md#t042f) | UZAWE is equal |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER is equal |
+| `GRANT_NBR` | [`GMGR`](22-butce-fon.md#gmgr) | GRANT_NBR is equal |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `SEGMENT` | [`FAGL_SEGM`](01-finans.md#fagl_segm) | SEGMENT is equal |
 
 ## PPDIX
 

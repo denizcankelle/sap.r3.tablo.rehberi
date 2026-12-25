@@ -17,6 +17,7 @@
 <nav><a href="../">SAP R/3 (ECC) Tablo Rehberi</a> / <a href="../tablolar.html#m3">Duran Varlık</a></nav>
 <h1><code>ANLC</code> tablosu</h1>
 <p>Varlığın yıllık değerleri. SAP R/3 (ECC) veritabanında, Duran Varlık modülünde yer alır.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 2 hazır sorgu var</a></p>
 <p class="not">Varlığın yıl ve amortisman alanı bazında değerleridir. Güncel iktisap değeri <code>KANSW + ANSWL</code> ile bulunur; amortisman alanlarının işareti eksidir. *</p>
 <p class="not">S/4HANA&#x27;da veri <code>ACDOCA</code> tablosundadır; eski yapıyı <code>FAAV_ANLC</code> görünümü verir.</p>
 <p>Birincil anahtar: <code>MANDT, BUKRS, ANLN1, ANLN2, GJAHR, AFABE, ZUJHR, ZUCOD</code></p>
@@ -47,6 +48,8 @@
 <tr><td><code>BUKRS, ANLN1, ANLN2</code></td><td><a href="ANLA.html"><code>ANLA</code></a></td><td>Üç alan da eşit</td></tr>
 <tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS eşit</td></tr>
 </tbody></table>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Duran%20varl%C4%B1k%20listesi">Duran varlık listesi</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/sap-ecc-duran-varlik-listesi.html">SAP ECC duran varlık listesi SQL sorgusu (ANLA, ANLC)</a></li></ul>
 <p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/moduller/04-duran-varlik.md#anlc">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve R/3, SAP SE'nin markalarıdır.</p>

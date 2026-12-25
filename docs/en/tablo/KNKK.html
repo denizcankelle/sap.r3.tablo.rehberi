@@ -17,6 +17,7 @@
 <nav><a href="../">SAP R/3 (ECC) Table Guide</a> / <a href="../tablolar.html#m1">Customers, Vendors and Business Partners</a></nav>
 <h1><code>KNKK</code> table</h1>
 <p>Credit limit of the customer (classic credit management). Part of the Customers, Vendors and Business Partners module in the SAP R/3 (ECC) database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 1</a></p>
 <p class="not">The limit table of classic credit management (FI-AR-CR).</p>
 <p class="not">In S/4HANA credit management moved to SAP Credit Management; the limit is in <code>UKMBP_CMS_SGM</code>.</p>
 <p>Primary key: <code>MANDT, KUNNR, KKBER</code></p>
@@ -60,7 +61,12 @@
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>KUNNR</code></td><td><a href="KNA1.html"><code>KNA1</code></a></td><td>KUNNR is equal</td></tr>
+<tr><td><code>KKBER</code></td><td><a href="T014.html"><code>T014</code></a></td><td>KKBER is equal</td></tr>
+<tr><td><code>GRUPP</code></td><td><a href="T035.html"><code>T035</code></a></td><td>GRUPP is equal</td></tr>
+<tr><td><code>KDGRP</code></td><td><a href="T151.html"><code>T151</code></a></td><td>KDGRP is equal</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Credit%20limit%20usage">Credit limit usage</a></li></ul>
 <h2>Tables that refer to this table</h2>
 <p><a href="KNKA.html"><code>KNKA</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/en/modules/02-musteri-satici.md#knkk">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>

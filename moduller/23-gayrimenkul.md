@@ -197,6 +197,7 @@ Kiralanabilir alanlar (kiralama nesnesi)
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `BUKRS`, `SWENR` | [`VIBDBE`](#vibdbe) | Alanların hepsi eşit |
+| `SNUNR` | [`TIV01`](#tiv01) | SNUNR eşit |
 
 ## VIBDAO
 
@@ -430,6 +431,7 @@ Sözleşme koşulu: organizasyon ataması
 |---|---|---|
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
 | `INTRENO` | [`VICNCN`](#vicncn) | INTRENO eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
 
 ## VITMPY
 
@@ -587,6 +589,8 @@ Klasik gayrimenkul: işletme birimi
 | `ANLN1` | [`ANLA`](04-duran-varlik.md#anla) | ANLN1 eşit |
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
 
 ## VIOB02
 
@@ -631,6 +635,8 @@ Klasik gayrimenkul: arsa
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
 
 ## VIOB03
 
@@ -679,6 +685,8 @@ Klasik gayrimenkul: bina
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
 
 ## VIMIMV
 
@@ -738,6 +746,11 @@ Klasik gayrimenkul: kira sözleşmesi
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR eşit |
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `BUKRS, HBKID` | [`T012`](05-banka-odeme.md#t012) | İki alan da eşit |
+| `GSART` | [`TZPA`](21-hazine.md#tzpa) | GSART eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
+| `MANSP` | [`T040S`](05-banka-odeme.md#t040s) | MANSP eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
 
 ## VIMI01
 
@@ -790,6 +803,10 @@ Klasik gayrimenkul: kiralama birimi
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `SNUNR` | [`TIV01`](#tiv01) | SNUNR eşit |
+| `SBWNR` | [`VIMI11`](#vimi11) | SBWNR eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
 
 ## VIMI11
 
@@ -910,6 +927,7 @@ Yan gider hesaplaşma birimi
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
 
 ## TIV01
 

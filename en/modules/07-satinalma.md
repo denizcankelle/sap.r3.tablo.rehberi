@@ -205,6 +205,18 @@ Purchase requisition items
 | `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | Both fields are equal |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | Both fields are equal |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL is equal |
+| `EKGRP` | [`T024`](#t024) | EKGRP is equal |
+| `EKORG` | [`T024E`](#t024e) | EKORG is equal |
+| `FRGKZ` | [`T161S`](#t161s) | FRGKZ is equal |
+| `EBELN` | [`EKKO`](#ekko) | EBELN is equal |
+| `KNTTP` | [`T163K`](#t163k) | KNTTP is equal |
+| `PSTYP` | [`T163`](#t163) | PSTYP is equal |
+| `BERID` | [`MDLV`](09-uretim.md#mdlv) | BERID is equal |
+| `INFNR` | [`EINA`](#eina) | INFNR is equal |
+| `RSNUM` | [`RKPF`](08-malzeme-stok.md#rkpf) | RSNUM is equal |
 
 ## EKKO
 
@@ -320,6 +332,14 @@ Purchasing document header
 | `BSTYP, BSART` | [`T161T`](#t161t) | Both fields are equal, filtered by language |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `KNUMV` | [`KONV`](06-satis.md#konv) | KNUMV is equal |
+| `EKORG` | [`T024E`](#t024e) | EKORG is equal |
+| `EKGRP` | [`T024`](#t024) | EKGRP is equal |
+| `INCO1` | [`TINC`](06-satis.md#tinc) | INCO1 is equal |
+| `FRGKE` | [`T16FB`](#t16fb) | FRGKE is equal |
+| `ABGRU` | [`TVAG`](06-satis.md#tvag) | ABGRU is equal |
+| `EXNUM` | [`EIKP`](#eikp) | EXNUM is equal |
+| `FRGGR` | [`T16FG`](#t16fg) | FRGGR is equal |
+| `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR is equal |
 
 ## EKPO
 
@@ -572,6 +592,25 @@ Purchasing document item
 | `EBELN` | [`EKKO`](#ekko) | EBELN is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | Both fields are equal |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL is equal |
+| `ABELN` | [`AUKO`](06-satis.md#auko) | ABELN is equal |
+| `AKTNR` | [`WAKH`](06-satis.md#wakh) | AKTNR is equal |
+| `BERID` | [`MDLV`](09-uretim.md#mdlv) | BERID is equal |
+| `BONUS` | [`TVBO`](06-satis.md#tvbo) | BONUS is equal |
+| `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR is equal |
+| `CUOBJ` | [`INOB`](08-malzeme-stok.md#inob) | CUOBJ is equal |
+| `EVERS` | [`T027A`](#t027a) | EVERS is equal |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER is equal |
+| `FPLNR` | [`FPLA`](06-satis.md#fpla) | FPLNR is equal |
+| `GRANT_NBR` | [`GMGR`](22-butce-fon.md#gmgr) | GRANT_NBR is equal |
+| `INCO1` | [`TINC`](06-satis.md#tinc) | INCO1 is equal |
+| `INFNR` | [`EINA`](#eina) | INFNR is equal |
+| `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR is equal |
+| `MTART` | [`T134`](08-malzeme-stok.md#t134) | MTART is equal |
+| `SOBKZ` | [`T148`](08-malzeme-stok.md#t148) | SOBKZ is equal |
+| `ZGTYP` | [`TQ05`](10-kalite.md#tq05) | ZGTYP is equal |
 
 ## EKET
 
@@ -635,6 +674,8 @@ Purchasing schedule lines
 | Field | Table | Condition |
 |---|---|---|
 | `EBELN, EBELP` | [`EKPO`](#ekpo) | Both fields are equal |
+| `EBELN` | [`EKKO`](#ekko) | EBELN is equal |
+| `RSNUM` | [`RKPF`](08-malzeme-stok.md#rkpf) | RSNUM is equal |
 
 ## EKBE
 
@@ -721,6 +762,10 @@ Purchasing document history
 | `EBELN, EBELP` | [`EKPO`](#ekpo) | Both fields are equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `EBELN` | [`EKKO`](#ekko) | EBELN is equal |
+| `BWART` | [`T156`](08-malzeme-stok.md#t156) | BWART is equal |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR is equal |
+| `SRVPOS` | [`ESLP`](#eslp) | SRVPOS is equal |
 
 ## RBKP
 
@@ -875,6 +920,13 @@ Vendor invoice header (logistics invoice verification)
 |---|---|---|
 | `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR is equal |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `BUKRS, HBKID` | [`T012`](05-banka-odeme.md#t012) | Both fields are equal |
+| `BLART` | [`T003`](01-finans.md#t003) | BLART is equal |
+| `FRGKZ` | [`T161S`](#t161s) | FRGKZ is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-idoc.md#tbdls) | LOGSYS is equal |
+| `UZAWE` | [`T042F`](05-banka-odeme.md#t042f) | UZAWE is equal |
 
 ## RSEG
 
@@ -977,6 +1029,14 @@ Vendor invoice item
 | `EBELN, EBELP` | [`EKPO`](#ekpo) | Both fields are equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `EBELN` | [`EKKO`](#ekko) | EBELN is equal |
+| `BKLAS` | [`T025`](08-malzeme-stok.md#t025) | BKLAS is equal |
+| `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `BWKEY` | [`T001K`](08-malzeme-stok.md#t001k) | BWKEY is equal |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR is equal |
+| `KNTTP` | [`T163K`](#t163k) | KNTTP is equal |
+| `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR is equal |
+| `PSTYP` | [`T163`](#t163) | PSTYP is equal |
 
 ## EBKN
 
@@ -1033,6 +1093,14 @@ Account assignment of the purchase requisition
 | Field | Table | Condition |
 |---|---|---|
 | `BANFN, BNFPO` | [`EBAN`](#eban) | Both fields are equal |
+| `AUFPL, APLZL` | [`AFVC`](09-uretim.md#afvc) | Both fields are equal |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER is equal |
+| `GRANT_NBR` | [`GMGR`](22-butce-fon.md#gmgr) | GRANT_NBR is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
 
 ## EKKN
 
@@ -1101,6 +1169,15 @@ Account assignment of the purchasing document
 | Field | Table | Condition |
 |---|---|---|
 | `EBELN, EBELP` | [`EKPO`](#ekpo) | Both fields are equal |
+| `AUFPL, APLZL` | [`AFVC`](09-uretim.md#afvc) | Both fields are equal |
+| `EBELN` | [`EKKO`](#ekko) | EBELN is equal |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER is equal |
+| `GRANT_NBR` | [`GMGR`](22-butce-fon.md#gmgr) | GRANT_NBR is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
 
 ## EKES
 
@@ -1145,6 +1222,7 @@ Vendor confirmations
 | Field | Table | Condition |
 |---|---|---|
 | `EBELN, EBELP` | [`EKPO`](#ekpo) | Both fields are equal |
+| `EBELN` | [`EKKO`](#ekko) | EBELN is equal |
 
 ## EINA
 
@@ -1197,6 +1275,7 @@ Purchasing info record (general)
 |---|---|---|
 | `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL is equal |
 
 ## EINE
 
@@ -1231,6 +1310,8 @@ Purchasing info record (purchasing organization)
 |---|---|---|
 | `INFNR` | [`EINA`](#eina) | INFNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `EKORG` | [`T024E`](#t024e) | EKORG is equal |
+| `EKGRP` | [`T024`](#t024) | EKGRP is equal |
 
 ## EORD
 
@@ -1274,6 +1355,10 @@ Source list
 | `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | Both fields are equal |
+| `EKORG` | [`T024E`](#t024e) | EKORG is equal |
+| `EBELN` | [`EKKO`](#ekko) | EBELN is equal |
+| `SOBKZ` | [`T148`](08-malzeme-stok.md#t148) | SOBKZ is equal |
 
 ## T024
 
@@ -1399,6 +1484,8 @@ Service master record
 | Field | Table | Condition |
 |---|---|---|
 | `ASNUM` | [`ASMDT`](#asmdt) | ASNUM is equal |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL is equal |
+| `BKLAS` | [`T025`](08-malzeme-stok.md#t025) | BKLAS is equal |
 
 ## ASMDT
 
@@ -1446,6 +1533,7 @@ Scheduling agreement release header
 | Field | Table | Condition |
 |---|---|---|
 | `EBELN` | [`EKKO`](#ekko) | EBELN is equal |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | Both fields are equal |
 
 ## ELBK
 
@@ -1471,6 +1559,7 @@ Vendor evaluation header
 | Field | Table | Condition |
 |---|---|---|
 | `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR is equal |
+| `EKORG` | [`T024E`](#t024e) | EKORG is equal |
 
 ## EQUK
 
@@ -1521,6 +1610,7 @@ Service package header
 | Field | Table | Condition |
 |---|---|---|
 | `EBELN` | [`EKKO`](#ekko) | EBELN is equal |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | Both fields are equal |
 
 ## A018
 
@@ -1553,6 +1643,7 @@ Condition table: purchasing info record price
 | `KNUMH` | [`KONP`](06-satis.md#konp) | KNUMH is equal |
 | `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `EKORG` | [`T024E`](#t024e) | EKORG is equal |
 
 ## EIPA
 
@@ -1582,6 +1673,7 @@ Order price history of the info record
 | `EBELN, EBELP` | [`EKPO`](#ekpo) | Both fields are equal |
 | `EBELN` | [`EKKO`](#ekko) | EBELN is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `EKORG` | [`T024E`](#t024e) | EKORG is equal |
 
 ## EKAB
 
@@ -1616,6 +1708,8 @@ Release orders against contracts
 | `EBELN` | [`EKKO`](#ekko) | EBELN is equal |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | Both fields are equal |
+| `EKORG` | [`T024E`](#t024e) | EKORG is equal |
 
 ## EKBZ
 
@@ -1682,6 +1776,9 @@ Purchasing document partners
 | `EBELN` | [`EKKO`](#ekko) | EBELN is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `PERNR` | [`PA0001`](14-insan-kaynaklari.md#pa0001) | PERNR is equal |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | Both fields are equal |
+| `EKORG` | [`T024E`](#t024e) | EKORG is equal |
+| `PARVW` | [`TPAR`](06-satis.md#tpar) | PARVW is equal |
 
 ## EKPV
 
@@ -1711,6 +1808,10 @@ Shipping data of the stock transport order
 | `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR is equal |
 | `EBELN` | [`EKKO`](#ekko) | EBELN is equal |
 | `ROUTE` | [`TVRO`](16-nakliye.md#tvro) | ROUTE is equal |
+| `VSTEL` | [`TVST`](06-satis.md#tvst) | VSTEL is equal |
+| `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG is equal |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG is equal |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART is equal |
 
 ## EKRS
 
@@ -1744,6 +1845,7 @@ Goods receipts awaiting evaluated receipt settlement (ERS)
 | `EBELN` | [`EKKO`](#ekko) | EBELN is equal |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | Both fields are equal |
 
 ## ELBM
 
@@ -1773,6 +1875,7 @@ Vendor evaluation: main criterion data
 | `INFNR` | [`EINA`](#eina) | INFNR is equal |
 | `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `EKORG` | [`T024E`](#t024e) | EKORG is equal |
 
 ## ELBP
 
@@ -1797,6 +1900,7 @@ Vendor evaluation: subcriterion scores
 | Field | Table | Condition |
 |---|---|---|
 | `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR is equal |
+| `EKORG` | [`T024E`](#t024e) | EKORG is equal |
 
 ## EQUP
 
@@ -1848,6 +1952,7 @@ Account assignment of the service package
 | `PACKNO` | [`ESLL`](#esll) | PACKNO is equal |
 | `PACKNO` | [`ESLH`](#eslh) | PACKNO is equal |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
 
 ## ESLL
 
@@ -1874,6 +1979,7 @@ Service lines
 | Field | Table | Condition |
 |---|---|---|
 | `PACKNO` | [`ESLH`](#eslh) | PACKNO is equal |
+| `SRVPOS` | [`ESLP`](#eslp) | SRVPOS is equal |
 
 ## ESSR
 
@@ -1989,6 +2095,17 @@ Vendor invoice account assignment
 | `BELNR, GJAHR, BUZEI` | [`RSEG`](#rseg) | All three fields are equal |
 | `BELNR, GJAHR` | [`RBKP`](#rbkp) | Both fields are equal |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
+| `AUFPL, APLZL` | [`AFVC`](09-uretim.md#afvc) | Both fields are equal |
+| `BUKRS, ANLN1, ANLN2` | [`ANLA`](04-duran-varlik.md#anla) | All three fields are equal |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
+| `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `FIKRS` | [`FM01`](22-butce-fon.md#fm01) | FIKRS is equal |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER is equal |
+| `GRANT_NBR` | [`GMGR`](22-butce-fon.md#gmgr) | GRANT_NBR is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 
 ## RBKP_BLOCKED
 
@@ -2017,6 +2134,7 @@ Vendor invoices blocked for payment
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR is equal |
+| `EKGRP` | [`T024`](#t024) | EKGRP is equal |
 
 ## RBMA
 
@@ -2046,6 +2164,8 @@ Material items of the vendor invoice
 | Field | Table | Condition |
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `BWKEY` | [`T001K`](08-malzeme-stok.md#t001k) | BWKEY is equal |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR is equal |
 
 ## RBTX
 
@@ -2102,6 +2222,7 @@ Consignment withdrawals to be paid
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `SOBKZ` | [`T148`](08-malzeme-stok.md#t148) | SOBKZ is equal |
 
 ## T024W
 
@@ -2122,6 +2243,7 @@ Purchasing organizations of the plant
 | Field | Table | Condition |
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `EKORG` | [`T024E`](#t024e) | EKORG is equal |
 
 ## T161S
 
@@ -2178,6 +2300,12 @@ Account assignment categories
 | `REPOS` | CHAR | 1 | Invoice is expected (X) |
 | `KOMOK` | CHAR | 3 | Account modifier (general modifier) |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SOBKZ` | [`T148`](08-malzeme-stok.md#t148) | SOBKZ is equal |
+
 ## T16FB
 
 Purchasing release indicators
@@ -2207,6 +2335,12 @@ Purchasing release codes
 | `FRGGR` | CHAR | 2 | Release group |
 | `FRGCO` | CHAR | 2 | Release code |
 | `FRGWF` | CHAR | 1 | Workflow indicator |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `FRGGR` | [`T16FG`](#t16fg) | FRGGR is equal |
 
 ## T16FG
 
@@ -2416,6 +2550,8 @@ Condition record: info record (plant-specific)
 | `KNUMH` | [`KONP`](06-satis.md#konp) | KNUMH is equal |
 | `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `EKORG` | [`T024E`](#t024e) | EKORG is equal |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 
 ## EIKP
 
@@ -2457,6 +2593,12 @@ Foreign trade data item
 | `EXPRF` | CHAR | 8 | Export or import procedure |
 | `VERLD` | CHAR | 3 | Country of dispatch |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `EXNUM` | [`EIKP`](#eikp) | EXNUM is equal |
+
 ## EKAN
 
 Vendor address in the purchasing document
@@ -2483,6 +2625,7 @@ Vendor address in the purchasing document
 | Field | Table | Condition |
 |---|---|---|
 | `EBELN` | [`EKKO`](#ekko) | EBELN is equal |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## EKBEH
 
@@ -2520,6 +2663,8 @@ Aggregated records of the purchase order history
 | `EBELN` | [`EKKO`](#ekko) | EBELN is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | Both fields are equal |
+| `BWART` | [`T156`](08-malzeme-stok.md#t156) | BWART is equal |
 
 ## EKBZH
 
@@ -2557,6 +2702,7 @@ Aggregated records of the delivery cost history
 |---|---|---|
 | `EBELN` | [`EKKO`](#ekko) | EBELN is equal |
 | `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR is equal |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | Both fields are equal |
 
 ## EKEH
 
@@ -2586,6 +2732,7 @@ Document of scheduling agreement releases
 | Field | Table | Condition |
 |---|---|---|
 | `EBELN` | [`EKKO`](#ekko) | EBELN is equal |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | Both fields are equal |
 
 ## EKETH
 
@@ -2616,6 +2763,7 @@ History of scheduling agreement schedule lines
 |---|---|---|
 | `EBELN` | [`EKKO`](#ekko) | EBELN is equal |
 | `BANFN` | [`EBAN`](#eban) | BANFN is equal |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | Both fields are equal |
 
 ## EREV
 
@@ -2689,6 +2837,7 @@ Contract-related service limits
 | Field | Table | Condition |
 |---|---|---|
 | `EBELN` | [`EKKO`](#ekko) | EBELN is equal |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | Both fields are equal |
 
 ## ESUH
 
@@ -2730,6 +2879,7 @@ Purchase orders selected in invoice verification
 |---|---|---|
 | `BELNR, GJAHR` | [`RBKP`](#rbkp) | All fields are equal |
 | `EBELN, EBELP` | [`EKPO`](#ekpo) | All fields are equal |
+| `EBELN` | [`EKKO`](#ekko) | EBELN is equal |
 
 ## RBWT
 
@@ -2798,6 +2948,12 @@ Mapping of internal and external confirmation categories
 | `IBTYP` | CHAR | 1 | Internal confirmation category |
 | `EBTYP` | CHAR | 2 | Confirmation category (AB: Order confirmation, LA: Inbound delivery) |
 | `LFART` | CHAR | 4 | Delivery type |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LFART` | [`TVLK`](06-satis.md#tvlk) | LFART is equal |
 
 ## T166C
 
@@ -2869,6 +3025,7 @@ Item texts in the purchasing output
 | Field | Table | Condition |
 |---|---|---|
 | `BSTYP, BSART` | [`T161`](#t161) | All fields are equal |
+| `PSTYP` | [`T163`](#t163) | PSTYP is equal |
 
 ## T166T
 
@@ -2913,6 +3070,12 @@ Purchasing value keys
 | `UEBTK` | CHAR | 1 | Unlimited overdelivery (X) |
 | `EVERS` | CHAR | 2 | Shipping instruction code |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `EVERS` | [`T027A`](#t027a) | EVERS is equal |
+
 ## EKUB
 
 Index: stock transfer orders of the material
@@ -2935,6 +3098,7 @@ Index: stock transfer orders of the material
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `EBELN` | [`EKKO`](#ekko) | EBELN is equal |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | Both fields are equal |
 
 ## EKBO
 
@@ -2970,6 +3134,7 @@ Index: subsequent rebate settlement documents
 | `EBELN` | [`EKKO`](#ekko) | EBELN is equal |
 | `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | Both fields are equal |
 
 ## EBUB
 
@@ -3028,6 +3193,8 @@ Material provided in subcontracting goods receipts
 | `EBELN` | [`EKKO`](#ekko) | EBELN is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | Both fields are equal |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | Both fields are equal |
 
 ## EKDF
 
@@ -3064,6 +3231,8 @@ Document flow of logistics differential invoices
 | Field | Table | Condition |
 |---|---|---|
 | `EBELN` | [`EKKO`](#ekko) | EBELN is equal |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | Both fields are equal |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-idoc.md#tbdls) | LOGSYS is equal |
 
 ## EKEKH
 
@@ -3099,6 +3268,7 @@ Scheduling agreement release header archive
 | Field | Table | Condition |
 |---|---|---|
 | `EBELN` | [`EKKO`](#ekko) | EBELN is equal |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | Both fields are equal |
 
 ## EKEHH
 
@@ -3131,6 +3301,7 @@ Scheduling agreement release line archive
 | Field | Table | Condition |
 |---|---|---|
 | `EBELN` | [`EKKO`](#ekko) | EBELN is equal |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | Both fields are equal |
 
 ## EKRSDC
 
@@ -3165,6 +3336,7 @@ Evaluated receipt settlement (ERS) for delivery costs
 | `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR is equal |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | Both fields are equal |
 
 ## ESLA
 
@@ -3193,6 +3365,13 @@ Service type editions
 | `ASTYP` | CHAR | 4 | Service category |
 | `MATKL` | CHAR | 9 | Material group |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BKLAS` | [`T025`](08-malzeme-stok.md#t025) | BKLAS is equal |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL is equal |
+
 ## ESLB
 
 Standard service type header
@@ -3208,6 +3387,12 @@ Standard service type header
 | `LBNUM` | CHAR | 3 | Service type key |
 | `AUSGB` | NUMC | 4 | Service type edition |
 | `LBKTX` | CHAR | 40 | Short text |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LBNUM, AUSGB` | [`ESLA`](#esla) | Both fields are equal |
 
 ## ESLP
 
@@ -3281,6 +3466,12 @@ Unplanned limits in the service order
 | `ACTVALUE` | CURR | 13,2 | Total value of unplanned services entered |
 | `KTEXT1` | CHAR | 40 | Short text |
 | `SUB_PACKNO` | NUMC | 10 | Number of the subpackage |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SRVPOS` | [`ESLP`](#eslp) | SRVPOS is equal |
 
 ## ESUS
 
@@ -3356,6 +3547,12 @@ Volume rebate settlement runs
 | `ATYPE` | CHAR | 1 | Settlement type |
 | `BLDATE` | DATS | 8 | Document date |
 | `WAERS` | CUKY | 5 | Currency |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KNUMA` | [`KONA`](06-satis.md#kona) | KNUMA is equal |
 
 ## T024Z
 
@@ -3438,6 +3635,12 @@ Purchase requisition release point assignments
 | `FRGA7` | CHAR | 1 | Release code 7 required indicator |
 | `FRGA8` | CHAR | 1 | Release code 8 required indicator |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `FRGAB` | [`T161E`](#t161e) | FRGAB is equal |
+
 ## T161G
 
 Purchase requisition release prerequisites
@@ -3462,6 +3665,12 @@ Purchase requisition release prerequisites
 | `FRGA8` | CHAR | 1 | Release code 8 required indicator |
 | `FRGKZ` | CHAR | 1 | Release indicator |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `FRGKZ` | [`T161S`](#t161s) | FRGKZ is equal |
+
 ## T161U
 
 Release indicator names
@@ -3478,6 +3687,12 @@ Release indicator names
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `FRGKZ` | CHAR | 1 | Release indicator |
 | `FKZTX` | CHAR | 30 | Name of the release indicator |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `FRGKZ` | [`T161S`](#t161s) | FRGKZ is equal |
 
 ## T161W
 
@@ -3590,6 +3805,7 @@ Invoice verification parameters
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `KURST` | [`TCURV`](15-genel.md#tcurv) | KURST is equal |
 
 ## T169V
 
@@ -3639,6 +3855,7 @@ Invoice verification tolerance names
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `BUKRS, TOLSL` | [`T169G`](#t169g) | Both fields are equal |
 
 ## T16FH
 
@@ -3654,6 +3871,12 @@ Purchasing release group names
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `FRGGR` | CHAR | 2 | Release group |
 | `FRGGT` | CHAR | 20 | Name of the release group |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `FRGGR` | [`T16FG`](#t16fg) | FRGGR is equal |
 
 ## T16FK
 
@@ -3678,6 +3901,12 @@ Release statuses of the release strategy
 | `FRGA8` | CHAR | 1 | Release code 8 required indicator |
 | `FRGKX` | CHAR | 1 | Release indicator |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `FRGGR` | [`T16FG`](#t16fg) | FRGGR is equal |
+
 ## T16FV
 
 Release prerequisites
@@ -3701,6 +3930,12 @@ Release prerequisites
 | `FRGA7` | CHAR | 1 | Release code 7 required indicator |
 | `FRGA8` | CHAR | 1 | Release code 8 required indicator |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `FRGGR` | [`T16FG`](#t16fg) | FRGGR is equal |
+
 ## T16FM
 
 Release indicator names (purchase order)
@@ -3715,6 +3950,12 @@ Release indicator names (purchase order)
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `FRGKE` | CHAR | 1 | Release indicator |
 | `FRGET` | CHAR | 30 | Name of the release indicator |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `FRGKE` | [`T16FB`](#t16fb) | FRGKE is equal |
 
 ## T16FW
 
@@ -3738,6 +3979,7 @@ Assignment of the release code to a workflow role
 | Field | Table | Condition |
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `FRGGR` | [`T16FG`](#t16fg) | FRGGR is equal |
 
 ## T166A
 
@@ -3778,6 +4020,12 @@ Codes for compliance with shipping instructions
 | `EVXOK` | CHAR | 1 | Default value (X) |
 | `EVTXT` | CHAR | 70 | Key of the compliance text |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `EVERS` | [`T027A`](#t027a) | EVERS is equal |
+
 ## T027D
 
 Names of compliance with shipping instructions
@@ -3795,6 +4043,12 @@ Names of compliance with shipping instructions
 | `EVERS` | CHAR | 2 | Shipping instruction code |
 | `EVERE` | CHAR | 2 | Code for compliance with shipping instructions |
 | `EVETX` | CHAR | 30 | Description of the compliance code |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `EVERS, EVERE` | [`T027C`](#t027c) | Both fields are equal |
 
 ## T069
 

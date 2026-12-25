@@ -1,0 +1,13 @@
+[
+["sap-ecc-acik-satinalma-siparisleri", "SAP ECC açık satınalma siparişleri sorgusu (EKKO, EKPO, EKET)", "SAP ECC: open purchase orders query (EKKO, EKPO, EKET)", ["EKKO", "EKPO", "EKET", "LFA1"]],
+["sap-ecc-acik-satis-siparisleri", "SAP ECC açık satış siparişleri SQL sorgusu (VBAK, VBAP, VBUP)", "SAP ECC: open sales orders SQL query (VBAK, VBAP, VBUP)", ["KNA1", "T000", "LIPS", "VBEP", "VBAK", "VBUK", "VBAP", "VBUP"]],
+["sap-ecc-aylik-satis", "SAP ECC aylık satış SQL sorgusu (VBRK, VBRP)", "SAP ECC: monthly sales SQL query (VBRK, VBRP)", ["T000", "VBRK", "VBRP", "T001"]],
+["sap-ecc-duran-varlik-listesi", "SAP ECC duran varlık listesi SQL sorgusu (ANLA, ANLC)", "SAP ECC: fixed asset list SQL query (ANLA, ANLC)", ["ANLA", "T001", "ANKT", "ANLZ", "T000", "ANLC"]],
+["sap-ecc-mal-girisi-fatura-farki", "SAP ECC mal girişi ve fatura farkı sorgusu (EKBE)", "SAP ECC: goods receipt and invoice difference query (EKBE)", ["EKKO", "EKPO", "LFA1", "T000", "EKBE"]],
+["sap-ecc-malzeme-hareketleri", "SAP ECC malzeme hareketleri SQL sorgusu (MKPF, MSEG)", "SAP ECC: material movements SQL query (MKPF, MSEG)", ["MKPF", "MSEG", "MAKT", "T000"]],
+["sap-ecc-malzeme-stoku", "SAP ECC'de malzeme stoku hangi tabloda? (MARD)", "SAP ECC: which table holds material stock? (MARD)", ["MARD", "MAKT"]],
+["sap-ecc-masraf-yeri-giderleri", "SAP ECC masraf yeri giderleri SQL sorgusu (COSP, COSS)", "SAP ECC: cost center expenses SQL query (COSP, COSS)", ["TKA01", "CSKT", "CSKU", "T000", "CSKS", "COSP", "COSS"]],
+["sap-ecc-mizan", "SAP ECC mizan SQL sorgusu (FAGLFLEXT)", "SAP ECC: trial balance SQL query (FAGLFLEXT)", ["T001", "SKAT", "T000", "FAGLFLEXT"]],
+["sap-ecc-musteri-acik-kalemler", "SAP ECC müşteri açık kalemleri sorgusu (BSID)", "SAP ECC: customer open items query (BSID)", ["BSID", "KNA1"]],
+["sap-ecc-stok-degeri", "SAP ECC stok değeri SQL sorgusu (MBEW)", "SAP ECC: stock value SQL query (MBEW)", ["MBEW", "T001K", "T001", "MARA", "MAKT", "T000"]]
+]

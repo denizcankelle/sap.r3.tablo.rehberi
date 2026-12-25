@@ -17,6 +17,7 @@
 <nav><a href="../">SAP R/3 (ECC) Table Guide</a> / <a href="../tablolar.html#m5">Sales, Shipping and Billing</a></nav>
 <h1><code>T685T</code> table</h1>
 <p>Condition type names. Part of the Sales, Shipping and Billing module in the SAP R/3 (ECC) database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 1</a></p>
 <p>Primary key: <code>MANDT, SPRAS, KVEWE, KAPPL, KSCHL</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -27,6 +28,12 @@
 <tr><td><code>KSCHL</code></td><td>Condition type</td><td>CHAR (4)</td></tr>
 <tr><td><code>VTEXT</code></td><td>Description</td><td>CHAR (20)</td></tr>
 </tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>KVEWE, KAPPL, KSCHL</code></td><td><a href="T685.html"><code>T685</code></a></td><td>All three fields are equal</td></tr>
+</tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Unsent%20outputs">Unsent outputs</a></li></ul>
 <h2>Tables that refer to this table</h2>
 <p><a href="T685.html"><code>T685</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/en/modules/06-satis.md#t685t">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>

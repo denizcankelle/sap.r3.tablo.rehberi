@@ -82,6 +82,8 @@ Consolidation totals
 |---|---|---|
 | `RDIMEN, RBUNIT` | [`TF160`](#tf160) | RDIMEN = TF160.DIMEN, RBUNIT = TF160.BUNIT |
 | `RITCLG, RITEM` | [`TF100`](#tf100) | RITCLG = TF100.ITCLG, RITEM = TF100.ITEM |
+| `RLDNR` | [`T881`](01-finans.md#t881) | RLDNR is equal |
+| `SITYP` | [`TF110`](#tf110) | SITYP is equal |
 
 ## ECMCA
 
@@ -156,6 +158,9 @@ Consolidation entries (document line items)
 |---|---|---|
 | `RDIMEN, RBUNIT` | [`TF160`](#tf160) | RDIMEN = TF160.DIMEN, RBUNIT = TF160.BUNIT |
 | `RITCLG, RITEM` | [`TF100`](#tf100) | RITCLG = TF100.ITCLG, RITEM = TF100.ITEM |
+| `RLDNR` | [`T881`](01-finans.md#t881) | RLDNR is equal |
+| `SITYP` | [`TF110`](#tf110) | SITYP is equal |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-idoc.md#tbdls) | LOGSYS is equal |
 
 ## TF100
 
@@ -180,6 +185,12 @@ Consolidation financial statement items
 | `APPNIIND` | CHAR | 1 | Appropriation item (X) |
 | `CIIND` | CHAR | 1 | Net balance is carried forward (X) |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ITCLG` | [`TF120`](#tf120) | ITCLG is equal |
+
 ## TF101
 
 Financial statement item names
@@ -203,6 +214,7 @@ Financial statement item names
 | Field | Table | Condition |
 |---|---|---|
 | `ITEM` | [`TF100`](#tf100) | ITEM is equal |
+| `ITCLG` | [`TF120`](#tf120) | ITCLG is equal |
 
 ## TF103
 
@@ -222,6 +234,13 @@ Breakdown categories
 | `BUPTRSPEC` | CHAR | 1 | Partner unit entry rule |
 | `TCURRSPEC` | CHAR | 1 | Transaction currency entry rule |
 | `YRACQSPEC` | CHAR | 1 | Acquisition year entry rule |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ITCLG` | [`TF120`](#tf120) | ITCLG is equal |
+| `SITYP` | [`TF110`](#tf110) | SITYP is equal |
 
 ## TF110
 
@@ -260,6 +279,12 @@ Subitems
 | `UPACQ` | CHAR | 10 | Subitem for acquisitions |
 | `UPMER` | CHAR | 10 | Subitem for mergers |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SITYP` | [`TF110`](#tf110) | SITYP is equal |
+
 ## TF116
 
 Subitem names
@@ -276,6 +301,12 @@ Subitem names
 | `SITEM` | CHAR | 10 | Subitem |
 | `TXTSH` | CHAR | 15 | Short name |
 | `TXTMI` | CHAR | 30 | Medium-length name |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SITYP, SITEM` | [`TF115`](#tf115) | Both fields are equal |
 
 ## TF120
 
@@ -307,6 +338,12 @@ Consolidation chart of accounts names
 | `LANGU` | LANG | 1 | Language key (Turkish: T) |
 | `ITCLG` | CHAR | 2 | Consolidation chart of accounts |
 | `TXT` | CHAR | 30 | Description |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ITCLG` | [`TF120`](#tf120) | ITCLG is equal |
 
 ## TF150
 
@@ -344,6 +381,12 @@ Consolidation dimension names
 | `USRBU` | CHAR | 25 | Name given to the consolidation unit |
 | `USRCG` | CHAR | 25 | Name given to the consolidation group |
 | `USRHY` | CHAR | 25 | Name given to the hierarchy |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `DIMEN` | [`TF150`](#tf150) | DIMEN is equal |
 
 ## TF160
 
@@ -444,6 +487,12 @@ Consolidation group names
 | `TXTSH` | CHAR | 15 | Short name |
 | `TXTMI` | CHAR | 30 | Medium-length name |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `DIMEN, CONGR` | [`TF180`](#tf180) | Both fields are equal |
+
 ## TF189
 
 Assignment of units to the consolidation group
@@ -509,3 +558,9 @@ Consolidation version names
 | `LANGU` | LANG | 1 | Language key (Turkish: T) |
 | `RVERS` | CHAR | 3 | Version (001: Actual) |
 | `TXT` | CHAR | 30 | Description |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `RVERS` | [`TF200`](#tf200) | RVERS is equal |

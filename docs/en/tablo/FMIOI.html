@@ -17,6 +17,7 @@
 <nav><a href="../">SAP R/3 (ECC) Table Guide</a> / <a href="../tablolar.html#m21">Budget and Funds Management</a></nav>
 <h1><code>FMIOI</code> table</h1>
 <p>Funds management: commitment items (requisition, order, earmarked funds). Part of the Budget and Funds Management module in the SAP R/3 (ECC) database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 1</a></p>
 <p class="not">Holds the budget items of purchase requisitions, purchase orders and earmarked funds. When a document is reduced, offsetting rows are added; add up the amounts to get the open commitment.</p>
 <p>Primary key: <code>MANDT, REFBN, REFBT, RFORG, RFPOS, RFKNT, RFETE, RCOND, RFTYP, RFSYS, BTART, RLDNR, GJAHR, STUNR</code></p>
 <h2>Fields</h2>
@@ -94,7 +95,11 @@
 <tr><td><code>FIKRS, FIPEX</code></td><td><a href="FMCI.html"><code>FMCI</code></a></td><td>All fields are equal</td></tr>
 <tr><td><code>REFBN</code></td><td><a href="EKKO.html"><code>EKKO</code></a></td><td>REFBN = EKKO.EBELN (for purchase order commitments)</td></tr>
 <tr><td><code>LIFNR</code></td><td><a href="LFA1.html"><code>LFA1</code></a></td><td>LIFNR is equal</td></tr>
+<tr><td><code>RLDNR</code></td><td><a href="T881.html"><code>T881</code></a></td><td>RLDNR is equal</td></tr>
+<tr><td><code>VRGNG</code></td><td><a href="TJ01.html"><code>TJ01</code></a></td><td>VRGNG is equal</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Budget%20consumption">Budget consumption</a></li></ul>
 <p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/en/modules/22-butce-fon.md#fmioi">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and R/3 are trademarks of SAP SE.</p>

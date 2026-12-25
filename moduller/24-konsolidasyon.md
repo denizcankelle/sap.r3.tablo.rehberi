@@ -82,6 +82,8 @@ Konsolidasyon toplamları
 |---|---|---|
 | `RDIMEN`, `RBUNIT` | [`TF160`](#tf160) | RDIMEN = TF160.DIMEN, RBUNIT = TF160.BUNIT |
 | `RITCLG`, `RITEM` | [`TF100`](#tf100) | RITCLG = TF100.ITCLG, RITEM = TF100.ITEM |
+| `RLDNR` | [`T881`](01-finans.md#t881) | RLDNR eşit |
+| `SITYP` | [`TF110`](#tf110) | SITYP eşit |
 
 ## ECMCA
 
@@ -156,6 +158,9 @@ Konsolidasyon kayıtları (belge kalemleri)
 |---|---|---|
 | `RDIMEN`, `RBUNIT` | [`TF160`](#tf160) | RDIMEN = TF160.DIMEN, RBUNIT = TF160.BUNIT |
 | `RITCLG`, `RITEM` | [`TF100`](#tf100) | RITCLG = TF100.ITCLG, RITEM = TF100.ITEM |
+| `RLDNR` | [`T881`](01-finans.md#t881) | RLDNR eşit |
+| `SITYP` | [`TF110`](#tf110) | SITYP eşit |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-idoc.md#tbdls) | LOGSYS eşit |
 
 ## TF100
 
@@ -180,6 +185,12 @@ Konsolidasyon mali tablo kalemleri
 | `APPNIIND` | CHAR | 1 | Kâr dağıtım kalemi (X) |
 | `CIIND` | CHAR | 1 | Net bakiye devredilir (X) |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ITCLG` | [`TF120`](#tf120) | ITCLG eşit |
+
 ## TF101
 
 Mali tablo kalemi adları
@@ -203,6 +214,7 @@ Mali tablo kalemi adları
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `ITEM` | [`TF100`](#tf100) | ITEM eşit |
+| `ITCLG` | [`TF120`](#tf120) | ITCLG eşit |
 
 ## TF103
 
@@ -222,6 +234,13 @@ Kırılım kategorileri
 | `BUPTRSPEC` | CHAR | 1 | Karşı birim girişi kuralı |
 | `TCURRSPEC` | CHAR | 1 | İşlem para birimi girişi kuralı |
 | `YRACQSPEC` | CHAR | 1 | Edinme yılı girişi kuralı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ITCLG` | [`TF120`](#tf120) | ITCLG eşit |
+| `SITYP` | [`TF110`](#tf110) | SITYP eşit |
 
 ## TF110
 
@@ -260,6 +279,12 @@ Alt kalemler
 | `UPACQ` | CHAR | 10 | Edinmeler için alt kalem |
 | `UPMER` | CHAR | 10 | Birleşmeler için alt kalem |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SITYP` | [`TF110`](#tf110) | SITYP eşit |
+
 ## TF116
 
 Alt kalem adları
@@ -276,6 +301,12 @@ Alt kalem adları
 | `SITEM` | CHAR | 10 | Alt kalem |
 | `TXTSH` | CHAR | 15 | Kısa ad |
 | `TXTMI` | CHAR | 30 | Orta uzunlukta ad |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SITYP, SITEM` | [`TF115`](#tf115) | İki alan da eşit |
 
 ## TF120
 
@@ -307,6 +338,12 @@ Konsolidasyon hesap planı adları
 | `LANGU` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `ITCLG` | CHAR | 2 | Konsolidasyon hesap planı |
 | `TXT` | CHAR | 30 | Tanım |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ITCLG` | [`TF120`](#tf120) | ITCLG eşit |
 
 ## TF150
 
@@ -344,6 +381,12 @@ Konsolidasyon boyutu adları
 | `USRBU` | CHAR | 25 | Konsolidasyon birimine verilen ad |
 | `USRCG` | CHAR | 25 | Konsolidasyon grubuna verilen ad |
 | `USRHY` | CHAR | 25 | Hiyerarşiye verilen ad |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `DIMEN` | [`TF150`](#tf150) | DIMEN eşit |
 
 ## TF160
 
@@ -444,6 +487,12 @@ Konsolidasyon grubu adları
 | `TXTSH` | CHAR | 15 | Kısa ad |
 | `TXTMI` | CHAR | 30 | Orta uzunlukta ad |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `DIMEN, CONGR` | [`TF180`](#tf180) | İki alan da eşit |
+
 ## TF189
 
 Birimlerin konsolidasyon grubuna atanması
@@ -509,3 +558,9 @@ Konsolidasyon sürümü adları
 | `LANGU` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `RVERS` | CHAR | 3 | Sürüm (001: Fiili) |
 | `TXT` | CHAR | 30 | Tanım |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `RVERS` | [`TF200`](#tf200) | RVERS eşit |
