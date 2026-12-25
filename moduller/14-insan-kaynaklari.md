@@ -227,6 +227,12 @@ Organizasyonel tayin (bilgi tipi 0001)
 | `PLANS` | [`HRP1000`](#hrp1000) | OBJID = PLANS ve OTYPE = 'S' |
 | `WERKS` | [`T500P`](#t500p) | PERSA = WERKS |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
+| `ABKRS` | [`T549A`](#t549a) | ABKRS eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER eşit |
+| `GRANT_NBR` | [`GMGR`](22-butce-fon.md#gmgr) | GRANT_NBR eşit |
 
 ## PA0002
 
@@ -419,6 +425,12 @@ Adresler (bilgi tipi 0006)
 | `COM01` | CHAR | 4 | İletişim türü 1 |
 | `NUM01` | CHAR | 20 | İletişim numarası 1 |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
+
 ## PA0007
 
 Planlanan çalışma süresi (bilgi tipi 0007)
@@ -574,6 +586,12 @@ Personel alt alanları
 | `MOFID` | CHAR | 2 | Resmi tatil takvimi |
 | `MOSID` | NUMC | 2 | Vardiya gruplaması |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+
 ## T501T
 
 Çalışan grubu adları
@@ -716,6 +734,10 @@ Zaman çizelgesi kayıtları (CATS)
 | `PERNR` | [`PA0001`](#pa0001) | PERNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `GRANT_NBR` | [`GMGR`](22-butce-fon.md#gmgr) | GRANT_NBR eşit |
+| `KAPID` | [`KAKO`](09-uretim.md#kako) | KAPID eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-idoc.md#tbdls) | LOGSYS eşit |
 
 ## PA0009
 
@@ -1254,6 +1276,7 @@ Devamsızlıklar ve izinler (bilgi tipi 2001)
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `PERNR` | [`PA0001`](#pa0001) | PERNR eşit |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-idoc.md#tbdls) | LOGSYS eşit |
 
 ## PA2002
 
@@ -1331,6 +1354,7 @@ Devam kayıtları (bilgi tipi 2002)
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `PERNR` | [`PA0001`](#pa0001) | PERNR eşit |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-idoc.md#tbdls) | LOGSYS eşit |
 
 ## PA2006
 
@@ -1437,6 +1461,7 @@ Devam kayıtları (bilgi tipi 2002)
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `PERNR` | [`PA0001`](#pa0001) | PERNR eşit |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-idoc.md#tbdls) | LOGSYS eşit |
 
 ## PCL2
 
@@ -1507,6 +1532,7 @@ Bordro durumu (bilgi tipi 0003)
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `PERNR` | [`PA0001`](#pa0001) | PERNR eşit |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 
 ## PA0004
 
@@ -1761,6 +1787,10 @@ Seyahat hakları (bilgi tipi 0017)
 | `PERNR` | [`PA0001`](#pa0001) | PERNR eşit |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER eşit |
+| `GRANT_NBR` | [`GMGR`](22-butce-fon.md#gmgr) | GRANT_NBR eşit |
 
 ## PA0019
 
@@ -1839,6 +1869,7 @@ Tarih takibi (bilgi tipi 0019)
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `PERNR` | [`PA0001`](#pa0001) | PERNR eşit |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## PA0024
 
@@ -2550,6 +2581,7 @@ Vardiya değişikliği ve vekâlet (bilgi tipi 2003)
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `PERNR` | [`PA0001`](#pa0001) | PERNR eşit |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-idoc.md#tbdls) | LOGSYS eşit |
 
 ## PA2004
 
@@ -3035,6 +3067,9 @@ Organizasyon nesnesinin hesap tayini (bilgi tipi 1008)
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
+| `PERSA` | [`T500P`](#t500p) | PERSA eşit |
 
 ## T510
 
@@ -3319,6 +3354,12 @@ Bilgi tipi alt türlerinin adları
 | `INFTY` | CHAR | 4 | Bilgi tipi |
 | `SUBTY` | CHAR | 4 | Alt tür |
 | `STEXT` | CHAR | 25 | Alt türün adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `INFTY, SUBTY` | [`T591A`](#t591a) | İki alan da eşit |
 
 ## T582S
 
@@ -4157,6 +4198,8 @@ CATS: kontrol modülüne aktarılacak kayıtlar
 |---|---|---|
 | `PERNR` | [`PA0001`](#pa0001) | PERNR eşit |
 | `GRANT_NBR` | [`GMGR`](22-butce-fon.md#gmgr) | GRANT_NBR eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-idoc.md#tbdls) | LOGSYS eşit |
 
 ## CATSHR
 
@@ -4241,6 +4284,8 @@ CATS: zaman yönetimine aktarılacak kayıtlar
 |---|---|---|
 | `PERNR` | [`PA0001`](#pa0001) | PERNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-idoc.md#tbdls) | LOGSYS eşit |
 
 ## CATSPS
 
@@ -4291,6 +4336,8 @@ CATS: proje sistemine aktarılacak kayıtlar
 |---|---|---|
 | `PERNR` | [`PA0001`](#pa0001) | PERNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `KAPID` | [`KAKO`](09-uretim.md#kako) | KAPID eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
 
 ## CATSPM
 
@@ -4341,6 +4388,8 @@ CATS: bakıma aktarılacak kayıtlar
 |---|---|---|
 | `PERNR` | [`PA0001`](#pa0001) | PERNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `KAPID` | [`KAKO`](09-uretim.md#kako) | KAPID eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
 
 ## CATSMM
 
@@ -4433,6 +4482,7 @@ Bordro muhasebe aktarımı: belge başlığı
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `EVTYP`, `RUNID` | [`PEVST`](#pevst) | EVTYP = PEVST.TYPE, RUNID eşit |
+| `BLART` | [`T003`](01-finans.md#t003) | BLART eşit |
 
 ## PPDIT
 
@@ -4502,6 +4552,12 @@ Bordro muhasebe aktarımı: belge kalemi
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
 | `DOCNUM` | [`PPDHD`](#ppdhd) | DOCNUM eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `UZAWE` | [`T042F`](05-banka-odeme.md#t042f) | UZAWE eşit |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER eşit |
+| `GRANT_NBR` | [`GMGR`](22-butce-fon.md#gmgr) | GRANT_NBR eşit |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `SEGMENT` | [`FAGL_SEGM`](01-finans.md#fagl_segm) | SEGMENT eşit |
 
 ## PPDIX
 

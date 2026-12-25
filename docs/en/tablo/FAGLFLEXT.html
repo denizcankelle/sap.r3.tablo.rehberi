@@ -17,6 +17,7 @@
 <nav><a href="../">SAP R/3 (ECC) Table Guide</a> / <a href="../tablolar.html#m0">Finance and General Ledger</a></nav>
 <h1><code>FAGLFLEXT</code> table</h1>
 <p>New general ledger: G/L account period totals (trial balance). Part of the Finance and General Ledger module in the SAP R/3 (ECC) database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 2</a></p>
 <p class="not">The totals table of the new general ledger; it came with ECC 5.0 and is filled only if activated. It does not exist in R/3 4.6C and 4.7.</p>
 <p class="not">There can be several ledgers: add a condition on <code>RLDNR</code>. The leading ledger is found with <code>T881.XLEADING = &#x27;X&#x27;</code>.</p>
 <p class="not">In S/4HANA it is not a table but a compatibility view with the same name.</p>
@@ -86,6 +87,16 @@
 <tr><td><code>SCNTR</code></td><td>Sender cost center</td><td>CHAR (10)</td></tr>
 <tr><td><code>TIMESTAMP</code></td><td>Time stamp of the record</td><td>DEC (15)</td></tr>
 </tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>RLDNR</code></td><td><a href="T881.html"><code>T881</code></a></td><td>RLDNR is equal</td></tr>
+<tr><td><code>PRCTR</code></td><td><a href="CEPC.html"><code>CEPC</code></a></td><td>PRCTR is equal</td></tr>
+<tr><td><code>SEGMENT</code></td><td><a href="FAGL_SEGM.html"><code>FAGL_SEGM</code></a></td><td>SEGMENT is equal</td></tr>
+<tr><td><code>KOKRS</code></td><td><a href="TKA01.html"><code>TKA01</code></a></td><td>KOKRS is equal</td></tr>
+<tr><td><code>LOGSYS</code></td><td><a href="TBDLS.html"><code>TBDLS</code></a></td><td>LOGSYS is equal</td></tr>
+</tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Trial%20balance%20new%20general%20ledger">Trial balance, new general ledger</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/sap-ecc-mizan.html">SAP ECC: trial balance SQL query (FAGLFLEXT)</a></li></ul>
 <p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/en/modules/01-finans.md#faglflext">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and R/3 are trademarks of SAP SE.</p>

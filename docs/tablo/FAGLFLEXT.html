@@ -17,6 +17,7 @@
 <nav><a href="../">SAP R/3 (ECC) Tablo Rehberi</a> / <a href="../tablolar.html#m0">Finans ve Genel Muhasebe</a></nav>
 <h1><code>FAGLFLEXT</code> tablosu</h1>
 <p>Yeni genel muhasebe: ana hesap dönem toplamları (mizan). SAP R/3 (ECC) veritabanında, Finans ve Genel Muhasebe modülünde yer alır.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 2 hazır sorgu var</a></p>
 <p class="not">Yeni genel muhasebenin toplam tablosudur; ECC 5.0 ile geldi ve yalnızca etkinleştirildiyse dolar. R/3 4.6C ve 4.7 sürümlerinde yoktur.</p>
 <p class="not">Birden çok defter olabilir: <code>RLDNR</code> koşulu koyun. Öndeki defter <code>T881.XLEADING = &#x27;X&#x27;</code> ile bulunur.</p>
 <p class="not">S/4HANA&#x27;da tablo değil, aynı adlı uyumluluk görünümüdür.</p>
@@ -86,6 +87,16 @@
 <tr><td><code>SCNTR</code></td><td>Gönderen masraf yeri</td><td>CHAR (10)</td></tr>
 <tr><td><code>TIMESTAMP</code></td><td>Kaydın zaman damgası</td><td>DEC (15)</td></tr>
 </tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>RLDNR</code></td><td><a href="T881.html"><code>T881</code></a></td><td>RLDNR eşit</td></tr>
+<tr><td><code>PRCTR</code></td><td><a href="CEPC.html"><code>CEPC</code></a></td><td>PRCTR eşit</td></tr>
+<tr><td><code>SEGMENT</code></td><td><a href="FAGL_SEGM.html"><code>FAGL_SEGM</code></a></td><td>SEGMENT eşit</td></tr>
+<tr><td><code>KOKRS</code></td><td><a href="TKA01.html"><code>TKA01</code></a></td><td>KOKRS eşit</td></tr>
+<tr><td><code>LOGSYS</code></td><td><a href="TBDLS.html"><code>TBDLS</code></a></td><td>LOGSYS eşit</td></tr>
+</tbody></table>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Mizan%20yeni%20genel%20muhasebe">Mizan, yeni genel muhasebe</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/sap-ecc-mizan.html">SAP ECC mizan SQL sorgusu (FAGLFLEXT)</a></li></ul>
 <p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/moduller/01-finans.md#faglflext">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve R/3, SAP SE'nin markalarıdır.</p>

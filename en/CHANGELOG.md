@@ -2,6 +2,12 @@
 
 [← Home](README.md) · [Türkçe](../DEGISIKLIKLER.md)
 
+## 1.4.0 (2026-12-25)
+
+- Missing relations were added: 2,149 new links (4,120 in total). They follow the check table of the key field and the main table of text tables
+- Table pages now list the ready queries and how-to questions that use the table
+- The home page links to the most used codes
+
 ## 1.3.0 (2026-12-23)
 
 - 4 new reports: profitability, inventory turnover, purchasing performance, VAT check

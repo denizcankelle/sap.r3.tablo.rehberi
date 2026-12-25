@@ -17,6 +17,7 @@
 <nav><a href="../">SAP R/3 (ECC) Tablo Rehberi</a> / <a href="../tablolar.html#m7">Malzeme ve Stok</a></nav>
 <h1><code>MKPF</code> tablosu</h1>
 <p>Malzeme belgesi başlığı. SAP R/3 (ECC) veritabanında, Malzeme ve Stok modülünde yer alır.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 4 hazır sorgu var</a></p>
 <p class="not">S/4HANA&#x27;da veri <code>MATDOC</code> tablosundadır.</p>
 <p>Birincil anahtar: <code>MANDT, MBLNR, MJAHR</code></p>
 <h2>Alanlar</h2>
@@ -51,7 +52,11 @@
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>MBLNR, MJAHR</code></td><td><a href="MSEG.html"><code>MSEG</code></a></td><td>İki alan da eşit</td></tr>
+<tr><td><code>BLART</code></td><td><a href="T003.html"><code>T003</code></a></td><td>BLART eşit</td></tr>
+<tr><td><code>EXNUM</code></td><td><a href="EIKP.html"><code>EIKP</code></a></td><td>EXNUM eşit</td></tr>
 </tbody></table>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Malzeme%20hareketleri">Malzeme hareketleri</a></li><li><a href="../?g=sorgular&amp;q=Hareketsiz%20stok">Hareketsiz stok</a></li><li><a href="../?g=sorgular&amp;q=Stok%20devir%20h%C4%B1z%C4%B1">Stok devir hızı</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/sap-ecc-malzeme-hareketleri.html">SAP ECC malzeme hareketleri SQL sorgusu (MKPF, MSEG)</a></li></ul>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="MSEG.html"><code>MSEG</code></a>, <a href="ISEG.html"><code>ISEG</code></a>, <a href="SER03.html"><code>SER03</code></a>, <a href="LTBK.html"><code>LTBK</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/moduller/08-malzeme-stok.md#mkpf">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>

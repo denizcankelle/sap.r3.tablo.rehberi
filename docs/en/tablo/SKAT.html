@@ -17,6 +17,7 @@
 <nav><a href="../">SAP R/3 (ECC) Table Guide</a> / <a href="../tablolar.html#m0">Finance and General Ledger</a></nav>
 <h1><code>SKAT</code> table</h1>
 <p>G/L account names. Part of the Finance and General Ledger module in the SAP R/3 (ECC) database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 3</a></p>
 <p>Primary key: <code>MANDT, SPRAS, KTOPL, SAKNR</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -30,7 +31,10 @@
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>KTOPL, SAKNR</code></td><td><a href="SKA1.html"><code>SKA1</code></a></td><td>Both fields are equal</td></tr>
+<tr><td><code>KTOPL</code></td><td><a href="T004.html"><code>T004</code></a></td><td>KTOPL is equal</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Trial%20balance%20classic%20general%20ledger">Trial balance, classic general ledger</a></li><li><a href="../?g=sorgular&amp;q=Trial%20balance%20new%20general%20ledger">Trial balance, new general ledger</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/sap-ecc-mizan.html">SAP ECC: trial balance SQL query (FAGLFLEXT)</a></li></ul>
 <p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/en/modules/01-finans.md#skat">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and R/3 are trademarks of SAP SE.</p>

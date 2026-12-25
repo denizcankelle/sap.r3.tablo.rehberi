@@ -17,6 +17,7 @@
 <nav><a href="../">SAP R/3 (ECC) Table Guide</a> / <a href="../tablolar.html#m21">Budget and Funds Management</a></nav>
 <h1><code>FMIFIIT</code> table</h1>
 <p>Funds management: actual line items from accounting. Part of the Budget and Funds Management module in the SAP R/3 (ECC) database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 1</a></p>
 <p class="not">Shows actuals by funds center, fund and commitment item. Commitments (<code>FMIOI</code>) must be read separately; invoice and payment can appear under different value types for the same expense, so separate them by <code>WRTTP</code> when adding up.</p>
 <p>Primary key: <code>MANDT, FMBELNR, FIKRS, FMBUZEI, BTART, RLDNR, GJAHR, STUNR</code></p>
 <h2>Fields</h2>
@@ -92,7 +93,11 @@
 <tr><td><code>FIKRS, FISTL</code></td><td><a href="FMFCTR.html"><code>FMFCTR</code></a></td><td>FIKRS is equal, FISTL = FMFCTR.FICTR</td></tr>
 <tr><td><code>FIKRS, FIPEX</code></td><td><a href="FMCI.html"><code>FMCI</code></a></td><td>All fields are equal</td></tr>
 <tr><td><code>KNBELNR, KNGJAHR, BUKRS</code></td><td><a href="BKPF.html"><code>BKPF</code></a></td><td>KNBELNR = BKPF.BELNR, KNGJAHR = BKPF.GJAHR, BUKRS is equal</td></tr>
+<tr><td><code>RLDNR</code></td><td><a href="T881.html"><code>T881</code></a></td><td>RLDNR is equal</td></tr>
+<tr><td><code>VRGNG</code></td><td><a href="TJ01.html"><code>TJ01</code></a></td><td>VRGNG is equal</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Budget%20consumption">Budget consumption</a></li></ul>
 <p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/en/modules/22-butce-fon.md#fmifiit">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and R/3 are trademarks of SAP SE.</p>

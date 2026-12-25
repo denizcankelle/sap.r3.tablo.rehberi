@@ -278,6 +278,12 @@ Transaction code names
 | `TCODE` | CHAR | 20 | Transaction code |
 | `TTEXT` | CHAR | 36 | Transaction code name |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `TCODE` | [`TSTC`](#tstc) | TCODE is equal |
+
 ## TBTCO
 
 Background jobs
@@ -824,6 +830,7 @@ Start authorization check of the transaction code
 | Field | Table | Condition |
 |---|---|---|
 | `TCODE` | [`TSTC`](#tstc) | TCODE is equal |
+| `OBJCT` | [`TOBJ`](17-yetki-ve-idoc.md#tobj) | OBJCT is equal |
 
 ## DOKHL
 

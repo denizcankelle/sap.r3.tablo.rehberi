@@ -55,6 +55,12 @@ Dış ticaret verisi eksiklik listesi
 | `UVEXI` | CHAR | 2 | Eksiklik kontrol şeması |
 | `BELNR` | CHAR | 10 | Belge numarası |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `EXNUM` | [`EIKP`](07-satinalma.md#eikp) | EXNUM eşit |
+
 ## T604
 
 GTİP ve dış ticaret istatistik numaraları
@@ -71,6 +77,12 @@ GTİP ve dış ticaret istatistik numaraları
 | `BEMEH` | UNIT | 3 | Ek (istatistik) ölçü birimi |
 | `IMPMA` | UNIT | 3 | İkinci ölçü birimi |
 | `MINOL` | CHAR | 1 | Petrol ürünü göstergesi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## T604T
 
@@ -99,6 +111,7 @@ GTİP metinleri
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `LAND1`, `STAWN` | [`T604`](#t604) | Alanların hepsi eşit |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## T604F
 
@@ -113,6 +126,12 @@ GTİP metinleri
 | `MANDT` | CLNT | 3 | Üst birim (client) |
 | `LAND1` | CHAR | 3 | Ülke anahtarı |
 | `STEUC` | CHAR | 16 | Gümrük tarife (GTİP) kodu |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## T604N
 
@@ -134,6 +153,13 @@ GTİP metinleri
 | `TEXT4` | CHAR | 60 | Metin, satır 4 |
 | `TEXT5` | CHAR | 60 | Metin, satır 5 |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LAND1, STEUC` | [`T604F`](#t604f) | İki alan da eşit |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
+
 ## T605
 
 Dış ticaret işlem türleri
@@ -147,6 +173,12 @@ Dış ticaret işlem türleri
 | `MANDT` | CLNT | 3 | Üst birim (client) |
 | `LAND1` | CHAR | 3 | Ülke anahtarı |
 | `EXART` | CHAR | 2 | İşlem türü (dış ticaret istatistiği) |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## T605T
 
@@ -173,6 +205,7 @@ Dış ticaret işlem türü adları
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `LAND1`, `EXART` | [`T605`](#t605) | Alanların hepsi eşit |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## T606
 
@@ -195,6 +228,13 @@ Dış ticaret işlem türü adları
 | `EXTRA` | CHAR | 1 | Extrastat beyanına girer (X) |
 | `KURST` | CHAR | 4 | Kur türü (M: Ortalama) |
 | `TXTGR` | CHAR | 2 | Metin belirleme şeması |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `GEGRU` | [`T606G`](#t606g) | GEGRU eşit |
+| `KURST` | [`TCURV`](15-genel.md#tcurv) | KURST eşit |
 
 ## T606T
 
@@ -251,6 +291,12 @@ Yasal kontrol mevzuatı adları
 | `GEGRU` | CHAR | 2 | Yasal düzenleme |
 | `BEZEI` | CHAR | 20 | Tanım |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `GEGRU` | [`T606G`](#t606g) | GEGRU eşit |
+
 ## T610B
 
 Gümrük onay numaraları
@@ -267,6 +313,12 @@ Gümrük onay numaraları
 | `VEREI` | NUMC | 1 | Malın yönü (giriş, çıkış) |
 | `BWITP` | CHAR | 2 | Gümrük onayı türü |
 | `BWDAT` | DATS | 8 | Gümrük onayının geçerlilik tarihi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## T610O
 
@@ -305,6 +357,12 @@ Dış ticaret kurumları
 | `ZOLLA` | CHAR | 6 | Çıkış gümrük idaresi |
 | `AZOST` | CHAR | 1 | Gümrük idaresi türü |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
+
 ## T615T
 
 Rejim adları
@@ -330,6 +388,7 @@ Rejim adları
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `LAND1`, `ZOLLA` | [`T615`](#t615) | Alanların hepsi eşit |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## T616
 
@@ -346,6 +405,12 @@ Rejim adları
 | `EXPRF` | CHAR | 8 | İhracat veya ithalat rejimi |
 | `DIAEX` | CHAR | 1 | İhracat belgelerinde kullanılır (X) |
 | `DIAIM` | CHAR | 1 | İthalat belgelerinde kullanılır (X) |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## T616T
 
@@ -374,6 +439,7 @@ Rejim kategorisi adları
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `LAND1`, `EXPRF` | [`T616`](#t616) | Alanların hepsi eşit |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## T618
 
@@ -388,6 +454,12 @@ Taşıma türleri (dış ticaret)
 | `MANDT` | CLNT | 3 | Üst birim (client) |
 | `LAND1` | CHAR | 3 | Ülke anahtarı |
 | `EXPVZ` | CHAR | 1 | Sınırdaki taşıma şekli |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## T618T
 
@@ -410,6 +482,7 @@ Taşıma türü adları
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `LAND1`, `EXPVZ` | [`T618`](#t618) | Alanların hepsi eşit |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## T607A
 
@@ -461,6 +534,8 @@ Finansal belge (akreditif, teminat) ana kaydı
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR eşit |
+| `AKART` | [`T607A`](#t607a) | AKART eşit |
+| `INCO1` | [`TINC`](06-satis.md#tinc) | INCO1 eşit |
 
 ## AKKB
 
@@ -543,6 +618,7 @@ Finansal belge için istenen belgeler
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `VBELN` | [`VBAK`](06-satis.md#vbak) | VBELN eşit |
+| `GEGRU` | [`T606G`](#t606g) | GEGRU eşit |
 
 ## VBEX
 
@@ -573,6 +649,7 @@ Satış belgesi ihracat kontrol verisi
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `VBELN` | [`VBAK`](06-satis.md#vbak) | VBELN eşit |
+| `GEGRU` | [`T606G`](#t606g) | GEGRU eşit |
 
 ## VBKK
 
@@ -595,6 +672,7 @@ Akreditif için ihracat belgesi
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `VBELN` | [`VBAK`](06-satis.md#vbak) | VBELN eşit |
+| `AKART` | [`T607A`](#t607a) | AKART eşit |
 
 ## WBHK
 
@@ -677,6 +755,19 @@ Ticaret sözleşmesi başlığı (Global Trade)
 |---|---|---|
 | `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR eşit |
 | `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG eşit |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG eşit |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART eşit |
+| `KURST` | [`TCURV`](15-genel.md#tcurv) | KURST eşit |
+| `AUGRU` | [`TVAU`](06-satis.md#tvau) | AUGRU eşit |
+| `ABSSC` | [`T691M`](02-musteri-satici.md#t691m) | ABSSC eşit |
+| `LCNUM` | [`AKKP`](#akkp) | LCNUM eşit |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-idoc.md#tbdls) | LOGSYS eşit |
+| `EXNUM` | [`EIKP`](07-satinalma.md#eikp) | EXNUM eşit |
+| `VKGRP` | [`TVKGR`](06-satis.md#tvkgr) | VKGRP eşit |
+| `VKBUR` | [`TVBUR`](06-satis.md#tvbur) | VKBUR eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
+| `KKBER` | [`T014`](02-musteri-satici.md#t014) | KKBER eşit |
+| `GRUPP` | [`T035`](05-banka-odeme.md#t035) | GRUPP eşit |
 
 ## WBHI
 
@@ -768,6 +859,19 @@ Ticaret sözleşmesi kalemi
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
 | `TKONN` | [`WBHK`](#wbhk) | TKONN eşit |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | İki alan da eşit |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR eşit |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL eşit |
+| `ABGRU` | [`TVAG`](06-satis.md#tvag) | ABGRU eşit |
+| `PRODH` | [`T179`](08-malzeme-stok.md#t179) | PRODH eşit |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `MVGR1` | [`TVM1`](06-satis.md#tvm1) | MVGR1 eşit |
+| `MVGR2` | [`TVM2`](06-satis.md#tvm2) | MVGR2 eşit |
+| `MVGR3` | [`TVM3`](06-satis.md#tvm3) | MVGR3 eşit |
+| `MVGR4` | [`TVM4`](06-satis.md#tvm4) | MVGR4 eşit |
+| `MVGR5` | [`TVM5`](06-satis.md#tvm5) | MVGR5 eşit |
+| `PSTYP` | [`T163`](07-satinalma.md#t163) | PSTYP eşit |
 
 ## WBHD
 
@@ -818,6 +922,9 @@ Ticaret sözleşmesi ticari verileri
 |---|---|---|
 | `EKORG` | [`T024E`](07-satinalma.md#t024e) | EKORG eşit |
 | `TKONN` | [`WBHK`](#wbhk) | TKONN eşit |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP eşit |
+| `LCNUM` | [`AKKP`](#akkp) | LCNUM eşit |
+| `ABSSC` | [`T691M`](02-musteri-satici.md#t691m) | ABSSC eşit |
 
 ## WBHE
 
@@ -921,3 +1028,4 @@ Ticaret sözleşmesi muhatapları
 | `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR eşit |
 | `PERNR` | [`PA0001`](14-insan-kaynaklari.md#pa0001) | PERNR eşit |
 | `TKONN` | [`WBHK`](#wbhk) | TKONN eşit |
+| `PARVW` | [`TPAR`](06-satis.md#tpar) | PARVW eşit |

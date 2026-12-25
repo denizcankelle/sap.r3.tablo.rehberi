@@ -69,6 +69,8 @@ Shipment header
 | `TKNUM` | [`VTTS`](#vtts) | TKNUM is equal |
 | `TDLNR` | [`LFA1`](02-musteri-satici.md#lfa1) | TDLNR = LIFNR |
 | `ROUTE` | [`TVRO`](#tvro) | ROUTE is equal |
+| `SHTYP` | [`TVTK`](#tvtk) | SHTYP is equal |
+| `TPLST` | [`TTDS`](#ttds) | TPLST is equal |
 
 ## TVRO
 
@@ -119,6 +121,7 @@ Shipment cost items
 | `FKNUM` | [`VFKK`](#vfkk) | FKNUM is equal |
 | `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN is equal |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | Both fields are equal |
 
 ## VTFA
 
@@ -237,6 +240,12 @@ Shipping type names
 | `VSART` | CHAR | 2 | Shipping type |
 | `BEZEI` | CHAR | 20 | Description |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `VSART` | [`T173`](#t173) | VSART is equal |
+
 ## TVROT
 
 Route names
@@ -272,6 +281,12 @@ Shipment type names
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `SHTYP` | CHAR | 4 | Shipment or shipping type |
 | `BEZEI` | CHAR | 20 | Description |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SHTYP` | [`TVTK`](#tvtk) | SHTYP is equal |
 
 ## T173
 
@@ -345,3 +360,9 @@ Shipment types
 | `VSART` | CHAR | 2 | Shipping type |
 | `LAUFK` | CHAR | 1 | Leg indicator (preliminary, main, subsequent leg) |
 | `ABFER` | CHAR | 1 | How the shipment is processed |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `VSART` | [`T173`](#t173) | VSART is equal |

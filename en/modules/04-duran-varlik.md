@@ -173,6 +173,11 @@ Asset master record
 | `ANLKL` | [`ANKT`](#ankt) | ANLKL is equal, filtered by language |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR is equal |
+| `ANLAR` | [`ANAR`](#anar) | ANLAR is equal |
+| `IZWEK` | [`T087I`](#t087i) | IZWEK is equal |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
+| `LEART` | [`T083L`](#t083l) | LEART is equal |
+| `UMWKZ` | [`T087K`](#t087k) | UMWKZ is equal |
 
 ## ANLZ
 
@@ -223,6 +228,13 @@ Time-dependent assignments of the asset
 | `BUKRS, ANLN1, ANLN2` | [`ANLA`](#anla) | All three fields are equal |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `SEGMENT` | [`FAGL_SEGM`](01-finans.md#fagl_segm) | SEGMENT is equal |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER is equal |
+| `GRANT_NBR` | [`GMGR`](22-butce-fon.md#gmgr) | GRANT_NBR is equal |
+| `TPLNR` | [`IFLOT`](11-bakim.md#iflot) | TPLNR is equal |
 
 ## ANLB
 
@@ -389,6 +401,8 @@ Asset transaction items
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `BUKRS, ANLN1, ANLN2` | [`ANLA`](#anla) | All three fields are equal |
+| `BWASL` | [`TABW`](#tabw) | BWASL is equal |
 
 ## ANLP
 
@@ -424,6 +438,9 @@ Periodic depreciation postings
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `BUKRS, ANLN1, ANLN2` | [`ANLA`](#anla) | All three fields are equal |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
 
 ## ANKT
 
@@ -441,6 +458,12 @@ Asset class names
 | `TXK20` | CHAR | 20 | Short name |
 | `TXK50` | CHAR | 50 | Long name |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ANLKL` | [`ANKA`](#anka) | ANLKL is equal |
+
 ## T093T
 
 Depreciation area names
@@ -457,6 +480,12 @@ Depreciation area names
 | `AFABER` | NUMC | 2 | Depreciation area |
 | `AFBTXT` | CHAR | 50 | Depreciation area name |
 | `AFBKTX` | CHAR | 15 | Short name |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `AFAPL, AFABER` | [`T093`](#t093) | Both fields are equal |
 
 ## ANKA
 
@@ -524,6 +553,7 @@ Asset insurance data
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `BUKRS, ANLN1, ANLN2` | [`ANLA`](#anla) | All three fields are equal |
 
 ## T090NA
 
@@ -539,6 +569,12 @@ Depreciation keys
 | `AFAPL` | CHAR | 4 | Chart of depreciation |
 | `AFASL` | CHAR | 4 | Depreciation key |
 | `XAKTIV` | CHAR | 1 | Active (X) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `AFAPL` | [`T096`](#t096) | AFAPL is equal |
 
 ## T093
 
@@ -556,6 +592,12 @@ Depreciation areas
 | `XSTORE` | CHAR | 1 | Values are stored in the table (X) |
 | `BUHBKT` | CHAR | 1 | Type of posting to the general ledger |
 | `LDGRP_GL` | CHAR | 4 | Ledger group |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `AFAPL` | [`T096`](#t096) | AFAPL is equal |
 
 ## T095
 
@@ -617,6 +659,8 @@ Asset transaction types
 | Field | Table | Condition |
 |---|---|---|
 | `BWASL` | [`TABWT`](#tabwt) | BWASL is equal |
+| `BWAGRP` | [`TABWG`](#tabwg) | BWAGRP is equal |
+| `BLART` | [`T003`](01-finans.md#t003) | BLART is equal |
 
 ## T096T
 
@@ -632,6 +676,12 @@ Chart of depreciation names
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `AFAPL` | CHAR | 4 | Chart of depreciation |
 | `KTEXT` | CHAR | 50 | Short name |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `AFAPL` | [`T096`](#t096) | AFAPL is equal |
 
 ## TABWT
 
@@ -687,6 +737,7 @@ Proportional values of the asset transaction
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `BUKRS, ANLN1, ANLN2` | [`ANLA`](#anla) | All three fields are equal |
 
 ## ANKB
 
@@ -708,6 +759,13 @@ Depreciation area defaults of the asset class
 | `NDPER` | NUMC | 3 | Useful life (additional periods) |
 | `KTOGR` | CHAR | 8 | Account determination |
 | `ADATU` | DATS | 8 | Validity start |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ANLKL` | [`ANKA`](#anka) | ANLKL is equal |
+| `AFAPL` | [`T096`](#t096) | AFAPL is equal |
 
 ## T087
 
@@ -833,6 +891,7 @@ Determination of depreciation accounts
 |---|---|---|
 | `KTOPL, KTOGR, AFABE` | [`T095`](#t095) | All fields are equal |
 | `KTOPL, KTNAFG` | [`SKA1`](01-finans.md#ska1) | KTOPL is equal, KTNAFG = SKA1.SAKNR |
+| `KTOPL` | [`T004`](01-finans.md#t004) | KTOPL is equal |
 
 ## T096
 
@@ -899,6 +958,7 @@ Asset texts
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `BUKRS, ANLN1, ANLN2` | [`ANLA`](#anla) | All three fields are equal |
 
 ## ANLI
 
@@ -925,6 +985,7 @@ Link between investment measure and asset under construction
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `BUKRS, ANLN1, ANLN2` | [`ANLA`](#anla) | All three fields are equal |
 
 ## TABA
 
@@ -972,6 +1033,12 @@ Depreciation area settings
 | `CURTP` | CHAR | 2 | Currency type (10: Company code) |
 | `VERSN` | CHAR | 3 | Version |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `AFAPL` | [`T096`](#t096) | AFAPL is equal |
+
 ## ANAR
 
 Asset types
@@ -993,6 +1060,12 @@ Asset types
 | `MEINS` | UNIT | 3 | Base unit of measure |
 | `MATKL` | CHAR | 9 | Material group |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL is equal |
+
 ## ANAT
 
 Asset type names
@@ -1008,6 +1081,12 @@ Asset type names
 | `ANLAR` | CHAR | 5 | Asset type |
 | `TXK50` | CHAR | 50 | Long name |
 | `XLTXID` | CHAR | 1 | Long text exists (X) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ANLAR` | [`ANAR`](#anar) | ANLAR is equal |
 
 ## ANGA
 
@@ -1043,6 +1122,7 @@ General data of the asset catalog
 | Field | Table | Condition |
 |---|---|---|
 | `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR is equal |
+| `ANLAR` | [`ANAR`](#anar) | ANLAR is equal |
 
 ## ANKV
 
@@ -1064,6 +1144,12 @@ Insurance types of the asset class
 | `VSTAR` | CHAR | 5 | Insurance rate |
 | `VSSTX` | CHAR | 15 | Insurance policy number |
 | `VSZTX` | CHAR | 50 | Additional insurance text |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ANLKL` | [`ANKA`](#anka) | ANLKL is equal |
 
 ## ANEV
 
@@ -1124,6 +1210,7 @@ Asset origin by line item
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `ANLN1` | [`ANLA`](#anla) | ANLN1 is equal |
+| `HRKFT` | [`COKEY`](03-kontrol.md#cokey) | HRKFT is equal |
 
 ## ANLK
 
@@ -1153,6 +1240,7 @@ Asset origin by cost element
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `ANLN1` | [`ANLA`](#anla) | ANLN1 is equal |
+| `HRKFT` | [`COKEY`](03-kontrol.md#cokey) | HRKFT is equal |
 
 ## ANLQ
 
@@ -1193,6 +1281,8 @@ Period values of the depreciation run by account assignment
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
 
 ## ANLW
 
@@ -1292,6 +1382,9 @@ Depreciation simulation of the investment project
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
+| `ANLKL` | [`ANKA`](#anka) | ANLKL is equal |
+| `ANLAR` | [`ANAR`](#anar) | ANLAR is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
 
 ## T085
 
@@ -1317,6 +1410,12 @@ Investment support measures
 | `IAFABE` | NUMC | 2 | Depreciation area on which the support is calculated |
 | `EAFABE` | NUMC | 2 | Separate depreciation area of the support |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `AFAPL` | [`T096`](#t096) | AFAPL is equal |
+
 ## T085S
 
 Investment support measure names
@@ -1332,6 +1431,12 @@ Investment support measure names
 | `AFAPL` | CHAR | 4 | Chart of depreciation |
 | `INVSL` | CHAR | 2 | Investment support key |
 | `INVETX` | CHAR | 50 | Name of the support measure |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `AFAPL, INVSL` | [`T085`](#t085) | Both fields are equal |
 
 ## T087I
 
@@ -1365,6 +1470,12 @@ Asset investment reason names
 | `IZWEK` | CHAR | 2 | Investment reason |
 | `TXT50` | CHAR | 50 | Account long name |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `IZWEK` | [`T087I`](#t087i) | IZWEK is equal |
+
 ## T087K
 
 Environmental investment reasons
@@ -1392,6 +1503,12 @@ Environmental investment reason names
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `UMWKZ` | CHAR | 5 | Environmental investment indicator |
 | `TXT50` | CHAR | 50 | Account long name |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `UMWKZ` | [`T087K`](#t087k) | UMWKZ is equal |
 
 ## T083L
 
@@ -1430,3 +1547,9 @@ Leasing type names
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `LEART` | CHAR | 2 | Lease type |
 | `TXT50` | CHAR | 50 | Name of the lease type |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LEART` | [`T083L`](#t083l) | LEART is equal |

@@ -17,6 +17,7 @@
 <nav><a href="../">SAP R/3 (ECC) Tablo Rehberi</a> / <a href="../tablolar.html#m5">Satış, Sevkiyat ve Fatura</a></nav>
 <h1><code>T685T</code> tablosu</h1>
 <p>Koşul türü adları. SAP R/3 (ECC) veritabanında, Satış, Sevkiyat ve Fatura modülünde yer alır.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 1 hazır sorgu var</a></p>
 <p>Birincil anahtar: <code>MANDT, SPRAS, KVEWE, KAPPL, KSCHL</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -27,6 +28,12 @@
 <tr><td><code>KSCHL</code></td><td>Koşul türü</td><td>CHAR (4)</td></tr>
 <tr><td><code>VTEXT</code></td><td>Tanım</td><td>CHAR (20)</td></tr>
 </tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>KVEWE, KAPPL, KSCHL</code></td><td><a href="T685.html"><code>T685</code></a></td><td>Üç alan da eşit</td></tr>
+</tbody></table>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="../?g=sorgular&amp;q=G%C3%B6nderilmeyen%20%C3%A7%C4%B1kt%C4%B1lar">Gönderilmeyen çıktılar</a></li></ul>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="T685.html"><code>T685</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/moduller/06-satis.md#t685t">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>

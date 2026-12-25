@@ -197,6 +197,7 @@ Rentable areas (rental object)
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `BUKRS, SWENR` | [`VIBDBE`](#vibdbe) | All fields are equal |
+| `SNUNR` | [`TIV01`](#tiv01) | SNUNR is equal |
 
 ## VIBDAO
 
@@ -430,6 +431,7 @@ Contract term: organizational assignment
 |---|---|---|
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
 | `INTRENO` | [`VICNCN`](#vicncn) | INTRENO is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
 
 ## VITMPY
 
@@ -587,6 +589,8 @@ Classic real estate: business entity
 | `ANLN1` | [`ANLA`](04-duran-varlik.md#anla) | ANLN1 is equal |
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
 
 ## VIOB02
 
@@ -631,6 +635,8 @@ Classic real estate: property
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
 
 ## VIOB03
 
@@ -679,6 +685,8 @@ Classic real estate: building
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
 
 ## VIMIMV
 
@@ -738,6 +746,11 @@ Classic real estate: lease-out
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR is equal |
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `BUKRS, HBKID` | [`T012`](05-banka-odeme.md#t012) | Both fields are equal |
+| `GSART` | [`TZPA`](21-hazine.md#tzpa) | GSART is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
+| `MANSP` | [`T040S`](05-banka-odeme.md#t040s) | MANSP is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
 
 ## VIMI01
 
@@ -790,6 +803,10 @@ Classic real estate: rental unit
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `SNUNR` | [`TIV01`](#tiv01) | SNUNR is equal |
+| `SBWNR` | [`VIMI11`](#vimi11) | SBWNR is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
 
 ## VIMI11
 
@@ -910,6 +927,7 @@ Service charge settlement unit
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
 
 ## TIV01
 

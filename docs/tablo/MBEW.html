@@ -17,6 +17,7 @@
 <nav><a href="../">SAP R/3 (ECC) Tablo Rehberi</a> / <a href="../tablolar.html#m7">Malzeme ve Stok</a></nav>
 <h1><code>MBEW</code> tablosu</h1>
 <p>Malzeme değerlemesi. SAP R/3 (ECC) veritabanında, Malzeme ve Stok modülünde yer alır.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 2 hazır sorgu var</a></p>
 <p class="not">Stok miktarı (<code>LBKUM</code>) ve tutarı (<code>SALK3</code>) doğrudan bu tablodadır.</p>
 <p class="not">S/4HANA&#x27;da stok miktarı ve değeri hesaplanır; tabloda ana veri kalır.</p>
 <p>Birincil anahtar: <code>MANDT, MATNR, BWKEY, BWTAR</code></p>
@@ -134,7 +135,11 @@
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>MATNR</code></td><td><a href="MARA.html"><code>MARA</code></a></td><td>MATNR eşit</td></tr>
 <tr><td><code>BWKEY</code></td><td><a href="T001K.html"><code>T001K</code></a></td><td>BWKEY eşit</td></tr>
+<tr><td><code>BWTAR</code></td><td><a href="T149D.html"><code>T149D</code></a></td><td>BWTAR eşit</td></tr>
+<tr><td><code>BKLAS</code></td><td><a href="T025.html"><code>T025</code></a></td><td>BKLAS eşit</td></tr>
 </tbody></table>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Stok%20de%C4%9Feri">Stok değeri</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/sap-ecc-stok-degeri.html">SAP ECC stok değeri SQL sorgusu (MBEW)</a></li></ul>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="MBEWH.html"><code>MBEWH</code></a>, <a href="EBEW.html"><code>EBEW</code></a>, <a href="OBEW.html"><code>OBEW</code></a>, <a href="QBEW.html"><code>QBEW</code></a>, <a href="CKMLHD.html"><code>CKMLHD</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/moduller/08-malzeme-stok.md#mbew">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>

@@ -111,6 +111,12 @@ User logon data
 | `PWDSALTEDHASH` | CHAR | 255 | Salted hash value of the password |
 | `SECURITY_POLICY` | CHAR | 40 | Security policy |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BCODE` | [`USR40`](17-yetki-ve-idoc.md#usr40) | BCODE is equal |
+
 ## T000
 
 Clients
@@ -127,6 +133,12 @@ Clients
 | `MWAER` | CUKY | 5 | Default currency |
 | `CCCATEGORY` | CHAR | 1 | Role of the client (P: Production, T: Test, C: Customizing) |
 | `LOGSYS` | CHAR | 10 | Logical system |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-idoc.md#tbdls) | LOGSYS is equal |
 
 ## T001W
 
@@ -198,6 +210,16 @@ Plants
 | Field | Table | Condition |
 |---|---|---|
 | `BWKEY` | [`T001K`](08-malzeme-stok.md#t001k) | BWKEY is equal |
+| `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR is equal |
+| `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR is equal |
+| `EKORG` | [`T024E`](07-satinalma.md#t024e) | EKORG is equal |
+| `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG is equal |
+| `LAND1` | [`T005`](#t005) | LAND1 is equal |
+| `BZIRK` | [`T171`](06-satis.md#t171) | BZIRK is equal |
+| `IWERK` | [`T399I`](11-bakim.md#t399i) | IWERK is equal |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART is equal |
+| `VSTEL` | [`TVST`](06-satis.md#tvst) | VSTEL is equal |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG is equal |
 
 ## T002
 
@@ -290,6 +312,13 @@ Countries
 | `XSKFN` | CHAR | 1 | Discount base is the net amount without tax (X) |
 | `XXINVE` | CHAR | 1 | Capital goods indicator is used (X) |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `AFAPL` | [`T096`](04-duran-varlik.md#t096) | AFAPL is equal |
+| `KURST` | [`TCURV`](#tcurv) | KURST is equal |
+
 ## T005T
 
 Country names
@@ -329,6 +358,13 @@ Region (state) names
 | `BLAND` | CHAR | 3 | Region / state code |
 | `BEZEI` | CHAR | 20 | Region / state name |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LAND1, BLAND` | [`T005S`](#t005s) | Both fields are equal |
+| `LAND1` | [`T005`](#t005) | LAND1 is equal |
+
 ## T006
 
 Units of measure
@@ -362,6 +398,13 @@ Units of measure
 | `PRIMARY` | CHAR | 1 | Primary unit of the ISO code (X) |
 | `TEMP_UNIT` | UNIT | 3 | Temperature unit |
 | `TEMP_VALUE` | FLTP | 16 | Temperature |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `DIMID` | [`T006D`](#t006d) | DIMID is equal |
+| `ISOCODE` | [`T006I`](#t006i) | ISOCODE is equal |
 
 ## T006A
 
@@ -461,6 +504,12 @@ Currency names
 | `KTEXT` | CHAR | 15 | Short name |
 | `LTEXT` | CHAR | 40 | Long name |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `WAERS` | [`TCURC`](#tcurc) | WAERS is equal |
+
 ## TCURX
 
 Currencies with a number of decimals other than 2
@@ -496,6 +545,12 @@ Objects linked to documents
 | `OBJKY` | CHAR | 50 | Key of the linked object |
 | `DELFLAG` | CHAR | 1 | Deletion indicator |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `DOKAR` | [`TDWA`](#tdwa) | DOKAR is equal |
+
 ## DRAW
 
 Document info record (DMS)
@@ -524,6 +579,8 @@ Document info record (DMS)
 | `DOKAR, DOKNR, DOKVR, DOKTL` | [`DRAT`](#drat) | All four fields are equal |
 | `DOKAR, DOKNR, DOKVR, DOKTL` | [`DRAD`](#drad) | All four fields are equal |
 | `DOKAR` | [`TDWA`](#tdwa) | DOKAR is equal |
+| `LABOR` | [`T024L`](08-malzeme-stok.md#t024l) | LABOR is equal |
+| `AENNR` | [`AENR`](26-siniflandirma-degisiklik.md#aenr) | AENNR is equal |
 
 ## T005S
 
@@ -540,6 +597,12 @@ Regions / states
 | `BLAND` | CHAR | 3 | Region / state code |
 | `FPRCD` | CHAR | 3 | Province tax code |
 | `HERBL` | CHAR | 2 | Region of the manufacturer's country |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LAND1` | [`T005`](#t005) | LAND1 is equal |
 
 ## TCURN
 
@@ -690,6 +753,12 @@ Document type names
 | `DOKAR` | CHAR | 3 | Document type |
 | `DARTXT` | CHAR | 20 | Name of the document type |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `DOKAR` | [`TDWA`](#tdwa) | DOKAR is equal |
+
 ## TFACT
 
 Factory calendar names
@@ -780,6 +849,12 @@ Names of ISO codes for units of measure
 | `ISOCODE` | CHAR | 3 | ISO code |
 | `ISOTXT` | CHAR | 25 | Name of the ISO code |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISOCODE` | [`T006I`](#t006i) | ISOCODE is equal |
+
 ## T006T
 
 Names of unit of measure dimensions
@@ -848,6 +923,12 @@ Holiday calendars: holidays
 | `DATUM` | DATS | 8 | Date |
 | `FTGID` | CHAR | 3 | Public holiday code |
 | `GARANT` | CHAR | 1 | Holiday is guaranteed (X) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `FTGID` | [`THOL`](#thol) | FTGID is equal |
 
 ## THOCI
 
@@ -938,6 +1019,13 @@ Tax number check code of regions
 | `BLAND` | CHAR | 3 | Region (state) |
 | `FPRCD` | CHAR | 3 | Province tax code |
 | `BEZEI` | CHAR | 20 | Description |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LAND1, BLAND` | [`T005S`](#t005s) | Both fields are equal |
+| `LAND1` | [`T005`](#t005) | LAND1 is equal |
 
 ## DD01L
 
@@ -1037,6 +1125,12 @@ Counties
 | `REGIO` | CHAR | 3 | Region / state code |
 | `COUNC` | CHAR | 3 | County code |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LAND1` | [`T005`](#t005) | LAND1 is equal |
+
 ## T005F
 
 County names
@@ -1054,6 +1148,13 @@ County names
 | `COUNC` | CHAR | 3 | County code |
 | `BEZEI` | CHAR | 20 | Description |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LAND1, REGIO, COUNC` | [`T005E`](#t005e) | All three fields are equal |
+| `LAND1` | [`T005`](#t005) | LAND1 is equal |
+
 ## T005G
 
 City codes
@@ -1068,6 +1169,12 @@ City codes
 | `LAND1` | CHAR | 3 | Country key |
 | `REGIO` | CHAR | 3 | Region / state code |
 | `CITYC` | CHAR | 4 | City code |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LAND1` | [`T005`](#t005) | LAND1 is equal |
 
 ## T005H
 
@@ -1085,6 +1192,13 @@ City names
 | `REGIO` | CHAR | 3 | Region / state code |
 | `CITYC` | CHAR | 4 | City code |
 | `BEZEI` | CHAR | 20 | Description |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LAND1, REGIO, CITYC` | [`T005G`](#t005g) | All three fields are equal |
+| `LAND1` | [`T005`](#t005) | LAND1 is equal |
 
 ## T005X
 

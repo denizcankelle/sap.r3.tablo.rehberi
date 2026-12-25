@@ -17,6 +17,7 @@
 <nav><a href="../">SAP R/3 (ECC) Table Guide</a> / <a href="../tablolar.html#m2">Controlling (Cost Accounting)</a></nav>
 <h1><code>COSS</code> table</h1>
 <p>Secondary cost totals. Part of the Controlling (Cost Accounting) module in the SAP R/3 (ECC) database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 2</a></p>
 <p class="not">Holds the period totals of secondary costs (assessment, activity allocation); the periods are in the fields <code>WKG001</code>-<code>WKG016</code>.</p>
 <p class="not">In S/4HANA totals are calculated from the line items; old data is in <code>COSS_BAK</code>.</p>
 <p>Primary key: <code>MANDT, LEDNR, OBJNR, GJAHR, WRTTP, VERSN, KSTAR, HRKFT, VRGNG, PAROB, USPOB, BEKNZ, TWAER, PERBL</code></p>
@@ -77,7 +78,14 @@
 <tr><td><code>OBJNR</code></td><td><a href="CSKS.html"><code>CSKS</code></a></td><td>OBJNR is equal (cost center)</td></tr>
 <tr><td><code>OBJNR</code></td><td><a href="AUFK.html"><code>AUFK</code></a></td><td>OBJNR is equal (order)</td></tr>
 <tr><td><code>OBJNR</code></td><td><a href="PRPS.html"><code>PRPS</code></a></td><td>OBJNR is equal (WBS element)</td></tr>
+<tr><td><code>HRKFT</code></td><td><a href="COKEY.html"><code>COKEY</code></a></td><td>HRKFT is equal</td></tr>
+<tr><td><code>VRGNG</code></td><td><a href="TJ01.html"><code>TJ01</code></a></td><td>VRGNG is equal</td></tr>
+<tr><td><code>SEGMENT</code></td><td><a href="FAGL_SEGM.html"><code>FAGL_SEGM</code></a></td><td>SEGMENT is equal</td></tr>
+<tr><td><code>FKBER</code></td><td><a href="TFKB.html"><code>TFKB</code></a></td><td>FKBER is equal</td></tr>
+<tr><td><code>GRANT_NBR</code></td><td><a href="GMGR.html"><code>GMGR</code></a></td><td>GRANT_NBR is equal</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Cost%20center%20expenses">Cost center expenses</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/sap-ecc-masraf-yeri-giderleri.html">SAP ECC: cost center expenses SQL query (COSP, COSS)</a></li></ul>
 <p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/en/modules/03-kontrol.md#coss">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and R/3 are trademarks of SAP SE.</p>

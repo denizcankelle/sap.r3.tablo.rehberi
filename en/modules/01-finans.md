@@ -257,6 +257,11 @@ Accounting document header
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](#t001) | BUKRS is equal |
+| `BLART` | [`T003`](#t003) | BLART is equal |
+| `CCINS` | [`TVCIN`](06-satis.md#tvcin) | CCINS is equal |
+| `FIKRS` | [`FM01`](22-butce-fon.md#fm01) | FIKRS is equal |
+| `KURST` | [`TCURV`](15-genel.md#tcurv) | KURST is equal |
+| `RLDNR` | [`T881`](#t881) | RLDNR is equal |
 
 ## BSEG
 
@@ -595,6 +600,28 @@ Accounting document item
 | `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | Both fields are equal |
+| `AUFPL, APLZL` | [`AFVC`](09-uretim.md#afvc) | Both fields are equal |
+| `BUKRS, HBKID, HKTID` | [`T012K`](05-banka-odeme.md#t012k) | All three fields are equal |
+| `BUKRS, HBKID` | [`T012`](05-banka-odeme.md#t012) | Both fields are equal |
+| `BUKRS, ANLN1, ANLN2` | [`ANLA`](04-duran-varlik.md#anla) | All three fields are equal |
+| `BSCHL` | [`TBSL`](#tbsl) | BSCHL is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `SEGMENT` | [`FAGL_SEGM`](#fagl_segm) | SEGMENT is equal |
+| `GSBER` | [`TGSB`](#tgsb) | GSBER is equal |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
+| `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN is equal |
+| `BWKEY` | [`T001K`](08-malzeme-stok.md#t001k) | BWKEY is equal |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR is equal |
+| `FKBER` | [`TFKB`](#tfkb) | FKBER is equal |
+| `GRANT_NBR` | [`GMGR`](22-butce-fon.md#gmgr) | GRANT_NBR is equal |
+| `HRKFT` | [`COKEY`](03-kontrol.md#cokey) | HRKFT is equal |
+| `KKBER` | [`T014`](02-musteri-satici.md#t014) | KKBER is equal |
+| `MANSP` | [`T040S`](05-banka-odeme.md#t040s) | MANSP is equal |
+| `MSCHL` | [`T040`](05-banka-odeme.md#t040) | MSCHL is equal |
+| `UZAWE` | [`T042F`](05-banka-odeme.md#t042f) | UZAWE is equal |
 
 ## BSIS
 
@@ -639,6 +666,9 @@ Open items of G/L accounts
 | `BUKRS, BELNR, GJAHR` | [`BKPF`](#bkpf) | All three fields are equal |
 | `BUKRS, BELNR, GJAHR, BUZEI` | [`BSEG`](#bseg) | All four fields are equal |
 | `BUKRS` | [`T001`](#t001) | BUKRS is equal |
+| `BLART` | [`T003`](#t003) | BLART is equal |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
 
 ## BSAS
 
@@ -683,6 +713,9 @@ Cleared items of G/L accounts
 | `BUKRS, BELNR, GJAHR` | [`BKPF`](#bkpf) | All three fields are equal |
 | `BUKRS, BELNR, GJAHR, BUZEI` | [`BSEG`](#bseg) | All four fields are equal |
 | `BUKRS` | [`T001`](#t001) | BUKRS is equal |
+| `BLART` | [`T003`](#t003) | BLART is equal |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
 
 ## GLT0
 
@@ -820,6 +853,16 @@ New general ledger: G/L account period totals (trial balance)
 | `SCNTR` | CHAR | 10 | Sender cost center |
 | `TIMESTAMP` | DEC | 15 | Time stamp of the record |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `RLDNR` | [`T881`](#t881) | RLDNR is equal |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `SEGMENT` | [`FAGL_SEGM`](#fagl_segm) | SEGMENT is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-idoc.md#tbdls) | LOGSYS is equal |
+
 ## FAGLFLEXA
 
 New general ledger: actual line items
@@ -887,6 +930,11 @@ New general ledger: actual line items
 |---|---|---|
 | `RBUKRS, BELNR, RYEAR` | [`BKPF`](#bkpf) | RBUKRS = BKPF.BUKRS, BELNR is equal, RYEAR = BKPF.GJAHR |
 | `SEGMENT` | [`FAGL_SEGM`](#fagl_segm) | SEGMENT is equal |
+| `RLDNR` | [`T881`](#t881) | RLDNR is equal |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
+| `BSCHL` | [`TBSL`](#tbsl) | BSCHL is equal |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-idoc.md#tbdls) | LOGSYS is equal |
 
 ## SKA1
 
@@ -917,6 +965,12 @@ G/L account master (chart of accounts level)
 | `XSPEA` | CHAR | 1 | Closed for account creation (X) |
 | `XSPEP` | CHAR | 1 | Blocked for planning (X) |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KTOPL` | [`T004`](#t004) | KTOPL is equal |
+
 ## SKAT
 
 G/L account names
@@ -939,6 +993,7 @@ G/L account names
 | Field | Table | Condition |
 |---|---|---|
 | `KTOPL, SAKNR` | [`SKA1`](#ska1) | Both fields are equal |
+| `KTOPL` | [`T004`](#t004) | KTOPL is equal |
 
 ## SKB1
 
@@ -998,6 +1053,8 @@ G/L account master (company code level)
 |---|---|---|
 | `SAKNR` | [`SKA1`](#ska1) | SAKNR is equal, KTOPL is the chart of accounts of the company code (T001) |
 | `BUKRS` | [`T001`](#t001) | BUKRS is equal |
+| `BUKRS, HBKID, HKTID` | [`T012K`](05-banka-odeme.md#t012k) | All three fields are equal |
+| `BUKRS, HBKID` | [`T012`](05-banka-odeme.md#t012) | Both fields are equal |
 
 ## T001
 
@@ -1086,6 +1143,14 @@ Company codes
 | Field | Table | Condition |
 |---|---|---|
 | `RCOMP` | [`T880`](#t880) | RCOMP is equal |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
+| `KTOPL` | [`T004`](#t004) | KTOPL is equal |
+| `PERIV` | [`T009`](#t009) | PERIV is equal |
+| `KKBER` | [`T014`](02-musteri-satici.md#t014) | KKBER is equal |
+| `FIKRS` | [`FM01`](22-butce-fon.md#fm01) | FIKRS is equal |
+| `FSTVA` | [`T004V`](#t004v) | FSTVA is equal |
+| `OPVAR` | [`T010O`](#t010o) | OPVAR is equal |
+| `UMKRS` | [`T007F`](#t007f) | UMKRS is equal |
 
 ## BSET
 
@@ -1306,6 +1371,12 @@ Periods of the fiscal year variant
 | `POPER` | NUMC | 3 | Posting period (3 digits) |
 | `RELJR` | CHAR | 2 | Fiscal year shift (-1, 0, +1) |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PERIV` | [`T009`](#t009) | PERIV is equal |
+
 ## BKDF
 
 Recurring accounting document data
@@ -1388,6 +1459,7 @@ Parked accounting document header
 | `AUSBK, BELNR, GJAHR` | [`VBSEGK`](#vbsegk) | All three fields are equal |
 | `BUKRS, BELNR, GJAHR` | [`BKPF`](#bkpf) | All three fields are equal |
 | `BUKRS` | [`T001`](#t001) | BUKRS is equal |
+| `BLART` | [`T003`](#t003) | BLART is equal |
 
 ## BSEC
 
@@ -1435,6 +1507,7 @@ One-time customer/vendor data
 | `BUKRS, BELNR, GJAHR` | [`BKPF`](#bkpf) | All three fields are equal |
 | `BUKRS, BELNR, GJAHR, BUZEI` | [`BSEG`](#bseg) | All four fields are equal |
 | `BUKRS` | [`T001`](#t001) | BUKRS is equal |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## FAGLBSAS
 
@@ -1475,6 +1548,9 @@ New general ledger: cleared G/L account items
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](#t001) | BUKRS is equal |
+| `BLART` | [`T003`](#t003) | BLART is equal |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
 
 ## FAGLBSIS
 
@@ -1515,6 +1591,9 @@ New general ledger: open G/L account items
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](#t001) | BUKRS is equal |
+| `BLART` | [`T003`](#t003) | BLART is equal |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
 
 ## FAGL_SEGM
 
@@ -1564,6 +1643,12 @@ Document splitting information
 |---|---|---|
 | `BUKRS` | [`T001`](#t001) | BUKRS is equal |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `SEGMENT` | [`FAGL_SEGM`](#fagl_segm) | SEGMENT is equal |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
+| `GSBER` | [`TGSB`](#tgsb) | GSBER is equal |
+| `FKBER` | [`TFKB`](#tfkb) | FKBER is equal |
+| `BSCHL` | [`TBSL`](#tbsl) | BSCHL is equal |
 
 ## KBLP
 
@@ -1595,6 +1680,7 @@ Earmarked funds document items
 |---|---|---|
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
 | `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR is equal |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
 
 ## T001B
 
@@ -1702,6 +1788,7 @@ Automatic account determination
 | Field | Table | Condition |
 |---|---|---|
 | `KTOPL` | [`T004`](#t004) | KTOPL is equal |
+| `BKLAS` | [`T025`](08-malzeme-stok.md#t025) | BKLAS is equal |
 
 ## T030H
 
@@ -1796,6 +1883,12 @@ Withholding tax codes and rates
 | `QSATZ` | DEC | 7,4 | Withholding tax rate |
 | `QPROZ` | DEC | 5,2 | Percentage of the base subject to withholding tax |
 | `QSCOD` | CHAR | 4 | Official withholding tax key |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## T074U
 
@@ -1898,6 +1991,7 @@ Customer items of the parked document
 | `AUSBK, BELNR, GJAHR` | [`VBKPF`](#vbkpf) | All three fields are equal |
 | `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR is equal |
 | `BUKRS` | [`T001`](#t001) | BUKRS is equal |
+| `BSCHL` | [`TBSL`](#tbsl) | BSCHL is equal |
 
 ## VBSEGK
 
@@ -1928,6 +2022,7 @@ Vendor items of the parked document
 | `AUSBK, BELNR, GJAHR` | [`VBKPF`](#vbkpf) | All three fields are equal |
 | `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR is equal |
 | `BUKRS` | [`T001`](#t001) | BUKRS is equal |
+| `BSCHL` | [`TBSL`](#tbsl) | BSCHL is equal |
 
 ## VBSEGS
 
@@ -1959,6 +2054,8 @@ G/L account items of the parked document
 | `AUSBK, BELNR, GJAHR` | [`VBKPF`](#vbkpf) | All three fields are equal |
 | `BUKRS, SAKNR` | [`SKB1`](#skb1) | Both fields are equal |
 | `BUKRS` | [`T001`](#t001) | BUKRS is equal |
+| `BSCHL` | [`TBSL`](#tbsl) | BSCHL is equal |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
 
 ## VBSET
 
@@ -2045,6 +2142,12 @@ Financial statement version names
 | `VERSN` | CHAR | 4 | Financial statement version |
 | `VSTXT` | CHAR | 50 | Name of the financial statement version |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `VERSN` | [`T011`](#t011) | VERSN is equal |
+
 ## T059ZT
 
 Withholding tax code names
@@ -2067,6 +2170,7 @@ Withholding tax code names
 | Field | Table | Condition |
 |---|---|---|
 | `LAND1, WITHT, WT_WITHCD` | [`T059Z`](#t059z) | All three fields are equal |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## T074T
 
@@ -2128,6 +2232,12 @@ Posting key names
 | `BSCHL` | CHAR | 2 | Posting key |
 | `UMSKZ` | CHAR | 1 | Special G/L indicator; blank means a normal posting |
 | `LTEXT` | CHAR | 20 | Long name |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BSCHL` | [`TBSL`](#tbsl) | BSCHL is equal |
 
 ## TFKBT
 
@@ -2232,6 +2342,7 @@ Payment card data of the accounting document
 |---|---|---|
 | `BUKRS` | [`T001`](#t001) | BUKRS is equal |
 | `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR is equal |
+| `CCINS` | [`TVCIN`](06-satis.md#tvcin) | CCINS is equal |
 
 ## BSE_CLR
 
@@ -2321,6 +2432,8 @@ New general ledger: plan line items
 | Field | Table | Condition |
 |---|---|---|
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `RLDNR` | [`T881`](#t881) | RLDNR is equal |
+| `SEGMENT` | [`FAGL_SEGM`](#fagl_segm) | SEGMENT is equal |
 
 ## FAGL_SPLINFO_VAL
 
@@ -2364,6 +2477,12 @@ G/L account keywords
 | `SAKNR` | CHAR | 10 | G/L account number |
 | `SCHLW` | CHAR | 30 | Search word |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KTOPL` | [`T004`](#t004) | KTOPL is equal |
+
 ## T001A
 
 Additional currencies of the company code
@@ -2386,6 +2505,7 @@ Additional currencies of the company code
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](#t001) | BUKRS is equal |
+| `KURST` | [`TCURV`](15-genel.md#tcurv) | KURST is equal |
 
 ## T001Z
 
@@ -2582,6 +2702,12 @@ Withholding tax types
 | `WT_BASE` | CHAR | 1 | How the base is calculated |
 | `WT_ACCPT` | CHAR | 1 | Accumulation type |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
+
 ## T059U
 
 Withholding tax type names
@@ -2603,6 +2729,7 @@ Withholding tax type names
 | Field | Table | Condition |
 |---|---|---|
 | `LAND1, WITHT` | [`T059P`](#t059p) | All fields are equal |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## T074
 
@@ -2629,6 +2756,7 @@ Special G/L accounts
 |---|---|---|
 | `KOART, UMSKZ` | [`T074U`](#t074u) | All fields are equal |
 | `KTOPL, SKONT` | [`SKA1`](#ska1) | KTOPL is equal, SKONT = SKA1.SAKNR |
+| `KTOPL` | [`T004`](#t004) | KTOPL is equal |
 
 ## T881
 
@@ -2677,6 +2805,12 @@ Ledgers (classic and new general ledger)
 | `VORTRAG` | CHAR | 1 | Balance is carried forward (X) |
 | `XCASH_LEDGER` | CHAR | 1 | Cash-basis ledger (X) |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-idoc.md#tbdls) | LOGSYS is equal |
+
 ## T881T
 
 Ledger names
@@ -2720,6 +2854,9 @@ Assignment of the ledger to company codes
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](#t001) | BUKRS is equal |
+| `RLDNR` | [`T881`](#t881) | RLDNR is equal |
+| `PERIV` | [`T009`](#t009) | PERIV is equal |
+| `KTOPL` | [`T004`](#t004) | KTOPL is equal |
 
 ## TTXD
 
@@ -2741,6 +2878,12 @@ Structure of the tax jurisdiction code
 | `LENG4` | NUMC | 2 | Length of level 4 |
 | `XEXTN` | CHAR | 1 | Tax is calculated in an external system (X) |
 | `RFCDEST` | CHAR | 32 | RFC destination |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `RFCDEST` | [`RFCDES`](20-sistem.md#rfcdes) | RFCDEST is equal |
 
 ## TTXJ
 
@@ -2829,6 +2972,8 @@ Asset items of the parked document
 |---|---|---|
 | `AUSBK, BELNR, GJAHR` | [`VBKPF`](#vbkpf) | All fields are equal |
 | `BUKRS, ANLN1, ANLN2` | [`ANLA`](04-duran-varlik.md#anla) | All fields are equal |
+| `BUKRS` | [`T001`](#t001) | BUKRS is equal |
+| `BSCHL` | [`TBSL`](#tbsl) | BSCHL is equal |
 
 ## GLT3
 
@@ -2868,6 +3013,7 @@ Period totals prepared for classic consolidation
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](#t001) | BUKRS is equal |
+| `RLDNR` | [`T881`](#t881) | RLDNR is equal |
 
 ## BSIP
 
@@ -2931,6 +3077,9 @@ Accounting document index by material
 | Field | Table | Condition |
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `BWKEY` | [`T001K`](08-malzeme-stok.md#t001k) | BWKEY is equal |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR is equal |
+| `BLART` | [`T003`](#t003) | BLART is equal |
 
 ## BSIW
 
@@ -2980,6 +3129,9 @@ Index of customer bills of exchange used
 |---|---|---|
 | `BUKRS` | [`T001`](#t001) | BUKRS is equal |
 | `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR is equal |
+| `BLART` | [`T003`](#t003) | BLART is equal |
+| `BSCHL` | [`TBSL`](#tbsl) | BSCHL is equal |
+| `GSBER` | [`TGSB`](#tgsb) | GSBER is equal |
 
 ## BSBW
 
@@ -3030,6 +3182,12 @@ Financial statement version: assignment of accounts to lines
 | `XSOLL` | CHAR | 1 | Debit balance is shown in this line (X) |
 | `XHABN` | CHAR | 1 | Credit balance is shown in this line (X) |
 | `XVERD` | CHAR | 1 | Line derivation indicator |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KTOPL` | [`T004`](#t004) | KTOPL is equal |
 
 ## FAGL_011PC
 
@@ -3171,6 +3329,15 @@ Accounting interface item
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `BUKRS, ANLN1, ANLN2` | [`ANLA`](04-duran-varlik.md#anla) | All three fields are equal |
+| `BLART` | [`T003`](#t003) | BLART is equal |
+| `BSCHL` | [`TBSL`](#tbsl) | BSCHL is equal |
+| `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR is equal |
+| `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR is equal |
+| `GSBER` | [`TGSB`](#tgsb) | GSBER is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
+| `BWART` | [`T156`](08-malzeme-stok.md#t156) | BWART is equal |
+| `HRKFT` | [`COKEY`](03-kontrol.md#cokey) | HRKFT is equal |
 
 ## ACCTCR
 
@@ -3275,6 +3442,7 @@ Foreign VAT registration numbers of the company code
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](#t001) | BUKRS is equal |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## T001Q
 
@@ -3411,6 +3579,7 @@ Field status group names
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](#t001) | BUKRS is equal |
+| `BUKRS, FSTAG` | [`T004F`](#t004f) | Both fields are equal |
 
 ## T004M
 
@@ -3459,6 +3628,12 @@ Field status variant names
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `FSTVA` | CHAR | 4 | Account field status variant |
 | `FSTXT` | CHAR | 25 | Name of the field status variant |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `FSTVA` | [`T004V`](#t004v) | FSTVA is equal |
 
 ## T007B
 
@@ -3535,6 +3710,12 @@ Reporting groups for tax base amounts
 | `BASGRUNO` | NUMC | 2 | Tax base group number |
 | `OPERA` | CHAR | 1 | Calculation operation (addition, subtraction) |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
+
 ## T007L
 
 Reporting groups for tax amounts
@@ -3553,6 +3734,12 @@ Reporting groups for tax amounts
 | `SHKZG_UMSV` | CHAR | 1 | Debit or credit balance indicator |
 | `STEGRUNO` | NUMC | 2 | Tax amount group number |
 | `OPERA` | CHAR | 1 | Calculation operation (addition, subtraction) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## T009C
 
@@ -3573,6 +3760,12 @@ Fiscal period names
 | `BDATJ` | NUMC | 4 | Posting year |
 | `KTEXT` | CHAR | 3 | Short name |
 | `LTEXT` | CHAR | 20 | Long name |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PERIV` | [`T009`](#t009) | PERIV is equal |
 
 ## T030B
 
@@ -3613,6 +3806,12 @@ Automatic posting accounts: general
 | `KONTH` | CHAR | 10 | G/L account for the credit entry |
 | `BEWAR` | CHAR | 3 | Transaction type (consolidation) |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KTOPL` | [`T004`](#t004) | KTOPL is equal |
+
 ## T030D
 
 Exchange rate difference accounts
@@ -3639,6 +3838,12 @@ Exchange rate difference accounts
 | `KHTRA` | CHAR | 10 | Translation gain account (group) |
 | `LSBEW` | CHAR | 10 | Valuation loss account |
 | `LHBEW` | CHAR | 10 | Valuation gain account |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KTOPL` | [`T004`](#t004) | KTOPL is equal |
 
 ## T030F
 
@@ -3684,6 +3889,12 @@ Account determination rules
 | `XBKLA` | CHAR | 1 | Account determination depends on the valuation class (X) |
 | `XDIKO` | CHAR | 1 | Debit and credit accounts are separate (X) |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KTOPL` | [`T004`](#t004) | KTOPL is equal |
+
 ## T030S
 
 Tax account changes
@@ -3702,6 +3913,12 @@ Tax account changes
 | `CURTP` | CHAR | 2 | Valuation area |
 | `KSOLL` | CHAR | 10 | Exchange rate loss account |
 | `KHABN` | CHAR | 10 | Exchange rate gain account |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KTOPL` | [`T004`](#t004) | KTOPL is equal |
 
 ## T053
 
@@ -3801,6 +4018,12 @@ Withholding tax types (classic)
 | `LAND1` | CHAR | 3 | Country key |
 | `QSREC` | CHAR | 2 | Recipient type |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
+
 ## T059B
 
 Withholding tax type names (classic)
@@ -3818,6 +4041,13 @@ Withholding tax type names (classic)
 | `LAND1` | CHAR | 3 | Country key |
 | `QSREC` | CHAR | 2 | Recipient type |
 | `RCTXT` | CHAR | 30 | Name of the withholding tax type |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LAND1, QSREC` | [`T059A`](#t059a) | Both fields are equal |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## T059Q
 
@@ -3844,6 +4074,13 @@ Withholding tax codes (classic)
 | `BLAND` | CHAR | 3 | Region / state code |
 | `FPRCD` | CHAR | 3 | Province tax code |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LAND1, BLAND` | [`T005S`](15-genel.md#t005s) | Both fields are equal |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
+
 ## T059K
 
 Extended withholding tax: account attributes
@@ -3859,6 +4096,12 @@ Extended withholding tax: account attributes
 | `WITHT` | CHAR | 2 | Withholding tax type |
 | `KTOSL` | CHAR | 3 | Account determination transaction key |
 | `WT_USE` | CHAR | 1 | Purpose of the row |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## T059D
 
@@ -3876,6 +4119,13 @@ Withholding tax exemption reasons
 | `WITHT` | CHAR | 2 | Withholding tax type |
 | `QSREC` | CHAR | 2 | Recipient type |
 | `RCTXT` | CHAR | 30 | Name of the withholding tax type |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LAND1, WITHT, QSREC` | [`T059C`](#t059c) | All three fields are equal |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## T059F
 
@@ -3900,6 +4150,12 @@ Withholding tax calculation formulas
 | `QMBAB` | CURR | 13,2 | Amount deducted from the base |
 | `QMBAR` | CURR | 13,2 | Reduced form of the amount deducted |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
+
 ## T059C
 
 Extended withholding tax: vendor category
@@ -3915,6 +4171,12 @@ Extended withholding tax: vendor category
 | `WITHT` | CHAR | 2 | Withholding tax type |
 | `QSREC` | CHAR | 2 | Recipient type |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
+
 ## T059O
 
 Official withholding tax keys
@@ -3929,6 +4191,12 @@ Official withholding tax keys
 | `LAND1` | CHAR | 3 | Country key |
 | `WT_QSCOD` | CHAR | 4 | Official withholding tax key |
 | `TEXT40` | CHAR | 40 | Description |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## GLSPC
 
@@ -4020,6 +4288,22 @@ Profit center accounting line items (general structure)
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
 | `ANLN1` | [`ANLA`](04-duran-varlik.md#anla) | ANLN1 is equal |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | Both fields are equal |
+| `RLDNR` | [`T881`](#t881) | RLDNR is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
+| `GSBER` | [`TGSB`](#tgsb) | GSBER is equal |
+| `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `BWKEY` | [`T001K`](08-malzeme-stok.md#t001k) | BWKEY is equal |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR is equal |
+| `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR is equal |
+| `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR is equal |
+| `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN is equal |
+| `FKART` | [`TVFK`](06-satis.md#tvfk) | FKART is equal |
+| `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG is equal |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG is equal |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART is equal |
+| `VKGRP` | [`TVKGR`](06-satis.md#tvkgr) | VKGRP is equal |
+| `VKBUR` | [`TVBUR`](06-satis.md#tvbur) | VKBUR is equal |
 
 ## GLPPC
 
@@ -4109,6 +4393,17 @@ Profit center accounting plan line items
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
 | `ANLN1` | [`ANLA`](04-duran-varlik.md#anla) | ANLN1 is equal |
+| `RLDNR` | [`T881`](#t881) | RLDNR is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
+| `GSBER` | [`TGSB`](#tgsb) | GSBER is equal |
+| `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `BWKEY` | [`T001K`](08-malzeme-stok.md#t001k) | BWKEY is equal |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR is equal |
+| `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR is equal |
+| `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG is equal |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG is equal |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART is equal |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-idoc.md#tbdls) | LOGSYS is equal |
 
 ## GLT1
 
@@ -4160,6 +4455,8 @@ Local ledger period totals (special purpose ledger)
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](#t001) | BUKRS is equal |
+| `RLDNR` | [`T881`](#t881) | RLDNR is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
 
 ## GLT2
 
@@ -4207,6 +4504,12 @@ Consolidation preparation ledger totals
 | `ASLVT` | QUAN | 15,3 | Additional quantity carried forward |
 | `ASL01` | QUAN | 15,3 | Period 1 additional quantity |
 | `AUNIT` | UNIT | 3 | Unit of the additional quantity |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `RLDNR` | [`T881`](#t881) | RLDNR is equal |
 
 ## GLS1
 
@@ -4272,6 +4575,9 @@ Local ledger actual line items (special purpose ledger)
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](#t001) | BUKRS is equal |
+| `RLDNR` | [`T881`](#t881) | RLDNR is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-idoc.md#tbdls) | LOGSYS is equal |
 
 ## GLP0
 
@@ -4325,6 +4631,8 @@ Classic general ledger plan line items
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](#t001) | BUKRS is equal |
+| `RLDNR` | [`T881`](#t881) | RLDNR is equal |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-idoc.md#tbdls) | LOGSYS is equal |
 
 ## GLP1
 
@@ -4394,6 +4702,9 @@ Local ledger plan line items (special purpose ledger)
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](#t001) | BUKRS is equal |
+| `RLDNR` | [`T881`](#t881) | RLDNR is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-idoc.md#tbdls) | LOGSYS is equal |
 
 ## ACEOBJ
 
@@ -4460,6 +4771,7 @@ Distribution of customer open items to business area and profit center
 | `BUKRS` | [`T001`](#t001) | BUKRS is equal |
 | `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR is equal |
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `GSBER` | [`TGSB`](#tgsb) | GSBER is equal |
 
 ## BFOK_A
 
@@ -4503,6 +4815,7 @@ Distribution of vendor open items to business area and profit center
 | `BUKRS` | [`T001`](#t001) | BUKRS is equal |
 | `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR is equal |
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `GSBER` | [`TGSB`](#tgsb) | GSBER is equal |
 
 ## BFIT_A
 
@@ -4543,6 +4856,7 @@ G/L account items in balance sheet adjustment
 |---|---|---|
 | `BUKRS` | [`T001`](#t001) | BUKRS is equal |
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `GSBER` | [`TGSB`](#tgsb) | GSBER is equal |
 
 ## BWPOS
 
@@ -4610,6 +4924,13 @@ Foreign currency valuation of open items
 | `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR is equal |
 | `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR is equal |
 | `BUKRS` | [`T001`](#t001) | BUKRS is equal |
+| `ZBUKR` | [`T042B`](05-banka-odeme.md#t042b) | ZBUKR is equal |
+| `GSBER` | [`TGSB`](#tgsb) | GSBER is equal |
+| `BLART` | [`T003`](#t003) | BLART is equal |
+| `BSCHL` | [`TBSL`](#tbsl) | BSCHL is equal |
+| `MSCHL` | [`T040`](05-banka-odeme.md#t040) | MSCHL is equal |
+| `MANSP` | [`T040S`](05-banka-odeme.md#t040s) | MANSP is equal |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## AGKO
 
@@ -4692,6 +5013,10 @@ Index of customer bills of exchange
 | `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR is equal |
 | `SAKNR` | [`SKB1`](#skb1) | SAKNR is equal |
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `BSCHL` | [`TBSL`](#tbsl) | BSCHL is equal |
+| `BLART` | [`T003`](#t003) | BLART is equal |
+| `GSBER` | [`TGSB`](#tgsb) | GSBER is equal |
+| `KKBER` | [`T014`](02-musteri-satici.md#t014) | KKBER is equal |
 
 ## VBSEC
 
@@ -4741,6 +5066,12 @@ One-time account data in the parked document
 | `BKREF` | CHAR | 20 | Reference text for the bank account |
 | `ANRED` | CHAR | 15 | Form of address (Mr., Ms., Company) |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
+
 ## T021T
 
 Line item list layout names
@@ -4759,6 +5090,12 @@ Line item list layout names
 | `VARNR` | CHAR | 3 | Item layout |
 | `VRBEZ` | CHAR | 35 | Name of the location |
 | `LTEXT` | CHAR | 132 | Column heading |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LSTCL, VARNR` | [`T021Z`](#t021z) | Both fields are equal |
 
 ## T021Z
 

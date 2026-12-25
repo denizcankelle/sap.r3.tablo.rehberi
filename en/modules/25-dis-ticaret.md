@@ -55,6 +55,12 @@ Incompleteness list of foreign trade data
 | `UVEXI` | CHAR | 2 | Incompleteness checking procedure |
 | `BELNR` | CHAR | 10 | Document number |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `EXNUM` | [`EIKP`](07-satinalma.md#eikp) | EXNUM is equal |
+
 ## T604
 
 Commodity codes and foreign trade statistical numbers
@@ -71,6 +77,12 @@ Commodity codes and foreign trade statistical numbers
 | `BEMEH` | UNIT | 3 | Additional (statistical) unit of measure |
 | `IMPMA` | UNIT | 3 | Second unit of measure |
 | `MINOL` | CHAR | 1 | Petroleum product indicator |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## T604T
 
@@ -99,6 +111,7 @@ Commodity code texts
 | Field | Table | Condition |
 |---|---|---|
 | `LAND1, STAWN` | [`T604`](#t604) | All fields are equal |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## T604F
 
@@ -113,6 +126,12 @@ Import control codes
 | `MANDT` | CLNT | 3 | Client |
 | `LAND1` | CHAR | 3 | Country key |
 | `STEUC` | CHAR | 16 | Customs tariff (commodity) code |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## T604N
 
@@ -134,6 +153,13 @@ Import control code names
 | `TEXT4` | CHAR | 60 | Text, line 4 |
 | `TEXT5` | CHAR | 60 | Text, line 5 |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LAND1, STEUC` | [`T604F`](#t604f) | Both fields are equal |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
+
 ## T605
 
 Foreign trade business transaction types
@@ -147,6 +173,12 @@ Foreign trade business transaction types
 | `MANDT` | CLNT | 3 | Client |
 | `LAND1` | CHAR | 3 | Country key |
 | `EXART` | CHAR | 2 | Transaction type (foreign trade statistics) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## T605T
 
@@ -173,6 +205,7 @@ Foreign trade business transaction type names
 | Field | Table | Condition |
 |---|---|---|
 | `LAND1, EXART` | [`T605`](#t605) | All fields are equal |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## T606
 
@@ -195,6 +228,13 @@ Export license types
 | `EXTRA` | CHAR | 1 | Included in the Extrastat declaration (X) |
 | `KURST` | CHAR | 4 | Exchange rate type (M: Average) |
 | `TXTGR` | CHAR | 2 | Text determination procedure |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `GEGRU` | [`T606G`](#t606g) | GEGRU is equal |
+| `KURST` | [`TCURV`](15-genel.md#tcurv) | KURST is equal |
 
 ## T606T
 
@@ -251,6 +291,12 @@ Legal control regulation names
 | `GEGRU` | CHAR | 2 | Legal regulation |
 | `BEZEI` | CHAR | 20 | Description |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `GEGRU` | [`T606G`](#t606g) | GEGRU is equal |
+
 ## T610B
 
 Customs approval numbers
@@ -267,6 +313,12 @@ Customs approval numbers
 | `VEREI` | NUMC | 1 | Direction of the goods (receipt, issue) |
 | `BWITP` | CHAR | 2 | Customs approval type |
 | `BWDAT` | DATS | 8 | Validity date of the customs approval |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## T610O
 
@@ -305,6 +357,12 @@ Export and import procedures
 | `ZOLLA` | CHAR | 6 | Customs office of exit |
 | `AZOST` | CHAR | 1 | Customs office type |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
+
 ## T615T
 
 Procedure names
@@ -330,6 +388,7 @@ Procedure names
 | Field | Table | Condition |
 |---|---|---|
 | `LAND1, ZOLLA` | [`T615`](#t615) | All fields are equal |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## T616
 
@@ -346,6 +405,12 @@ Export and import procedure categories
 | `EXPRF` | CHAR | 8 | Export or import procedure |
 | `DIAEX` | CHAR | 1 | Used in export documents (X) |
 | `DIAIM` | CHAR | 1 | Used in import documents (X) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## T616T
 
@@ -374,6 +439,7 @@ Procedure category names
 | Field | Table | Condition |
 |---|---|---|
 | `LAND1, EXPRF` | [`T616`](#t616) | All fields are equal |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## T618
 
@@ -388,6 +454,12 @@ Modes of transport (foreign trade)
 | `MANDT` | CLNT | 3 | Client |
 | `LAND1` | CHAR | 3 | Country key |
 | `EXPVZ` | CHAR | 1 | Mode of transport at the border |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## T618T
 
@@ -410,6 +482,7 @@ Mode of transport names
 | Field | Table | Condition |
 |---|---|---|
 | `LAND1, EXPVZ` | [`T618`](#t618) | All fields are equal |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## T607A
 
@@ -461,6 +534,8 @@ Financial document (letter of credit, guarantee) master record
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR is equal |
+| `AKART` | [`T607A`](#t607a) | AKART is equal |
+| `INCO1` | [`TINC`](06-satis.md#tinc) | INCO1 is equal |
 
 ## AKKB
 
@@ -543,6 +618,7 @@ Export license master record
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `VBELN` | [`VBAK`](06-satis.md#vbak) | VBELN is equal |
+| `GEGRU` | [`T606G`](#t606g) | GEGRU is equal |
 
 ## VBEX
 
@@ -573,6 +649,7 @@ Export control data of the sales document
 | Field | Table | Condition |
 |---|---|---|
 | `VBELN` | [`VBAK`](06-satis.md#vbak) | VBELN is equal |
+| `GEGRU` | [`T606G`](#t606g) | GEGRU is equal |
 
 ## VBKK
 
@@ -595,6 +672,7 @@ Export document for letters of credit
 | Field | Table | Condition |
 |---|---|---|
 | `VBELN` | [`VBAK`](06-satis.md#vbak) | VBELN is equal |
+| `AKART` | [`T607A`](#t607a) | AKART is equal |
 
 ## WBHK
 
@@ -677,6 +755,19 @@ Trading contract header (Global Trade)
 |---|---|---|
 | `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR is equal |
 | `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG is equal |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG is equal |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART is equal |
+| `KURST` | [`TCURV`](15-genel.md#tcurv) | KURST is equal |
+| `AUGRU` | [`TVAU`](06-satis.md#tvau) | AUGRU is equal |
+| `ABSSC` | [`T691M`](02-musteri-satici.md#t691m) | ABSSC is equal |
+| `LCNUM` | [`AKKP`](#akkp) | LCNUM is equal |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-idoc.md#tbdls) | LOGSYS is equal |
+| `EXNUM` | [`EIKP`](07-satinalma.md#eikp) | EXNUM is equal |
+| `VKGRP` | [`TVKGR`](06-satis.md#tvkgr) | VKGRP is equal |
+| `VKBUR` | [`TVBUR`](06-satis.md#tvbur) | VKBUR is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
+| `KKBER` | [`T014`](02-musteri-satici.md#t014) | KKBER is equal |
+| `GRUPP` | [`T035`](05-banka-odeme.md#t035) | GRUPP is equal |
 
 ## WBHI
 
@@ -768,6 +859,19 @@ Trading contract item
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
 | `TKONN` | [`WBHK`](#wbhk) | TKONN is equal |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | Both fields are equal |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR is equal |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL is equal |
+| `ABGRU` | [`TVAG`](06-satis.md#tvag) | ABGRU is equal |
+| `PRODH` | [`T179`](08-malzeme-stok.md#t179) | PRODH is equal |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `MVGR1` | [`TVM1`](06-satis.md#tvm1) | MVGR1 is equal |
+| `MVGR2` | [`TVM2`](06-satis.md#tvm2) | MVGR2 is equal |
+| `MVGR3` | [`TVM3`](06-satis.md#tvm3) | MVGR3 is equal |
+| `MVGR4` | [`TVM4`](06-satis.md#tvm4) | MVGR4 is equal |
+| `MVGR5` | [`TVM5`](06-satis.md#tvm5) | MVGR5 is equal |
+| `PSTYP` | [`T163`](07-satinalma.md#t163) | PSTYP is equal |
 
 ## WBHD
 
@@ -818,6 +922,9 @@ Trading contract business data
 |---|---|---|
 | `EKORG` | [`T024E`](07-satinalma.md#t024e) | EKORG is equal |
 | `TKONN` | [`WBHK`](#wbhk) | TKONN is equal |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP is equal |
+| `LCNUM` | [`AKKP`](#akkp) | LCNUM is equal |
+| `ABSSC` | [`T691M`](02-musteri-satici.md#t691m) | ABSSC is equal |
 
 ## WBHE
 
@@ -921,3 +1028,4 @@ Trading contract partners
 | `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR is equal |
 | `PERNR` | [`PA0001`](14-insan-kaynaklari.md#pa0001) | PERNR is equal |
 | `TKONN` | [`WBHK`](#wbhk) | TKONN is equal |
+| `PARVW` | [`TPAR`](06-satis.md#tpar) | PARVW is equal |

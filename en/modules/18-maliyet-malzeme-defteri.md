@@ -67,6 +67,7 @@ Material ledger header
 |---|---|---|
 | `MATNR, BWKEY, BWTAR` | [`MBEW`](08-malzeme-stok.md#mbew) | All three fields are equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `SOBKZ` | [`T148`](08-malzeme-stok.md#t148) | SOBKZ is equal |
 
 ## CKMLPP
 
@@ -242,6 +243,7 @@ Unit cost estimate header
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
 
 ## CKIT
 
@@ -350,6 +352,7 @@ Costing runs
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
 
 ## KEPH
 
@@ -486,6 +489,8 @@ Material ledger document item
 | `BELNR, KJAHR` | [`MLHD`](#mlhd) | All fields are equal |
 | `KALNR` | [`CKMLHD`](#ckmlhd) | KALNR is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `BWKEY` | [`T001K`](08-malzeme-stok.md#t001k) | BWKEY is equal |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR is equal |
 
 ## MLKEPH
 
@@ -536,6 +541,12 @@ Material ledger document: quantities
 | `BUDAT` | DATS | 8 | Posting date |
 | `BKLAS` | CHAR | 4 | Valuation class |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BKLAS` | [`T025`](08-malzeme-stok.md#t025) | BKLAS is equal |
+
 ## TCK19A
 
 Quantity structure settings of the costing variant
@@ -578,6 +589,12 @@ Cost components
 | `INVSR` | CHAR | 1 | Used in the inventory value for tax purposes (X) |
 | `GEWZS` | CHAR | 1 | Included in the transfer price surcharge (X) |
 | `WAELZ` | CHAR | 1 | Rolled up to the higher level (X) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ELEHK` | [`TCKH4`](#tckh4) | ELEHK is equal |
 
 ## TCKH4
 
@@ -632,6 +649,13 @@ Accounting document index by material
 | `VKSAL` | CURR | 13,2 | Stock value at sales price |
 | `VKWRT` | CURR | 13,2 | Value at sales price |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BWKEY` | [`T001K`](08-malzeme-stok.md#t001k) | BWKEY is equal |
+| `SOBKZ` | [`T148`](08-malzeme-stok.md#t148) | SOBKZ is equal |
+
 ## CKMLCT
 
 Currency and valuation types of the valuation area
@@ -646,6 +670,12 @@ Currency and valuation types of the valuation area
 | `BWKEY` | CHAR | 4 | Valuation area |
 | `CURTP` | CHAR | 2 | Currency type (10: Company code) |
 | `WAERS` | CUKY | 5 | Currency |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BWKEY` | [`T001K`](08-malzeme-stok.md#t001k) | BWKEY is equal |
 
 ## CKMLPR
 
@@ -727,6 +757,8 @@ Material ledger: order history items
 |---|---|---|
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `HRKFT` | [`COKEY`](03-kontrol.md#cokey) | HRKFT is equal |
+| `BWART` | [`T156`](08-malzeme-stok.md#t156) | BWART is equal |
 
 ## CKRCO
 
@@ -756,6 +788,8 @@ Summarization object
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
 
 ## TCKH1
 
@@ -772,6 +806,12 @@ Cost component names
 | `ELEHK` | CHAR | 2 | Cost component structure |
 | `ELEMT` | NUMC | 3 | Cost component number |
 | `TXELE` | CHAR | 20 | Name of the cost component |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ELEHK, ELEMT` | [`TCKH3`](#tckh3) | Both fields are equal |
 
 ## TCKH2
 
@@ -791,6 +831,14 @@ Assignment of cost element intervals to cost components
 | `ABKAT` | NUMC | 2 | Variance category |
 | `KSTAB` | CHAR | 10 | Last cost element |
 | `ELEMT` | NUMC | 3 | Cost component number |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KTOPL` | [`T004`](01-finans.md#t004) | KTOPL is equal |
+| `ELEHK` | [`TCKH4`](#tckh4) | ELEHK is equal |
+| `HRKFT` | [`COKEY`](03-kontrol.md#cokey) | HRKFT is equal |
 
 ## CKML1
 
@@ -847,6 +895,8 @@ Material ledger header (old version)
 | Field | Table | Condition |
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `BWKEY` | [`T001K`](08-malzeme-stok.md#t001k) | BWKEY is equal |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR is equal |
 
 ## CKMLW
 
@@ -867,6 +917,12 @@ Material ledger currencies of the valuation area
 | `WAERS_1` | CUKY | 5 | Currency 1 |
 | `WAERS_2` | CUKY | 5 | Currency 2 |
 | `WAERS_3` | CUKY | 5 | Currency 3 |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BWKEY` | [`T001K`](08-malzeme-stok.md#t001k) | BWKEY is equal |
 
 ## CKKS
 
@@ -896,6 +952,13 @@ Unit costing header
 | `TFACT` | DEC | 9 | Ratio of the target currency |
 | `STFLG` | CHAR | 1 | Cost estimate was marked (X) |
 | `BZOBJ` | CHAR | 1 | Reference object (0: Material) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
+| `KURST` | [`TCURV`](15-genel.md#tcurv) | KURST is equal |
 
 ## CKPS
 
@@ -931,6 +994,7 @@ Unit costing items
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
 
 ## CKBS
 
@@ -981,6 +1045,8 @@ Base planning object
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## CKHT
 
@@ -1019,6 +1085,12 @@ Costing model
 | `MODEL` | CHAR | 10 | Costing model |
 | `KOKRS` | CHAR | 4 | Controlling area |
 | `BZOBJ` | CHAR | 1 | Reference object (0: Material) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
 
 ## KALM
 
@@ -1086,6 +1158,14 @@ Costing run materials
 | `VBELN` | [`VBAK`](06-satis.md#vbak) | VBELN is equal |
 | `PSPNR` | [`PRPS`](12-proje.md#prps) | PSPNR is equal |
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `PLNTY, PLNNR, PLNAL` | [`PLKO`](09-uretim.md#plko) | All three fields are equal |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR is equal |
+| `STLAN` | [`T416`](09-uretim.md#t416) | STLAN is equal |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP is equal |
+| `LABOR` | [`T024L`](08-malzeme-stok.md#t024l) | LABOR is equal |
+| `CUOBJ` | [`INOB`](08-malzeme-stok.md#inob) | CUOBJ is equal |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART is equal |
+| `MTART` | [`T134`](08-malzeme-stok.md#t134) | MTART is equal |
 
 ## KALO
 
@@ -1149,3 +1229,11 @@ Mixed costing objects
 | `VBELN` | [`VBAK`](06-satis.md#vbak) | VBELN is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `PLNTY, PLNNR, PLNAL` | [`PLKO`](09-uretim.md#plko) | All three fields are equal |
+| `STLAN` | [`T416`](09-uretim.md#t416) | STLAN is equal |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR is equal |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP is equal |
+| `LABOR` | [`T024L`](08-malzeme-stok.md#t024l) | LABOR is equal |
+| `CUOBJ` | [`INOB`](08-malzeme-stok.md#inob) | CUOBJ is equal |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART is equal |
+| `MTART` | [`T134`](08-malzeme-stok.md#t134) | MTART is equal |

@@ -80,6 +80,8 @@ Satış istatistiği: müşteri
 | `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR eşit |
 | `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG eşit |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART eşit |
 
 ## S012
 
@@ -126,6 +128,9 @@ Satınalma istatistiği: satınalma geneli
 | `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL eşit |
+| `INFNR` | [`EINA`](07-satinalma.md#eina) | INFNR eşit |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## S003
 
@@ -168,6 +173,9 @@ Satış istatistiği: satış organizasyonu
 | `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG eşit |
 | `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG eşit |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART eşit |
+| `BZIRK` | [`T171`](06-satis.md#t171) | BZIRK eşit |
 
 ## S004
 
@@ -206,6 +214,7 @@ Satış istatistiği: malzeme
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG eşit |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG eşit |
 
 ## S011
 
@@ -240,6 +249,7 @@ Satınalma istatistiği: satınalma grubu
 |---|---|---|
 | `EKORG` | [`T024E`](07-satinalma.md#t024e) | EKORG eşit |
 | `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR eşit |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP eşit |
 
 ## S013
 
@@ -275,6 +285,8 @@ Satıcı değerlendirme istatistiği
 | `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `INFNR` | [`EINA`](07-satinalma.md#eina) | INFNR eşit |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV eşit |
 
 ## S031
 
@@ -311,6 +323,7 @@ Stok istatistiği: hareketler
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | İki alan da eşit |
 
 ## S032
 
@@ -345,6 +358,9 @@ Stok istatistiği: güncel stok
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | İki alan da eşit |
+| `MTART` | [`T134`](08-malzeme-stok.md#t134) | MTART eşit |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL eşit |
 
 ## S033
 
@@ -382,6 +398,7 @@ Stok istatistiği: tek tek hareketler
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | İki alan da eşit |
 
 ## S039
 
@@ -426,6 +443,12 @@ Stok istatistiği: stok ve ihtiyaç analizi
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | İki alan da eşit |
+| `DISMM` | [`T438A`](09-uretim.md#t438a) | DISMM eşit |
+| `MTART` | [`T134`](08-malzeme-stok.md#t134) | MTART eşit |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART eşit |
 
 ## S076
 
@@ -451,6 +474,12 @@ Satış ve operasyon planlama (SOP) değerleri
 | `VWDAT` | NUMC | 10 | Yönetim verisinin iç numarası |
 | `BASME` | UNIT | 3 | Temel ölçü birimi |
 | `ABSAT` | FLTP | 16,16 | Satış miktarı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV eşit |
 
 ## S005
 
@@ -482,6 +511,14 @@ Satış istatistiği: sevkiyat yeri, rota ve nakliyeci
 | `RLNTGEW` | QUAN | 15,3 | İadelerin net ağırlığı |
 | `PERIV` | CHAR | 2 | Mali yıl varyantı |
 | `VWDAT` | NUMC | 10 | Yönetim verisinin iç numarası |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `VSTEL` | [`TVST`](06-satis.md#tvst) | VSTEL eşit |
+| `ROUTE` | [`TVRO`](16-nakliye.md#tvro) | ROUTE eşit |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV eşit |
 
 ## S006
 
@@ -529,6 +566,9 @@ Satış istatistiği: satış temsilcisi
 | `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG eşit |
 | `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG eşit |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART eşit |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV eşit |
 
 ## S014
 
@@ -567,6 +607,9 @@ Satış faaliyeti istatistiği: belgeler
 |---|---|---|
 | `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG eşit |
 | `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR eşit |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG eşit |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART eşit |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV eşit |
 
 ## S015
 
@@ -617,6 +660,10 @@ Satınalma primi (sonraki hesaplaşma) istatistiği
 | `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `EKORG` | [`T024E`](07-satinalma.md#t024e) | EKORG eşit |
+| `KNUMA` | [`KONA`](06-satis.md#kona) | KNUMA eşit |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL eşit |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP eşit |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV eşit |
 
 ## S021
 
@@ -667,6 +714,7 @@ Satınalma primi (sonraki hesaplaşma) istatistiği
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV eşit |
 
 ## S022
 
@@ -744,6 +792,10 @@ Satınalma primi (sonraki hesaplaşma) istatistiği
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
+| `KAPAR` | [`TC26`](09-uretim.md#tc26) | KAPAR eşit |
+| `PLNUM` | [`PLAF`](09-uretim.md#plaf) | PLNUM eşit |
+| `KAPID` | [`KAKO`](09-uretim.md#kako) | KAPID eşit |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV eşit |
 
 ## S023
 
@@ -781,6 +833,7 @@ Satınalma primi (sonraki hesaplaşma) istatistiği
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV eşit |
 
 ## S024
 
@@ -817,6 +870,7 @@ Satınalma primi (sonraki hesaplaşma) istatistiği
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV eşit |
 
 ## S025
 
@@ -857,6 +911,7 @@ Satınalma primi (sonraki hesaplaşma) istatistiği
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV eşit |
 
 ## S026
 
@@ -894,6 +949,7 @@ Satınalma primi (sonraki hesaplaşma) istatistiği
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV eşit |
 
 ## S027
 
@@ -934,6 +990,7 @@ Satınalma primi (sonraki hesaplaşma) istatistiği
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV eşit |
 
 ## S028
 
@@ -974,6 +1031,7 @@ Satınalma primi (sonraki hesaplaşma) istatistiği
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV eşit |
 
 ## S034
 
@@ -1013,6 +1071,8 @@ Stok istatistiği: parti hareketleri
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | İki alan da eşit |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV eşit |
 
 ## S035
 
@@ -1044,6 +1104,7 @@ Stok istatistiği: parti stokları
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | İki alan da eşit |
 
 ## S061
 
@@ -1090,6 +1151,8 @@ Bakım istatistiği: yerleşim ve planlama
 |---|---|---|
 | `TPLNR` | [`IFLOT`](11-bakim.md#iflot) | TPLNR eşit |
 | `EQUNR` | [`EQUI`](11-bakim.md#equi) | EQUNR eşit |
+| `IWERK` | [`T399I`](11-bakim.md#t399i) | IWERK eşit |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV eşit |
 
 ## S065
 
@@ -1127,6 +1190,12 @@ Bakım istatistiği: nesneler
 | `IADIENKOS` | CURR | 15,2 | Fiili hizmet maliyeti |
 | `IAERTRAG` | CURR | 15,2 | Fiili gelir |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV eşit |
+
 ## S070
 
 Bakım istatistiği: arızalar
@@ -1160,6 +1229,7 @@ Bakım istatistiği: arızalar
 |---|---|---|
 | `TPLNR` | [`IFLOT`](11-bakim.md#iflot) | TPLNR eşit |
 | `EQUNR` | [`EQUI`](11-bakim.md#equi) | EQUNR eşit |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV eşit |
 
 ## S090
 
@@ -1203,6 +1273,9 @@ Depo istatistiği: depoya giriş ve çıkışlar
 | `LGNUM` | [`T300`](13-depo.md#t300) | LGNUM eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | İki alan da eşit |
+| `LGNUM, LGTYP` | [`T301`](13-depo.md#t301) | İki alan da eşit |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV eşit |
 
 ## S094
 
@@ -1245,6 +1318,8 @@ Stok ve ihtiyaç istatistiği
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `DISMM` | [`T438A`](09-uretim.md#t438a) | DISMM eşit |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV eşit |
 
 ## S097
 
@@ -1279,6 +1354,8 @@ Kalite bildirimi istatistiği: malzeme
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `QMART` | [`TQ80`](10-kalite.md#tq80) | QMART eşit |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV eşit |
 
 ## S098
 
@@ -1314,6 +1391,8 @@ Kalite bildirimi istatistiği: satıcı
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `QMART` | [`TQ80`](10-kalite.md#tq80) | QMART eşit |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV eşit |
 
 ## S099
 
@@ -1349,3 +1428,5 @@ Kalite bildirimi istatistiği: müşteri
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `QMART` | [`TQ80`](10-kalite.md#tq80) | QMART eşit |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV eşit |

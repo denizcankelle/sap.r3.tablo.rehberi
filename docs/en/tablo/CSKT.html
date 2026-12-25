@@ -17,6 +17,7 @@
 <nav><a href="../">SAP R/3 (ECC) Table Guide</a> / <a href="../tablolar.html#m2">Controlling (Cost Accounting)</a></nav>
 <h1><code>CSKT</code> table</h1>
 <p>Cost center names. Part of the Controlling (Cost Accounting) module in the SAP R/3 (ECC) database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 2</a></p>
 <p>Primary key: <code>MANDT, SPRAS, KOKRS, KOSTL, DATBI</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -31,7 +32,10 @@
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>KOKRS, KOSTL, DATBI</code></td><td><a href="CSKS.html"><code>CSKS</code></a></td><td>All three fields are equal</td></tr>
+<tr><td><code>KOKRS</code></td><td><a href="TKA01.html"><code>TKA01</code></a></td><td>KOKRS is equal</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Cost%20center%20expenses">Cost center expenses</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/sap-ecc-masraf-yeri-giderleri.html">SAP ECC: cost center expenses SQL query (COSP, COSS)</a></li></ul>
 <p><a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/blob/main/en/modules/03-kontrol.md#cskt">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.r3.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and R/3 are trademarks of SAP SE.</p>

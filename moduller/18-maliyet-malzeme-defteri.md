@@ -67,6 +67,7 @@ Malzeme defteri başlığı
 |---|---|---|
 | `MATNR`, `BWKEY`, `BWTAR` | [`MBEW`](08-malzeme-stok.md#mbew) | Üç alan da eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `SOBKZ` | [`T148`](08-malzeme-stok.md#t148) | SOBKZ eşit |
 
 ## CKMLPP
 
@@ -242,6 +243,7 @@ Birim maliyet tahmini başlığı
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
 
 ## CKIT
 
@@ -350,6 +352,7 @@ Toplu maliyetleme çalıştırmaları
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
 
 ## KEPH
 
@@ -486,6 +489,8 @@ Malzeme defteri belgesi kalemi
 | `BELNR`, `KJAHR` | [`MLHD`](#mlhd) | Alanların hepsi eşit |
 | `KALNR` | [`CKMLHD`](#ckmlhd) | KALNR eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `BWKEY` | [`T001K`](08-malzeme-stok.md#t001k) | BWKEY eşit |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR eşit |
 
 ## MLKEPH
 
@@ -536,6 +541,12 @@ Malzeme defteri belgesi: miktarlar
 | `BUDAT` | DATS | 8 | Kayıt tarihi |
 | `BKLAS` | CHAR | 4 | Değerleme sınıfı |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `BKLAS` | [`T025`](08-malzeme-stok.md#t025) | BKLAS eşit |
+
 ## TCK19A
 
 Maliyetleme varyantına bağlı miktar yapısı ayarları
@@ -578,6 +589,12 @@ Maliyet bileşenleri
 | `INVSR` | CHAR | 1 | Vergisel envanter değerinde kullanılır (X) |
 | `GEWZS` | CHAR | 1 | Transfer fiyatı eklentisine girer (X) |
 | `WAELZ` | CHAR | 1 | Üst seviyeye taşınır (X) |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ELEHK` | [`TCKH4`](#tckh4) | ELEHK eşit |
 
 ## TCKH4
 
@@ -632,6 +649,13 @@ Malzemeye göre muhasebe belgesi dizini
 | `VKSAL` | CURR | 13,2 | Satış fiyatıyla stok değeri |
 | `VKWRT` | CURR | 13,2 | Satış fiyatıyla değer |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `BWKEY` | [`T001K`](08-malzeme-stok.md#t001k) | BWKEY eşit |
+| `SOBKZ` | [`T148`](08-malzeme-stok.md#t148) | SOBKZ eşit |
+
 ## CKMLCT
 
 Değerleme alanının para birimi ve değerleme türleri
@@ -646,6 +670,12 @@ Değerleme alanının para birimi ve değerleme türleri
 | `BWKEY` | CHAR | 4 | Değerleme alanı |
 | `CURTP` | CHAR | 2 | Para birimi türü (10: Şirket kodu) |
 | `WAERS` | CUKY | 5 | Para birimi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `BWKEY` | [`T001K`](08-malzeme-stok.md#t001k) | BWKEY eşit |
 
 ## CKMLPR
 
@@ -727,6 +757,8 @@ Malzeme defteri: sipariş geçmişi kalemleri
 |---|---|---|
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `HRKFT` | [`COKEY`](03-kontrol.md#cokey) | HRKFT eşit |
+| `BWART` | [`T156`](08-malzeme-stok.md#t156) | BWART eşit |
 
 ## CKRCO
 
@@ -756,6 +788,8 @@ Malzeme defteri: sipariş geçmişi kalemleri
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
 
 ## TCKH1
 
@@ -772,6 +806,12 @@ Maliyet bileşeni adları
 | `ELEHK` | CHAR | 2 | Maliyet bileşeni şeması |
 | `ELEMT` | NUMC | 3 | Maliyet bileşeni numarası |
 | `TXELE` | CHAR | 20 | Maliyet bileşeninin adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ELEHK, ELEMT` | [`TCKH3`](#tckh3) | İki alan da eşit |
 
 ## TCKH2
 
@@ -791,6 +831,14 @@ Masraf çeşidi aralıklarının maliyet bileşenlerine tayini
 | `ABKAT` | NUMC | 2 | Fark kategorisi |
 | `KSTAB` | CHAR | 10 | Son masraf çeşidi |
 | `ELEMT` | NUMC | 3 | Maliyet bileşeni numarası |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KTOPL` | [`T004`](01-finans.md#t004) | KTOPL eşit |
+| `ELEHK` | [`TCKH4`](#tckh4) | ELEHK eşit |
+| `HRKFT` | [`COKEY`](03-kontrol.md#cokey) | HRKFT eşit |
 
 ## CKML1
 
@@ -847,6 +895,8 @@ Malzeme defteri başlığı (eski sürüm)
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `BWKEY` | [`T001K`](08-malzeme-stok.md#t001k) | BWKEY eşit |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR eşit |
 
 ## CKMLW
 
@@ -867,6 +917,12 @@ Değerleme alanının malzeme defteri para birimleri
 | `WAERS_1` | CUKY | 5 | Para birimi 1 |
 | `WAERS_2` | CUKY | 5 | Para birimi 2 |
 | `WAERS_3` | CUKY | 5 | Para birimi 3 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `BWKEY` | [`T001K`](08-malzeme-stok.md#t001k) | BWKEY eşit |
 
 ## CKKS
 
@@ -896,6 +952,13 @@ Birim maliyetlendirme başlığı
 | `TFACT` | DEC | 9 | Hedef para biriminin çarpanı |
 | `STFLG` | CHAR | 1 | Maliyet tahmini işaretlendi (X) |
 | `BZOBJ` | CHAR | 1 | Referans nesnesi (0: Malzeme) |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
+| `KURST` | [`TCURV`](15-genel.md#tcurv) | KURST eşit |
 
 ## CKPS
 
@@ -931,6 +994,7 @@ Birim maliyetlendirme kalemleri
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
 
 ## CKBS
 
@@ -981,6 +1045,8 @@ Temel planlama nesnesi
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## CKHT
 
@@ -1019,6 +1085,12 @@ Maliyetlendirme modeli
 | `MODEL` | CHAR | 10 | Maliyetlendirme modeli |
 | `KOKRS` | CHAR | 4 | Kontrol alanı |
 | `BZOBJ` | CHAR | 1 | Referans nesnesi (0: Malzeme) |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
 
 ## KALM
 
@@ -1086,6 +1158,14 @@ Toplu maliyetlendirme malzemeleri
 | `VBELN` | [`VBAK`](06-satis.md#vbak) | VBELN eşit |
 | `PSPNR` | [`PRPS`](12-proje.md#prps) | PSPNR eşit |
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `PLNTY, PLNNR, PLNAL` | [`PLKO`](09-uretim.md#plko) | Üç alan da eşit |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR eşit |
+| `STLAN` | [`T416`](09-uretim.md#t416) | STLAN eşit |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP eşit |
+| `LABOR` | [`T024L`](08-malzeme-stok.md#t024l) | LABOR eşit |
+| `CUOBJ` | [`INOB`](08-malzeme-stok.md#inob) | CUOBJ eşit |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART eşit |
+| `MTART` | [`T134`](08-malzeme-stok.md#t134) | MTART eşit |
 
 ## KALO
 
@@ -1149,3 +1229,11 @@ Karma maliyetlendirme nesneleri
 | `VBELN` | [`VBAK`](06-satis.md#vbak) | VBELN eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `PLNTY, PLNNR, PLNAL` | [`PLKO`](09-uretim.md#plko) | Üç alan da eşit |
+| `STLAN` | [`T416`](09-uretim.md#t416) | STLAN eşit |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR eşit |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP eşit |
+| `LABOR` | [`T024L`](08-malzeme-stok.md#t024l) | LABOR eşit |
+| `CUOBJ` | [`INOB`](08-malzeme-stok.md#inob) | CUOBJ eşit |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART eşit |
+| `MTART` | [`T134`](08-malzeme-stok.md#t134) | MTART eşit |

@@ -115,6 +115,8 @@ Hazine işlemi (döviz, para piyasası, türev) başlığı
 | `SGSART` | [`TZPA`](#tzpa) | SGSART = TZPA.GSART |
 | `KONTRH` | [`BUT000`](02-musteri-satici.md#but000) | KONTRH = BUT000.PARTNER |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `RMAID` | [`VTBMA`](#vtbma) | RMAID eşit |
+| `RANL` | [`VWPANLA`](#vwpanla) | RANL eşit |
 
 ## VTBFHAZU
 
@@ -162,6 +164,7 @@ Hazine işleminin faaliyetleri (sözleşme, hesaplaşma, ters kayıt)
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `BUKRS`, `RFHA` | [`VTBFHA`](#vtbfha) | Alanların hepsi eşit |
+| `SGSART` | [`ATPA`](#atpa) | SGSART eşit |
 
 ## VTBFHAPO
 
@@ -239,6 +242,8 @@ Hazine işleminin akışları (tutar, tarih, ödeme)
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `BUKRS`, `RFHA` | [`VTBFHA`](#vtbfha) | Alanların hepsi eşit |
 | `SFHAZBA` | [`TZB0A`](#tzb0a) | SFHAZBA = TZB0A.SBEWART |
+| `RANL` | [`VWPANLA`](#vwpanla) | RANL eşit |
+| `UZAWE` | [`T042F`](05-banka-odeme.md#t042f) | UZAWE eşit |
 
 ## VTBMA
 
@@ -367,6 +372,9 @@ Hazine işleminin ödeme bilgileri
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `BUKRS`, `RFHA` | [`VTBFHA`](#vtbfha) | Alanların hepsi eşit |
+| `BUKRS, HBKID, HKTID` | [`T012K`](05-banka-odeme.md#t012k) | Üç alan da eşit |
+| `BUKRS, HBKID` | [`T012`](05-banka-odeme.md#t012) | İki alan da eşit |
+| `UZAWE` | [`T042F`](05-banka-odeme.md#t042f) | UZAWE eşit |
 
 ## VTBLV
 
@@ -484,6 +492,7 @@ Türev işlemin dayandığı işlem
 |---|---|---|
 | `RFHA` | [`VTBFHA`](#vtbfha) | RFHA eşit |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `SGSART` | [`ATPA`](#atpa) | SGSART eşit |
 
 ## VTIOF
 
@@ -519,6 +528,8 @@ Opsiyon ek bilgileri
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `RFHA` | [`VTBFHA`](#vtbfha) | RFHA eşit |
+| `SGSART` | [`ATPA`](#atpa) | SGSART eşit |
+| `GATTUNG` | [`VTIUL`](#vtiul) | GATTUNG eşit |
 
 ## VTIUL
 
@@ -538,6 +549,12 @@ Türev işlemin dayanak varlığı
 | `RANL` | CHAR | 13 | Menkul kıymet numarası (sınıf) |
 | `XUNDEL` | CHAR | 30 | Dayanak varlığın adı |
 | `SINDEART` | CHAR | 5 | Endeks türü |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `RANL` | [`VWPANLA`](#vwpanla) | RANL eşit |
 
 ## VTVBAR
 
@@ -597,6 +614,13 @@ Hazine işlem türleri
 | `RANTYP` | CHAR | 1 | Sözleşme türü |
 | `STSMA` | CHAR | 8 | Durum profili |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SGSART` | [`ATPA`](#atpa) | SGSART eşit |
+| `STSMA` | [`TJ20`](03-kontrol.md#tj20) | STSMA eşit |
+
 ## AT10T
 
 Hazine işlem türü adları
@@ -636,6 +660,12 @@ Döviz swap oranları
 | `TCURR` | CUKY | 5 | Hedef para birimi |
 | `DLFZ` | NUMC | 6 | Swap vadesi (gün) |
 | `KKURS` | DEC | 9,5 | Döviz swap oranı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KURST` | [`TCURV`](15-genel.md#tcurv) | KURST eşit |
 
 ## AT81
 
@@ -726,6 +756,12 @@ Hazine kur ve oran tablosu
 | `TFREI` | TIMS | 6 | Serbest bırakma saati |
 | `SKZUSA` | CHAR | 6 | Fiyata ek not |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `RANL` | [`VWPANLA`](#vwpanla) | RANL eşit |
+
 ## TZPA
 
 Finansal ürün türleri
@@ -747,6 +783,12 @@ Finansal ürün türleri
 | `NUMKR` | CHAR | 2 | Numara aralığı |
 | `DSART` | CHAR | 2 | Planlama türü |
 | `SLPG` | CHAR | 3 | Limit ürün grubu |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `DSART` | [`T037`](05-banka-odeme.md#t037) | DSART eşit |
 
 ## TZPAT
 
@@ -896,6 +938,12 @@ Menkul kıymet ana kaydı (sınıf)
 | `XALLB` | CHAR | 60 | Kredinin uzun adı |
 | `DANDRE` | DATS | 8 | İhraç başlangıcı |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `GSART` | [`TZPA`](#tzpa) | GSART eşit |
+
 ## VWBEKI
 
 Menkul kıymet kayıtları, belge başlığı
@@ -932,6 +980,8 @@ Menkul kıymet kayıtları, belge başlığı
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
 | `RFHA` | [`VTBFHA`](#vtbfha) | RFHA eşit |
+| `RANL` | [`VWPANLA`](#vwpanla) | RANL eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
 
 ## VWBEPI
 
@@ -1039,6 +1089,8 @@ Menkul kıymet planlı akışları
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
 | `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR eşit |
 | `RFHA` | [`VTBFHA`](#vtbfha) | RFHA eşit |
+| `RANL` | [`VWPANLA`](#vwpanla) | RANL eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
 
 ## VWORDE
 
@@ -1092,6 +1144,8 @@ Menkul kıymet emirleri
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
 | `RFHA` | [`VTBFHA`](#vtbfha) | RFHA eşit |
+| `RANL` | [`VWPANLA`](#vwpanla) | RANL eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
 
 ## VDARL
 
@@ -1142,6 +1196,10 @@ Verilen ve alınan krediler (kredi sözleşmesi)
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `BUKRS, HBKID, HKTID` | [`T012K`](05-banka-odeme.md#t012k) | Üç alan da eşit |
+| `BUKRS, HBKID` | [`T012`](05-banka-odeme.md#t012) | İki alan da eşit |
+| `GSART` | [`TZPA`](#tzpa) | GSART eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
 
 ## VDBEKI
 
@@ -1178,6 +1236,7 @@ Kredi hareketleri, belge başlığı
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `BUKRS`, `RANL` | [`VDARL`](#vdarl) | Alanların hepsi eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
 
 ## VDBEPI
 
@@ -1249,6 +1308,12 @@ Kredi hareketleri, belge kalemi
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
 | `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR eşit |
 | `BUKRS`, `RBELKPFD` | [`VDBEKI`](#vdbeki) | Alanların hepsi eşit |
+| `BUKRS, HBKID, HKTID` | [`T012K`](05-banka-odeme.md#t012k) | Üç alan da eşit |
+| `BUKRS, HBKID` | [`T012`](05-banka-odeme.md#t012) | İki alan da eşit |
+| `ZAHLS` | [`T008`](05-banka-odeme.md#t008) | ZAHLS eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `MANSP` | [`T040S`](05-banka-odeme.md#t040s) | MANSP eşit |
+| `UZAWE` | [`T042F`](05-banka-odeme.md#t042f) | UZAWE eşit |
 
 ## VDBEPP
 
@@ -1329,6 +1394,13 @@ Kredinin planlı ödeme akışları
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
 | `KUNNR` | [`KNA1`](02-musteri-satici.md#kna1) | KUNNR eşit |
 | `BUKRS`, `RANL` | [`VDARL`](#vdarl) | Alanların hepsi eşit |
+| `BUKRS, HBKID, HKTID` | [`T012K`](05-banka-odeme.md#t012k) | Üç alan da eşit |
+| `BUKRS, HBKID` | [`T012`](05-banka-odeme.md#t012) | İki alan da eşit |
+| `GSART` | [`TZPA`](#tzpa) | GSART eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `ZAHLS` | [`T008`](05-banka-odeme.md#t008) | ZAHLS eşit |
+| `MANSP` | [`T040S`](05-banka-odeme.md#t040s) | MANSP eşit |
+| `UZAWE` | [`T042F`](05-banka-odeme.md#t042f) | UZAWE eşit |
 
 ## VDHOKO
 
@@ -1392,6 +1464,9 @@ Kredinin ödeme bilgileri
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `RFHA` | [`VTBFHA`](#vtbfha) | RFHA eşit |
+| `BUKRS, HBKID, HKTID` | [`T012K`](05-banka-odeme.md#t012k) | Üç alan da eşit |
+| `BUKRS, HBKID` | [`T012`](05-banka-odeme.md#t012) | İki alan da eşit |
+| `UZAWE` | [`T042F`](05-banka-odeme.md#t042f) | UZAWE eşit |
 
 ## T056
 
@@ -1433,6 +1508,13 @@ Faiz göstergesi adları
 | `ZUSCHLZINS` | DEC | 9,6 | Referans faize eklenen veya düşülen oran |
 | `PGEBUEHR` | CURR | 13,2 | Masraf tutarı |
 | `REFERENZ` | CHAR | 10 | Referans faiz oranı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `BWART` | [`T156`](08-malzeme-stok.md#t156) | BWART eşit |
+| `REFERENZ` | [`T056R`](#t056r) | REFERENZ eşit |
 
 ## T056P
 
@@ -1497,6 +1579,13 @@ Referans faiz oranı adları
 | `GRZBT` | CURR | 13,2 | Faiz için alt veya üst tutar sınırı |
 | `FUNCTBAUST` | CHAR | 30 | Farklı faiz hesabı için fonksiyon modülü |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KLART` | [`TCLA`](08-malzeme-stok.md#tcla) | KLART eşit |
+| `BLART` | [`T003`](01-finans.md#t003) | BLART eşit |
+
 ## T056U
 
 Müşteri ve satıcı kalemleri için faiz ayarları
@@ -1518,6 +1607,12 @@ Müşteri ve satıcı kalemleri için faiz ayarları
 | `TOLTG` | NUMC | 2 | Gecikme faizi için tolerans günü |
 | `TRATG` | NUMC | 2 | Gecikme faizinde havale (transfer) günü |
 | `POST` | CHAR | 1 | Faiz kaydedilir (X) |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KLART` | [`TCLA`](08-malzeme-stok.md#tcla) | KLART eşit |
 
 ## T056Z
 
@@ -1584,6 +1679,9 @@ Nakit tahmini: açık satış siparişleri
 |---|---|---|
 | `VBELN` | [`VBAK`](06-satis.md#vbak) | VBELN eşit |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `EBENE` | [`T036`](05-banka-odeme.md#t036) | EBENE eşit |
 
 ## FDM1
 
@@ -1627,6 +1725,8 @@ Nakit tahmini: satınalma talepleri
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR eşit |
 | `GRANT_NBR` | [`GMGR`](22-butce-fon.md#gmgr) | GRANT_NBR eşit |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | İki alan da eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
 
 ## FDM2
 
@@ -1666,6 +1766,7 @@ Nakit tahmini: satınalma siparişleri
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `LIFNR` | [`LFA1`](02-musteri-satici.md#lfa1) | LIFNR eşit |
 | `GRANT_NBR` | [`GMGR`](22-butce-fon.md#gmgr) | GRANT_NBR eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
 
 ## FDT1
 
@@ -1703,6 +1804,8 @@ Nakit tahmini: hazine işlemleri
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `BUKRS`, `RFHA` | [`VTBFHA`](#vtbfha) | Alanların hepsi eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `RANL` | [`VWPANLA`](#vwpanla) | RANL eşit |
 
 ## FDC1
 
@@ -1760,6 +1863,8 @@ Nakit tahmini: menkul kıymetler
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `RANL` | [`VWPANLA`](#vwpanla) | RANL eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
 
 ## FDZA
 
@@ -1795,6 +1900,9 @@ Nakit tahmini: ödeme talepleri
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `GRUPP` | [`T035`](05-banka-odeme.md#t035) | GRUPP eşit |
+| `EBENE` | [`T036`](05-banka-odeme.md#t036) | EBENE eşit |
 
 ## T035D
 
@@ -1906,6 +2014,7 @@ Nakit yönetimi gruplama yapısı
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `KTOPL` | [`T004`](01-finans.md#t004) | KTOPL eşit |
 
 ## T038T
 
